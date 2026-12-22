@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3DModeller · Önizleme</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1d2026; color: #e8e8e8; font: 14px system-ui, sans-serif; }
+  #yan { position: fixed; left: 0; top: 0; bottom: 0; width: 290px; overflow: auto; background: #262a31; padding: 10px; box-sizing: border-box; }
+  #yan h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: #9aa3ad; margin: 14px 0 6px; }
+  .m { padding: 7px 9px; border-radius: 6px; cursor: pointer; }
+  .m:hover { background: #333842; } .m.sec { background: #3d6bd6; }
+  .m small { display: block; color: #aab; font-size: 11px; }
+  #sahne { position: fixed; left: 290px; right: 0; top: 0; bottom: 0; }
+  #bilgi { position: fixed; left: 300px; bottom: 10px; right: 10px; background: #000a; padding: 8px 10px; border-radius: 6px; font-size: 12px; line-height: 1.5; }
+  #bilgi a { color: #8fb4ff; }
+  #ust { position: fixed; right: 10px; top: 10px; display: flex; gap: 6px; }
+  #ust button { background: #333842; color: #eee; border: 0; padding: 7px 10px; border-radius: 6px; cursor: pointer; } #ust button.sec { background: #3d6bd6; }
+</style>
+</head>
+<body>
+<div id="yan"></div>
+<div id="sahne"></div>
+<div id="ust"><button id="bGlb" class="sec">GLB</button><button id="bKod">Oyundaki hâli (model.js)</button></div>
+<div id="bilgi">Soldan bir model seç.</div>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+<script type="module">
+import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+const KAT = { cevre: "Çevre", obje: "Obje", karakter: "Karakter", silah: "Silah", arac: "Araç" };
+const alan = document.getElementById("sahne"), bilgi = document.getElementById("bilgi"), yan = document.getElementById("yan");
+const cizer = new THREE.WebGLRenderer({ antialias: true });
+cizer.setPixelRatio(Math.min(2, devicePixelRatio)); cizer.toneMapping = THREE.ACESFilmicToneMapping; cizer.shadowMap.enabled = true;
+alan.appendChild(cizer.domElement);
+const sahne = new THREE.Scene(); sahne.background = new THREE.Color(0x9fb8cc);
+sahne.environment = new THREE.PMREMGenerator(cizer).fromScene(new RoomEnvironment(), 0.04).texture;
+const gunes = new THREE.DirectionalLight(0xfff2dd, 2.4); gunes.position.set(8, 14, 6); gunes.castShadow = true; gunes.shadow.mapSize.set(2048, 2048); sahne.add(gunes, new THREE.HemisphereLight(0xcfe3ff, 0x6b7a55, 0.7));
+const yer = new THREE.Mesh(new THREE.CircleGeometry(400, 64), new THREE.MeshStandardMaterial({ color: 0x7d8a6c, roughness: 1 })); yer.rotation.x = -Math.PI / 2; yer.receiveShadow = true; sahne.add(yer);
+const kamera = new THREE.PerspectiveCamera(45, 1, 0.05, 3000);
+const kontrol = new OrbitControls(kamera, cizer.domElement); kontrol.enableDamping = true;
+function boyut() { const w = alan.clientWidth, h = alan.clientHeight; cizer.setSize(w, h); kamera.aspect = w / h; kamera.updateProjectionMatrix(); }
+addEventListener("resize", boyut); boyut();
+cizer.setAnimationLoop(() => { kontrol.update(); cizer.render(sahne, kamera); });
+
+const katalog = await (await fetch("katalog.json")).json();
+let secili = null, kip = "glb", nesne = null;
+const gruplar = {};
+for (const m of katalog.modeller) for (const s of m.surumler) (gruplar[m.kategori] ||= []).push({ m, s });
+for (const [k, liste] of Object.entries(gruplar)) {
+  const h = document.createElement("h2"); h.textContent = KAT[k] || k; yan.appendChild(h);
+  for (const x of liste) {
+    const d = document.createElement("div"); d.className = "m";
+    d.innerHTML = `${x.m.ad}<small>${x.s.kaynaklar.join(" + ")} · ${x.s.ucgen.toLocaleString("tr-TR")} üçgen</small>`;
+    d.onclick = () => { document.querySelectorAll(".m.sec").forEach(e => e.classList.remove("sec")); d.classList.add("sec"); secili = x; goster(); };
+    yan.appendChild(d);
+  }
+}
+document.getElementById("bGlb").onclick = () => { kip = "glb"; tus(); goster(); };
+document.getElementById("bKod").onclick = () => { kip = "kod"; tus(); goster(); };
+function tus() { document.getElementById("bGlb").classList.toggle("sec", kip === "glb"); document.getElementById("bKod").classList.toggle("sec", kip === "kod"); }
+async function goster() {
+  if (!secili) return;
+  bilgi.textContent = "Yükleniyor…";
+  if (nesne) { sahne.remove(nesne); nesne = null; }
+  try {
+    nesne = kip === "glb" ? (await new GLTFLoader().loadAsync(secili.s.klasor + "/model.glb")).scene : (await import("./" + secili.s.klasor + "/model.js")).default();
+    nesne.traverse(n => { if (n.isMesh) { n.castShadow = true; n.receiveShadow = true; } });
+    sahne.add(nesne);
+    const k = new THREE.Box3().setFromObject(nesne), r = k.getBoundingSphere(new THREE.Sphere()).radius;
+    kontrol.target.copy(k.getCenter(new THREE.Vector3())); kamera.position.copy(kontrol.target).add(new THREE.Vector3(r * 1.3, r * 0.8, r * 1.6)); kamera.far = r * 20; kamera.updateProjectionMatrix();
+    gunes.shadow.camera.left = gunes.shadow.camera.bottom = -r; gunes.shadow.camera.right = gunes.shadow.camera.top = r; gunes.shadow.camera.far = r * 6; gunes.position.copy(kontrol.target).add(new THREE.Vector3(r, r * 2, r * 0.8)); gunes.target.position.copy(kontrol.target); gunes.shadow.camera.updateProjectionMatrix(); sahne.add(gunes.target);
+    const kj = await (await fetch(secili.s.klasor + "/kaynak.json")).json();
+    bilgi.innerHTML = `<b>${secili.m.ad}</b> — ${secili.m.aciklama}<br>Ölçü: ${secili.s.olcu.map(v => v.toFixed(2)).join(" × ")} m · Klasör: <code>${secili.s.klasor}</code><br>` +
+      kj.kaynaklar.map(x => `Kaynak: ${x.repo} ${x.surum} (${x.commit.slice(0, 7)}) · ${x.dosya}: ` + x.fonksiyonlar.map(f => f.link ? `<a href="${f.link}" target="_blank">${f.ad}</a>` : f.ad).join(", ")).join("<br>");
+  } catch (e) { bilgi.textContent = "Açılamadı: " + e.message; }
+}
+</script>
+</body>
+</html>

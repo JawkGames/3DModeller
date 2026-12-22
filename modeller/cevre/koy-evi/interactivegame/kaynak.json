@@ -1,0 +1,54 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Interactive Game",
+      "repo": "JawkGames/InteractiveGame",
+      "surum": "6.2",
+      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
+      "tarih": "2026-12-22T15:50:13+03:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "evKur",
+          "satir": [
+            33,
+            122
+          ],
+          "ozet": "f3e406504e78f998",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L33-L122"
+        },
+        {
+          "ad": "evDetay",
+          "satir": [
+            417,
+            485
+          ],
+          "ozet": "759223d3dd90e7ff",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L417-L485"
+        }
+      ],
+      "tarif": "F.evKur(B, 0, 0, 6.6, 5.6, 3.4, 0xfff0d2, R.kirmizi); F.evDetay(B, D.yapilar.ev.at(-1));",
+      "sahteKullanilan": [
+        "oyuncuAdlari",
+        "D",
+        "yeniDurus"
+      ]
+    }
+  ],
+  "olcu": [
+    7.16,
+    5.94,
+    6.77
+  ],
+  "ucgen": 39634,
+  "parca": 6,
+  "glbBoyut": 1325848,
+  "geoOzet": "b8917c6bde5ddc40",
+  "dokular": [
+    "ahsap",
+    "boya",
+    "metal",
+    "tas",
+    "kaucuk"
+  ]
+}

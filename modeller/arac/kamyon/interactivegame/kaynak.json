@@ -1,0 +1,48 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Interactive Game",
+      "repo": "JawkGames/InteractiveGame",
+      "surum": "6.2",
+      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
+      "tarih": "2026-12-22T15:50:13+03:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "aracKur",
+          "satir": [
+            187,
+            217
+          ],
+          "ozet": "93f63790207e7d4f",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L187-L217"
+        },
+        {
+          "ad": "aracDetay",
+          "satir": [
+            511,
+            538
+          ],
+          "ozet": "03ee61b1a9197f40",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L511-L538"
+        }
+      ],
+      "tarif": "F.aracKur(B, \"kamyon\", 0, 0, R.sari); F.aracDetay(B, D.yapilar.arac.at(-1));",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    4.462,
+    4.76,
+    8.732
+  ],
+  "ucgen": 12720,
+  "parca": 5,
+  "glbBoyut": 442396,
+  "geoOzet": "cbbe3a7439351be3",
+  "dokular": [
+    "kaucuk",
+    "ahsap",
+    "boya"
+  ]
+}

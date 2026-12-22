@@ -1,0 +1,53 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Kamera Oyunu",
+      "repo": "JawkGames/kameraoyunu",
+      "surum": "0.09",
+      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
+      "tarih": "2026-12-20T19:20:35+00:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "parkKur",
+          "satir": [
+            266,
+            407
+          ],
+          "ozet": "b52f15811eebfedd",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L266-L407"
+        },
+        {
+          "ad": "detayKatmani",
+          "satir": [
+            717,
+            725
+          ],
+          "ozet": "7d9cb28812c10426",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L717-L725"
+        },
+        {
+          "ad": "ortamDetay",
+          "satir": [
+            585,
+            715
+          ],
+          "ozet": "64a69d7f1399047b",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L585-L715"
+        }
+      ],
+      "tarif": "oyun.kur(); const g = D.grup; g.position.set(0, 0, 0); g.visible = true; return g;",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    340,
+    88.324,
+    340
+  ],
+  "ucgen": 612788,
+  "parca": 62,
+  "glbBoyut": 38256916,
+  "geoOzet": "354e07d756e65507",
+  "dokular": []
+}

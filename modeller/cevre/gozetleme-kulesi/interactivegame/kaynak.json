@@ -1,0 +1,46 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Interactive Game",
+      "repo": "JawkGames/InteractiveGame",
+      "surum": "6.2",
+      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
+      "tarih": "2026-12-22T15:50:13+03:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "kuleKur",
+          "satir": [
+            220,
+            246
+          ],
+          "ozet": "fcb87d5fd7b69b22",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L220-L246"
+        },
+        {
+          "ad": "kuleDetay",
+          "satir": [
+            540,
+            560
+          ],
+          "ozet": "9e18ce0cdaffd506",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L540-L560"
+        }
+      ],
+      "tarif": "F.kuleKur(B, 0, 0, 3.2); F.kuleDetay(B, D.yapilar.kule.at(-1));",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    5.096,
+    8.72,
+    6.716
+  ],
+  "ucgen": 6184,
+  "parca": 4,
+  "glbBoyut": 222520,
+  "geoOzet": "4f2eb7b0c0e85ce9",
+  "dokular": [
+    "ahsap"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Interactive Game",
+      "repo": "JawkGames/InteractiveGame",
+      "surum": "6.2",
+      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
+      "tarih": "2026-12-22T15:50:13+03:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "cadirKur",
+          "satir": [
+            249,
+            259
+          ],
+          "ozet": "58e06ef7248b96a9",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L249-L259"
+        },
+        {
+          "ad": "cadirDetay",
+          "satir": [
+            562,
+            575
+          ],
+          "ozet": "823c5b7d494d4b7a",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L562-L575"
+        }
+      ],
+      "tarif": "F.cadirKur(B, 0, 0, R.turuncu); F.cadirDetay(B, D.yapilar.cadir.at(-1));",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    4.947,
+    2.657,
+    6.98
+  ],
+  "ucgen": 11228,
+  "parca": 2,
+  "glbBoyut": 351144,
+  "geoOzet": "61d0ce0f1d8fa488",
+  "dokular": [
+    "boya",
+    "ahsap",
+    "tas"
+  ]
+}

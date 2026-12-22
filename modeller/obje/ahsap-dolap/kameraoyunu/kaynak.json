@@ -1,0 +1,35 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Kamera Oyunu",
+      "repo": "JawkGames/kameraoyunu",
+      "surum": "0.09",
+      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
+      "tarih": "2026-12-20T19:20:35+00:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "dolapKur",
+          "satir": [
+            167,
+            184
+          ],
+          "ozet": "bebaba1a38c7eb8f",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L167-L184"
+        }
+      ],
+      "tarif": "F.dolapKur(B, 0, 0, 0x8f5e38, false);",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    2.262,
+    2.711,
+    2.288
+  ],
+  "ucgen": 1308,
+  "parca": 2,
+  "glbBoyut": 130596,
+  "geoOzet": "876dc93a3ae62080",
+  "dokular": []
+}

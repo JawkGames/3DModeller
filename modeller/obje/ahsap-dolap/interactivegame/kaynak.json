@@ -1,0 +1,35 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Interactive Game",
+      "repo": "JawkGames/InteractiveGame",
+      "surum": "6.2",
+      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
+      "tarih": "2026-12-22T15:50:13+03:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "dolapKur",
+          "satir": [
+            167,
+            184
+          ],
+          "ozet": "bebaba1a38c7eb8f",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L167-L184"
+        }
+      ],
+      "tarif": "F.dolapKur(B, 0, 0, 0x8f5e38, false);",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    2.26,
+    2.71,
+    2.288
+  ],
+  "ucgen": 1860,
+  "parca": 2,
+  "glbBoyut": 67964,
+  "geoOzet": "6824c3c5bfc6e820",
+  "dokular": []
+}

@@ -1,0 +1,48 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Kamera Oyunu",
+      "repo": "JawkGames/kameraoyunu",
+      "surum": "0.09",
+      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
+      "tarih": "2026-12-20T19:20:35+00:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "evKur",
+          "satir": [
+            33,
+            122
+          ],
+          "ozet": "f3e406504e78f998",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L33-L122"
+        },
+        {
+          "ad": "evDetay",
+          "satir": [
+            418,
+            486
+          ],
+          "ozet": "759223d3dd90e7ff",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L418-L486"
+        }
+      ],
+      "tarif": "F.evKur(B, 0, 0, 6.6, 5.6, 3.4, 0xfff0d2, R.kirmizi); F.evDetay(B, D.yapilar.ev.at(-1));",
+      "sahteKullanilan": [
+        "oyuncuAdlari",
+        "D",
+        "yeniDurus"
+      ]
+    }
+  ],
+  "olcu": [
+    7.16,
+    5.94,
+    6.77
+  ],
+  "ucgen": 21036,
+  "parca": 6,
+  "glbBoyut": 1728968,
+  "geoOzet": "796d1b4e80ab5bc0",
+  "dokular": []
+}

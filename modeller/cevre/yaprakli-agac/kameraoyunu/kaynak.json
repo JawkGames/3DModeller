@@ -1,0 +1,35 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Kamera Oyunu",
+      "repo": "JawkGames/kameraoyunu",
+      "surum": "0.09",
+      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
+      "tarih": "2026-12-20T19:20:35+00:00",
+      "dosya": "cevre.js",
+      "fonksiyonlar": [
+        {
+          "ad": "agacL",
+          "satir": [
+            209,
+            215
+          ],
+          "ozet": "95e5b7513b6ac46d",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/cevre.js#L209-L215"
+        }
+      ],
+      "tarif": "O.cevre.agacL(B.doga, 0, 0, 1.55, \"yaprak\");",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    5.594,
+    6.638,
+    5.139
+  ],
+  "ucgen": 3232,
+  "parca": 1,
+  "glbBoyut": 94628,
+  "geoOzet": "bc40803f5d491445",
+  "dokular": []
+}

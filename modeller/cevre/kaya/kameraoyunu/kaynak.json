@@ -1,0 +1,35 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Kamera Oyunu",
+      "repo": "JawkGames/kameraoyunu",
+      "surum": "0.09",
+      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
+      "tarih": "2026-12-20T19:20:35+00:00",
+      "dosya": "nesne.js",
+      "fonksiyonlar": [
+        {
+          "ad": "kayaGeo",
+          "satir": [
+            43,
+            46
+          ],
+          "ozet": "2e079b8bbde25a4b",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/nesne.js#L43-L46"
+        }
+      ],
+      "tarif": "B.plastik.push(O.p(O.cevre.tasGeo, 0x8b929e, 0, 0, 0, 0, 0, 0, 0.9, 0.55, 0.75));",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    1.665,
+    1.007,
+    1.584
+  ],
+  "ucgen": 180,
+  "parca": 1,
+  "glbBoyut": 22148,
+  "geoOzet": "c90c2cd70cc63c44",
+  "dokular": []
+}

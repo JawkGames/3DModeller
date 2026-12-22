@@ -1,0 +1,16 @@
+{
+  "name": "3dmodeller",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "JawkGames oyunlarındaki 3D modellerin arşivi (kod modülü + GLB)",
+  "scripts": {
+    "guncelle": "node scripts/guncelle.mjs"
+  },
+  "dependencies": {
+    "three": "0.160.0",
+    "acorn": "^8.14.0",
+    "acorn-walk": "^8.3.4",
+    "@napi-rs/canvas": "^0.1.65"
+  }
+}

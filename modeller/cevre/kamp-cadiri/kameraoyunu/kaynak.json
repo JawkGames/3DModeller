@@ -1,0 +1,44 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Kamera Oyunu",
+      "repo": "JawkGames/kameraoyunu",
+      "surum": "0.09",
+      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
+      "tarih": "2026-12-20T19:20:35+00:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "cadirKur",
+          "satir": [
+            249,
+            259
+          ],
+          "ozet": "58e06ef7248b96a9",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L249-L259"
+        },
+        {
+          "ad": "cadirDetay",
+          "satir": [
+            563,
+            576
+          ],
+          "ozet": "823c5b7d494d4b7a",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L563-L576"
+        }
+      ],
+      "tarif": "F.cadirKur(B, 0, 0, R.turuncu); F.cadirDetay(B, D.yapilar.cadir.at(-1));",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    4.947,
+    2.657,
+    6.98
+  ],
+  "ucgen": 2928,
+  "parca": 2,
+  "glbBoyut": 305384,
+  "geoOzet": "c1ff36a7e4ee73ec",
+  "dokular": []
+}

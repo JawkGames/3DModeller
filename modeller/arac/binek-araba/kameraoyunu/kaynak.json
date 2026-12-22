@@ -1,0 +1,44 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Kamera Oyunu",
+      "repo": "JawkGames/kameraoyunu",
+      "surum": "0.09",
+      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
+      "tarih": "2026-12-20T19:20:35+00:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "aracKur",
+          "satir": [
+            187,
+            217
+          ],
+          "ozet": "93f63790207e7d4f",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L187-L217"
+        },
+        {
+          "ad": "aracDetay",
+          "satir": [
+            512,
+            539
+          ],
+          "ozet": "03ee61b1a9197f40",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L512-L539"
+        }
+      ],
+      "tarif": "F.aracKur(B, \"araba\", 0, 0, R.kirmizi); F.aracDetay(B, D.yapilar.arac.at(-1));",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    3.264,
+    2.22,
+    5.816
+  ],
+  "ucgen": 4928,
+  "parca": 5,
+  "glbBoyut": 261524,
+  "geoOzet": "a1c16ff262205d1b",
+  "dokular": []
+}

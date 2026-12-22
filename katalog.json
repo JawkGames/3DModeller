@@ -1,0 +1,578 @@
+{
+  "guncelleme": "2026-12-22T13:04:32.924Z",
+  "kaynaklar": {
+    "kameraoyunu": {
+      "repo": "JawkGames/kameraoyunu",
+      "surum": "0.09",
+      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
+      "tarih": "2026-12-20T19:20:35+00:00"
+    },
+    "interactivegame": {
+      "repo": "JawkGames/InteractiveGame",
+      "surum": "6.2",
+      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
+      "tarih": "2026-12-22T15:50:13+03:00"
+    }
+  },
+  "modeller": [
+    {
+      "id": "binek-araba",
+      "ad": "Binek Araba",
+      "kategori": "arac",
+      "aciklama": "Köy sokağında park etmiş binek araba (Saklambaç köyü).",
+      "klasor": "modeller/arac/binek-araba",
+      "surumler": [
+        {
+          "klasor": "modeller/arac/binek-araba/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "a1c16ff262205d1b",
+          "ucgen": 4928,
+          "olcu": [
+            3.264,
+            2.22,
+            5.816
+          ],
+          "glbBoyut": 261524
+        },
+        {
+          "klasor": "modeller/arac/binek-araba/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "384a41a140e097a4",
+          "ucgen": 10304,
+          "olcu": [
+            3.262,
+            2.22,
+            5.822
+          ],
+          "glbBoyut": 355616
+        }
+      ]
+    },
+    {
+      "id": "kamyon",
+      "ad": "Kamyon",
+      "kategori": "arac",
+      "aciklama": "Köy meydanında duran kasalı kamyon (Saklambaç köyü).",
+      "klasor": "modeller/arac/kamyon",
+      "surumler": [
+        {
+          "klasor": "modeller/arac/kamyon/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "6a77e9c218d8b1c6",
+          "ucgen": 7152,
+          "olcu": [
+            4.464,
+            4.76,
+            8.726
+          ],
+          "glbBoyut": 504100
+        },
+        {
+          "klasor": "modeller/arac/kamyon/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "cbbe3a7439351be3",
+          "ucgen": 12720,
+          "olcu": [
+            4.462,
+            4.76,
+            8.732
+          ],
+          "glbBoyut": 442396
+        }
+      ]
+    },
+    {
+      "id": "cali",
+      "ad": "Çalı Öbeği",
+      "kategori": "cevre",
+      "aciklama": "Ortak doğa kütüphanesinin çalı öbeği (köyde saklanılan çalılar).",
+      "klasor": "modeller/cevre/cali",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/cali/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "2ed6379456b130d7",
+          "ucgen": 1080,
+          "olcu": [
+            3.177,
+            1.85,
+            2.589
+          ],
+          "glbBoyut": 27984
+        },
+        {
+          "klasor": "modeller/cevre/cali/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "d2c2115e22c5b71e",
+          "ucgen": 2320,
+          "olcu": [
+            3.552,
+            2.339,
+            3.06
+          ],
+          "glbBoyut": 155052
+        }
+      ]
+    },
+    {
+      "id": "cam-agaci",
+      "ad": "Çam Ağacı",
+      "kategori": "cevre",
+      "aciklama": "Ortak doğa kütüphanesinin çam ağacı (köyde ve birçok oyunda).",
+      "klasor": "modeller/cevre/cam-agaci",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/cam-agaci/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "6ea5f3cad5c2f300",
+          "ucgen": 6146,
+          "olcu": [
+            5.351,
+            7.417,
+            5.479
+          ],
+          "glbBoyut": 169440
+        },
+        {
+          "klasor": "modeller/cevre/cam-agaci/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "a20f8b2977b71b10",
+          "ucgen": 1908,
+          "olcu": [
+            4.897,
+            7.131,
+            4.32
+          ],
+          "glbBoyut": 172216
+        }
+      ]
+    },
+    {
+      "id": "gozetleme-kulesi",
+      "ad": "Ahşap Gözetleme Kulesi",
+      "kategori": "cevre",
+      "aciklama": "Merdivenli, korkuluklu, çatılı ahşap gözetleme kulesi / ağaç ev (Saklambaç köyü).",
+      "klasor": "modeller/cevre/gozetleme-kulesi",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/gozetleme-kulesi/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "e869f3eae49efebd",
+          "ucgen": 4352,
+          "olcu": [
+            5.096,
+            8.708,
+            6.716
+          ],
+          "glbBoyut": 407948
+        },
+        {
+          "klasor": "modeller/cevre/gozetleme-kulesi/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "4f2eb7b0c0e85ce9",
+          "ucgen": 6184,
+          "olcu": [
+            5.096,
+            8.72,
+            6.716
+          ],
+          "glbBoyut": 222520
+        }
+      ]
+    },
+    {
+      "id": "kamp-cadiri",
+      "ad": "Kamp Çadırı",
+      "kategori": "cevre",
+      "aciklama": "Piknik alanındaki kamp çadırı (Saklambaç köyü).",
+      "klasor": "modeller/cevre/kamp-cadiri",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kamp-cadiri/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "c1ff36a7e4ee73ec",
+          "ucgen": 2928,
+          "olcu": [
+            4.947,
+            2.657,
+            6.98
+          ],
+          "glbBoyut": 305384
+        },
+        {
+          "klasor": "modeller/cevre/kamp-cadiri/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "61d0ce0f1d8fa488",
+          "ucgen": 11228,
+          "olcu": [
+            4.947,
+            2.657,
+            6.98
+          ],
+          "glbBoyut": 351144
+        }
+      ]
+    },
+    {
+      "id": "kargo-konteyneri",
+      "ad": "Kargo Konteyneri",
+      "kategori": "cevre",
+      "aciklama": "İçine girilen, üstüne merdivenle çıkılan oluklu kargo konteyneri (Saklambaç köyü).",
+      "klasor": "modeller/cevre/kargo-konteyneri",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kargo-konteyneri/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "88c9a0867f938398",
+          "ucgen": 12708,
+          "olcu": [
+            6.525,
+            4.501,
+            7.1
+          ],
+          "glbBoyut": 1417940
+        },
+        {
+          "klasor": "modeller/cevre/kargo-konteyneri/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "cf53987c23ce36e8",
+          "ucgen": 17732,
+          "olcu": [
+            6.525,
+            4.5,
+            7.1
+          ],
+          "glbBoyut": 664744
+        }
+      ]
+    },
+    {
+      "id": "kaya",
+      "ad": "Kaya",
+      "kategori": "cevre",
+      "aciklama": "Ortak nesne kütüphanesinin kayası (dere kıyısı, çevre).",
+      "klasor": "modeller/cevre/kaya",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kaya/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "c90c2cd70cc63c44",
+          "ucgen": 180,
+          "olcu": [
+            1.665,
+            1.007,
+            1.584
+          ],
+          "glbBoyut": 22148
+        },
+        {
+          "klasor": "modeller/cevre/kaya/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "7c6086e36d58d431",
+          "ucgen": 980,
+          "olcu": [
+            1.7,
+            0.828,
+            1.411
+          ],
+          "glbBoyut": 30868
+        }
+      ]
+    },
+    {
+      "id": "koy-evi",
+      "ad": "Köy Evi",
+      "kategori": "cevre",
+      "aciklama": "İçi mobilyalı, açılır kapılı, dış merdivenli ve çatı teraslı köy evi (Saklambaç köyü).",
+      "klasor": "modeller/cevre/koy-evi",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/koy-evi/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "796d1b4e80ab5bc0",
+          "ucgen": 21036,
+          "olcu": [
+            7.16,
+            5.94,
+            6.77
+          ],
+          "glbBoyut": 1728968
+        },
+        {
+          "klasor": "modeller/cevre/koy-evi/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "b8917c6bde5ddc40",
+          "ucgen": 39634,
+          "olcu": [
+            7.16,
+            5.94,
+            6.77
+          ],
+          "glbBoyut": 1325848
+        }
+      ]
+    },
+    {
+      "id": "saklambac-koyu",
+      "ad": "Saklambaç Köyü (tamamı)",
+      "kategori": "cevre",
+      "aciklama": "Saklambaç oyununun bütün köy haritası: evler, meydan, çeşme, pazar, dere, köprü, orman, piknik alanı, değirmen.",
+      "klasor": "modeller/cevre/saklambac-koyu",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/saklambac-koyu/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "354e07d756e65507",
+          "ucgen": 612788,
+          "olcu": [
+            340,
+            88.324,
+            340
+          ],
+          "glbBoyut": 38256916
+        },
+        {
+          "klasor": "modeller/cevre/saklambac-koyu/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "623b30fd7937a392",
+          "ucgen": 893756,
+          "olcu": [
+            340,
+            88.324,
+            340
+          ],
+          "glbBoyut": 38913712
+        }
+      ]
+    },
+    {
+      "id": "yaprakli-agac",
+      "ad": "Yapraklı Ağaç",
+      "kategori": "cevre",
+      "aciklama": "Ortak doğa kütüphanesinin yapraklı ağacı (köyde ve birçok oyunda).",
+      "klasor": "modeller/cevre/yaprakli-agac",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/yaprakli-agac/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "bc40803f5d491445",
+          "ucgen": 3232,
+          "olcu": [
+            5.594,
+            6.638,
+            5.139
+          ],
+          "glbBoyut": 94628
+        },
+        {
+          "klasor": "modeller/cevre/yaprakli-agac/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "c996436d77883e91",
+          "ucgen": 7716,
+          "olcu": [
+            6.101,
+            6.761,
+            5.542
+          ],
+          "glbBoyut": 456384
+        }
+      ]
+    },
+    {
+      "id": "ahsap-dolap",
+      "ad": "Ahşap Dolap",
+      "kategori": "obje",
+      "aciklama": "Kapısı açılan, içine saklanılan ahşap dolap (Saklambaç köyü).",
+      "klasor": "modeller/obje/ahsap-dolap",
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-dolap/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "876dc93a3ae62080",
+          "ucgen": 1308,
+          "olcu": [
+            2.262,
+            2.711,
+            2.288
+          ],
+          "glbBoyut": 130596
+        },
+        {
+          "klasor": "modeller/obje/ahsap-dolap/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "6824c3c5bfc6e820",
+          "ucgen": 1860,
+          "olcu": [
+            2.26,
+            2.71,
+            2.288
+          ],
+          "glbBoyut": 67964
+        }
+      ]
+    },
+    {
+      "id": "telefon-kulubesi",
+      "ad": "Telefon Kulübesi",
+      "kategori": "obje",
+      "aciklama": "Kapısı açılan, içine girilen kırmızı telefon kulübesi (Saklambaç köyü).",
+      "klasor": "modeller/obje/telefon-kulubesi",
+      "surumler": [
+        {
+          "klasor": "modeller/obje/telefon-kulubesi/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.09"
+          ],
+          "geoOzet": "a31291c1b6b63f07",
+          "ucgen": 1724,
+          "olcu": [
+            2.262,
+            3.161,
+            2.288
+          ],
+          "glbBoyut": 157940
+        },
+        {
+          "klasor": "modeller/obje/telefon-kulubesi/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.2"
+          ],
+          "geoOzet": "4e1e714bd48d9358",
+          "ucgen": 2680,
+          "olcu": [
+            2.26,
+            3.16,
+            2.288
+          ],
+          "glbBoyut": 95496
+        }
+      ]
+    }
+  ]
+}
