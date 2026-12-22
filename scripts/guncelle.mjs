@@ -180,8 +180,8 @@ export default function olustur(secenek) { return modelKur(${JSON.stringify(m.id
     for (const s of surumler) s.g.traverse(n => n.geometry?.dispose?.());
     log(`model ${m.id}: ${kayit.surumler.length} sürüm`);
   }
-  // Seçili güncellemede listede olmayanlar eski kayıttan korunur
-  const tum = secili.length ? [...eski.modeller.filter(m => !katalog.some(k => k.id === m.id)), ...katalog] : katalog;
+  // Seçili güncellemede listede olmayanlar ve sabit (kaynak reposu olmayan) modeller eski kayıttan korunur
+  const tum = [...eski.modeller.filter(m => (secili.length || m.sabit) && !katalog.some(k => k.id === m.id)), ...katalog];
   tum.sort((a, b) => (a.kategori + a.id).localeCompare(b.kategori + b.id, "tr"));
   const kaynakOzet = Object.fromEntries(kaynakAdlari.map(a => [a, { repo: AYAR.kaynaklar[a].repo, surum: kaynak[a].surum, commit: kaynak[a].commit, tarih: kaynak[a].tarih }]));
   yaz(path.join(KOK, "katalog.json"), JSON.stringify({ guncelleme: new Date().toISOString(), kaynaklar: kaynakOzet, modeller: tum }, null, 2) + "\n");

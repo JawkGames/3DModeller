@@ -59,6 +59,30 @@
       ]
     },
     {
+      "id": "bisiklet",
+      "ad": "Bisiklet",
+      "kategori": "arac",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/arac/bisiklet",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/bisiklet",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 21802,
+          "olcu": [
+            0.571,
+            1.115,
+            1.853
+          ],
+          "glbBoyut": 1863868
+        }
+      ]
+    },
+    {
       "id": "kamyon",
       "ad": "Kamyon",
       "kategori": "arac",
@@ -98,6 +122,54 @@
             8.732
           ],
           "glbBoyut": 442396
+        }
+      ]
+    },
+    {
+      "id": "kayik",
+      "ad": "Ahşap Kayık",
+      "kategori": "arac",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/arac/kayik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/kayik",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 72720,
+          "olcu": [
+            1.751,
+            1.704,
+            4.933
+          ],
+          "glbBoyut": 6927568
+        }
+      ]
+    },
+    {
+      "id": "mobilet",
+      "ad": "Mobilet",
+      "kategori": "arac",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/arac/mobilet",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/mobilet",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 19316,
+          "olcu": [
+            0.604,
+            1.055,
+            1.764
+          ],
+          "glbBoyut": 1668368
         }
       ]
     },
@@ -532,6 +604,30 @@
       ]
     },
     {
+      "id": "abakus",
+      "ad": "Abaküs",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/abakus",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/abakus",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 5152,
+          "olcu": [
+            0.885,
+            1.365,
+            0.514
+          ],
+          "glbBoyut": 1247492
+        }
+      ]
+    },
+    {
       "id": "ahsap-dolap",
       "ad": "Ahşap Dolap",
       "kategori": "obje",
@@ -571,6 +667,1638 @@
             2.288
           ],
           "glbBoyut": 67964
+        }
+      ]
+    },
+    {
+      "id": "ahsap-masa",
+      "ad": "Ahşap Masa",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/ahsap-masa",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-masa",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 208,
+          "olcu": [
+            0.698,
+            0.732,
+            0.7
+          ],
+          "glbBoyut": 944880
+        }
+      ]
+    },
+    {
+      "id": "avize",
+      "ad": "Tavan Lambası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/avize",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/avize",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1180,
+          "olcu": [
+            0.504,
+            1.522,
+            0.501
+          ],
+          "glbBoyut": 893020
+        }
+      ]
+    },
+    {
+      "id": "ayakkabi",
+      "ad": "Ayakkabı",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/ayakkabi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ayakkabi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 284,
+          "olcu": [
+            0.156,
+            0.06,
+            0.241
+          ],
+          "glbBoyut": 183604
+        }
+      ]
+    },
+    {
+      "id": "baglama",
+      "ad": "Bağlama",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/baglama",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/baglama",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1750,
+          "olcu": [
+            0.26,
+            1.13,
+            0.177
+          ],
+          "glbBoyut": 385168
+        }
+      ]
+    },
+    {
+      "id": "balik-kilcigi",
+      "ad": "Balık Kılçığı",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/balik-kilcigi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/balik-kilcigi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 5648,
+          "olcu": [
+            0.203,
+            0.04,
+            0.527
+          ],
+          "glbBoyut": 474876
+        }
+      ]
+    },
+    {
+      "id": "besik",
+      "ad": "Beşik",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/besik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/besik",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3152,
+          "olcu": [
+            0.74,
+            0.752,
+            0.86
+          ],
+          "glbBoyut": 1198012
+        }
+      ]
+    },
+    {
+      "id": "bez-top",
+      "ad": "Bez Top",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/bez-top",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/bez-top",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2304,
+          "olcu": [
+            0.175,
+            0.175,
+            0.175
+          ],
+          "glbBoyut": 413928
+        }
+      ]
+    },
+    {
+      "id": "bohca",
+      "ad": "Bohça",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/bohca",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/bohca",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3000,
+          "olcu": [
+            0.481,
+            0.408,
+            0.445
+          ],
+          "glbBoyut": 603276
+        }
+      ]
+    },
+    {
+      "id": "capa",
+      "ad": "Gemi Çapası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/capa",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/capa",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2000,
+          "olcu": [
+            0.819,
+            1.221,
+            0.87
+          ],
+          "glbBoyut": 1027556
+        }
+      ]
+    },
+    {
+      "id": "cay-bardagi",
+      "ad": "Çay Bardağı",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/cay-bardagi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cay-bardagi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 672,
+          "olcu": [
+            0.12,
+            0.092,
+            0.102
+          ],
+          "glbBoyut": 254280
+        }
+      ]
+    },
+    {
+      "id": "caydanlik",
+      "ad": "Çaydanlık",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/caydanlik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/caydanlik",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 684,
+          "olcu": [
+            0.269,
+            0.221,
+            0.197
+          ],
+          "glbBoyut": 297264
+        }
+      ]
+    },
+    {
+      "id": "cember",
+      "ad": "Çember Oyuncağı",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/cember",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cember",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1008,
+          "olcu": [
+            0.021,
+            0.613,
+            0.613
+          ],
+          "glbBoyut": 243084
+        }
+      ]
+    },
+    {
+      "id": "cikrik",
+      "ad": "Çıkrık",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/cikrik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cikrik",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1578,
+          "olcu": [
+            0.914,
+            0.85,
+            0.603
+          ],
+          "glbBoyut": 1326628
+        }
+      ]
+    },
+    {
+      "id": "cuval",
+      "ad": "Çuval (ağzı bağlı)",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/cuval",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cuval",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1612,
+          "olcu": [
+            0.561,
+            0.678,
+            0.51
+          ],
+          "glbBoyut": 676096
+        }
+      ]
+    },
+    {
+      "id": "cuval-acik",
+      "ad": "Açık Çuval",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/cuval-acik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cuval-acik",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1764,
+          "olcu": [
+            0.551,
+            0.594,
+            0.501
+          ],
+          "glbBoyut": 514620
+        }
+      ]
+    },
+    {
+      "id": "cuval-yatik",
+      "ad": "Yatık Çuval",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/cuval-yatik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cuval-yatik",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3232,
+          "olcu": [
+            0.491,
+            0.222,
+            0.928
+          ],
+          "glbBoyut": 473432
+        }
+      ]
+    },
+    {
+      "id": "dikis-makinesi",
+      "ad": "Dikiş Makinesi",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/dikis-makinesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/dikis-makinesi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 4448,
+          "olcu": [
+            1.12,
+            1.057,
+            0.481
+          ],
+          "glbBoyut": 1238512
+        }
+      ]
+    },
+    {
+      "id": "dugun-fotografi",
+      "ad": "Çerçeveli Düğün Fotoğrafı",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/dugun-fotografi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/dugun-fotografi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 163,
+          "olcu": [
+            0.36,
+            0.46,
+            0.022
+          ],
+          "glbBoyut": 731428
+        }
+      ]
+    },
+    {
+      "id": "duvar-haritasi",
+      "ad": "Duvar Haritası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/duvar-haritasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/duvar-haritasi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 734,
+          "olcu": [
+            1.48,
+            1.016,
+            0.03
+          ],
+          "glbBoyut": 1067972
+        }
+      ]
+    },
+    {
+      "id": "el-arabasi",
+      "ad": "Ahşap El Arabası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/el-arabasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/el-arabasi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 4792,
+          "olcu": [
+            0.948,
+            1.387,
+            1.748
+          ],
+          "glbBoyut": 776724
+        }
+      ]
+    },
+    {
+      "id": "emaye-tencere",
+      "ad": "Emaye Tencere",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/emaye-tencere",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/emaye-tencere",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2856,
+          "olcu": [
+            0.319,
+            0.186,
+            0.388
+          ],
+          "glbBoyut": 1269636
+        }
+      ]
+    },
+    {
+      "id": "esya-anahtar",
+      "ad": "Demir Anahtar",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-anahtar",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-anahtar",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 4136,
+          "olcu": [
+            0.061,
+            0.125,
+            0.014
+          ],
+          "glbBoyut": 396044
+        }
+      ]
+    },
+    {
+      "id": "esya-at",
+      "ad": "Oyuncak At",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-at",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-at",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 10728,
+          "olcu": [
+            0.14,
+            0.114,
+            0.046
+          ],
+          "glbBoyut": 800672
+        }
+      ]
+    },
+    {
+      "id": "esya-cakmak",
+      "ad": "Çakmak",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-cakmak",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-cakmak",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3506,
+          "olcu": [
+            0.06,
+            0.092,
+            0.014
+          ],
+          "glbBoyut": 428828
+        }
+      ]
+    },
+    {
+      "id": "esya-can",
+      "ad": "Küçük Çan",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-can",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-can",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3934,
+          "olcu": [
+            0.123,
+            0.056,
+            0.048
+          ],
+          "glbBoyut": 411512
+        }
+      ]
+    },
+    {
+      "id": "esya-cay",
+      "ad": "Çay Takımı",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-cay",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-cay",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3804,
+          "olcu": [
+            0.102,
+            0.109,
+            0.102
+          ],
+          "glbBoyut": 309040
+        }
+      ]
+    },
+    {
+      "id": "esya-cezve",
+      "ad": "Cezve",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-cezve",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-cezve",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2720,
+          "olcu": [
+            0.174,
+            0.093,
+            0.08
+          ],
+          "glbBoyut": 328872
+        }
+      ]
+    },
+    {
+      "id": "esya-duduk",
+      "ad": "Düdük",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-duduk",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-duduk",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2632,
+          "olcu": [
+            0.085,
+            0.058,
+            0.017
+          ],
+          "glbBoyut": 366048
+        }
+      ]
+    },
+    {
+      "id": "esya-foto",
+      "ad": "Eski Fotoğraf",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-foto",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-foto",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1040,
+          "olcu": [
+            0.124,
+            0.09,
+            0.009
+          ],
+          "glbBoyut": 119576
+        }
+      ]
+    },
+    {
+      "id": "esya-gazoz",
+      "ad": "Gazoz Şişesi",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-gazoz",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-gazoz",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1760,
+          "olcu": [
+            0.087,
+            0.092,
+            0.067
+          ],
+          "glbBoyut": 212856
+        }
+      ]
+    },
+    {
+      "id": "esya-hazne",
+      "ad": "Gaz Haznesi",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-hazne",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-hazne",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 5656,
+          "olcu": [
+            0.096,
+            0.121,
+            0.097
+          ],
+          "glbBoyut": 571164
+        }
+      ]
+    },
+    {
+      "id": "esya-karne",
+      "ad": "Karne",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-karne",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-karne",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 864,
+          "olcu": [
+            0.122,
+            0.168,
+            0.013
+          ],
+          "glbBoyut": 115300
+        }
+      ]
+    },
+    {
+      "id": "esya-kasnak",
+      "ad": "Nakış Kasnağı",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-kasnak",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-kasnak",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 5592,
+          "olcu": [
+            0.176,
+            0.176,
+            0.026
+          ],
+          "glbBoyut": 543848
+        }
+      ]
+    },
+    {
+      "id": "esya-kibrit",
+      "ad": "Kibrit Kutusu",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-kibrit",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-kibrit",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 624,
+          "olcu": [
+            0.075,
+            0.037,
+            0.015
+          ],
+          "glbBoyut": 266312
+        }
+      ]
+    },
+    {
+      "id": "esya-lastik",
+      "ad": "Sapan Lastiği",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-lastik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-lastik",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 9464,
+          "olcu": [
+            0.114,
+            0.09,
+            0.15
+          ],
+          "glbBoyut": 665988
+        }
+      ]
+    },
+    {
+      "id": "esya-mektup",
+      "ad": "Mektup",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-mektup",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-mektup",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 816,
+          "olcu": [
+            0.15,
+            0.124,
+            0.009
+          ],
+          "glbBoyut": 134248
+        }
+      ]
+    },
+    {
+      "id": "esya-misket",
+      "ad": "Misket",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-misket",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-misket",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1520,
+          "olcu": [
+            0.016,
+            0.016,
+            0.016
+          ],
+          "glbBoyut": 146788
+        }
+      ]
+    },
+    {
+      "id": "esya-muhur",
+      "ad": "Mühür",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-muhur",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-muhur",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2294,
+          "olcu": [
+            0.035,
+            0.062,
+            0.072
+          ],
+          "glbBoyut": 232808
+        }
+      ]
+    },
+    {
+      "id": "esya-radyo",
+      "ad": "El Radyosu",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-radyo",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-radyo",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 5424,
+          "olcu": [
+            0.191,
+            0.135,
+            0.052
+          ],
+          "glbBoyut": 534348
+        }
+      ]
+    },
+    {
+      "id": "esya-saat",
+      "ad": "Köstekli Saat",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-saat",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-saat",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 5510,
+          "olcu": [
+            0.064,
+            0.079,
+            0.011
+          ],
+          "glbBoyut": 553844
+        }
+      ]
+    },
+    {
+      "id": "esya-takke",
+      "ad": "Takke",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-takke",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-takke",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 6962,
+          "olcu": [
+            0.181,
+            0.089,
+            0.17
+          ],
+          "glbBoyut": 618988
+        }
+      ]
+    },
+    {
+      "id": "esya-tarak",
+      "ad": "Tarak",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-tarak",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-tarak",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3744,
+          "olcu": [
+            0.108,
+            0.086,
+            0.008
+          ],
+          "glbBoyut": 508880
+        }
+      ]
+    },
+    {
+      "id": "esya-tebesir",
+      "ad": "Tebeşir",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-tebesir",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-tebesir",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 704,
+          "olcu": [
+            0.053,
+            0.01,
+            0.01
+          ],
+          "glbBoyut": 123932
+        }
+      ]
+    },
+    {
+      "id": "esya-tel",
+      "ad": "Tel",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-tel",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-tel",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1968,
+          "olcu": [
+            0.077,
+            0.185,
+            0.015
+          ],
+          "glbBoyut": 380552
+        }
+      ]
+    },
+    {
+      "id": "esya-telsiz",
+      "ad": "Telsiz",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-telsiz",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-telsiz",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 5616,
+          "olcu": [
+            0.076,
+            0.229,
+            0.038
+          ],
+          "glbBoyut": 569760
+        }
+      ]
+    },
+    {
+      "id": "esya-tesbih",
+      "ad": "Tesbih",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-tesbih",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-tesbih",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 12348,
+          "olcu": [
+            0.114,
+            0.156,
+            0.011
+          ],
+          "glbBoyut": 884780
+        }
+      ]
+    },
+    {
+      "id": "esya-yagtenekesi",
+      "ad": "Yağ Tenekesi",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-yagtenekesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-yagtenekesi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3360,
+          "olcu": [
+            0.128,
+            0.199,
+            0.088
+          ],
+          "glbBoyut": 436228
+        }
+      ]
+    },
+    {
+      "id": "esya-zar",
+      "ad": "Zar",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-zar",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-zar",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2464,
+          "olcu": [
+            0.034,
+            0.018,
+            0.022
+          ],
+          "glbBoyut": 246800
+        }
+      ]
+    },
+    {
+      "id": "esya-zil",
+      "ad": "El Zili",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-zil",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-zil",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3540,
+          "olcu": [
+            0.088,
+            0.142,
+            0.088
+          ],
+          "glbBoyut": 386136
+        }
+      ]
+    },
+    {
+      "id": "esya-zurna",
+      "ad": "Zurna",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/esya-zurna",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/esya-zurna",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3640,
+          "olcu": [
+            0.375,
+            0.08,
+            0.081
+          ],
+          "glbBoyut": 439172
+        }
+      ]
+    },
+    {
+      "id": "filika-demiri",
+      "ad": "Dört Kollu Çapa",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/filika-demiri",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/filika-demiri",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1710,
+          "olcu": [
+            0.445,
+            0.476,
+            0.445
+          ],
+          "glbBoyut": 380656
+        }
+      ]
+    },
+    {
+      "id": "gaz-lambasi",
+      "ad": "Gaz Lambası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/gaz-lambasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/gaz-lambasi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 650,
+          "olcu": [
+            0.124,
+            0.196,
+            0.124
+          ],
+          "glbBoyut": 295160
+        }
+      ]
+    },
+    {
+      "id": "gugum",
+      "ad": "Süt Güğümü",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/gugum",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/gugum",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 5514,
+          "olcu": [
+            0.396,
+            0.662,
+            0.342
+          ],
+          "glbBoyut": 921136
+        }
+      ]
+    },
+    {
+      "id": "karpuz-sergisi",
+      "ad": "Karpuz Sergisi",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/karpuz-sergisi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/karpuz-sergisi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 27120,
+          "olcu": [
+            2.114,
+            0.523,
+            1.683
+          ],
+          "glbBoyut": 3409424
+        }
+      ]
+    },
+    {
+      "id": "karyola",
+      "ad": "Pirinç Karyola",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/karyola",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/karyola",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 14984,
+          "olcu": [
+            1.132,
+            1.312,
+            2.018
+          ],
+          "glbBoyut": 4069300
+        }
+      ]
+    },
+    {
+      "id": "kufe",
+      "ad": "Küfe",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/kufe",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kufe",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 16984,
+          "olcu": [
+            0.496,
+            0.536,
+            0.505
+          ],
+          "glbBoyut": 1769284
+        }
+      ]
+    },
+    {
+      "id": "kure-dunya",
+      "ad": "Dünya Küresi",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/kure-dunya",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kure-dunya",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2836,
+          "olcu": [
+            0.311,
+            0.485,
+            0.308
+          ],
+          "glbBoyut": 1018552
+        }
+      ]
+    },
+    {
+      "id": "kus-kafesi",
+      "ad": "Kuş Kafesi",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/kus-kafesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kus-kafesi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 4880,
+          "olcu": [
+            0.272,
+            0.362,
+            0.271
+          ],
+          "glbBoyut": 499556
+        }
+      ]
+    },
+    {
+      "id": "lastik-tekerlek",
+      "ad": "Araba Lastiği",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/lastik-tekerlek",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/lastik-tekerlek",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 9628,
+          "olcu": [
+            0.644,
+            0.187,
+            0.628
+          ],
+          "glbBoyut": 1248244
+        }
+      ]
+    },
+    {
+      "id": "mermer-masa",
+      "ad": "Mermer Kahve Masası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/mermer-masa",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/mermer-masa",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1060,
+          "olcu": [
+            0.72,
+            0.72,
+            0.72
+          ],
+          "glbBoyut": 928456
+        }
+      ]
+    },
+    {
+      "id": "nargile",
+      "ad": "Nargile",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/nargile",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/nargile",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1648,
+          "olcu": [
+            0.366,
+            0.616,
+            0.403
+          ],
+          "glbBoyut": 426640
+        }
+      ]
+    },
+    {
+      "id": "ocak",
+      "ad": "Taş Ocak",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/ocak",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ocak",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 9812,
+          "olcu": [
+            1.8,
+            2.5,
+            0.935
+          ],
+          "glbBoyut": 4582776
+        }
+      ]
+    },
+    {
+      "id": "okul-cani",
+      "ad": "Pirinç Çan",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/okul-cani",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/okul-cani",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 872,
+          "olcu": [
+            0.238,
+            0.23,
+            0.238
+          ],
+          "glbBoyut": 296300
+        }
+      ]
+    },
+    {
+      "id": "okul-cantasi",
+      "ad": "Okul Çantası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/okul-cantasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/okul-cantasi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 502,
+          "olcu": [
+            0.242,
+            0.488,
+            0.098
+          ],
+          "glbBoyut": 279388
+        }
+      ]
+    },
+    {
+      "id": "okul-sandalyesi",
+      "ad": "Hasır Sandalye",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/okul-sandalyesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/okul-sandalyesi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 480,
+          "olcu": [
+            0.44,
+            0.924,
+            0.505
+          ],
+          "glbBoyut": 1080784
+        }
+      ]
+    },
+    {
+      "id": "okul-sirasi",
+      "ad": "Okul Sırası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/okul-sirasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/okul-sirasi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 668,
+          "olcu": [
+            1.17,
+            0.793,
+            0.93
+          ],
+          "glbBoyut": 1082308
+        }
+      ]
+    },
+    {
+      "id": "okul-sobasi",
+      "ad": "Odun Sobası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/okul-sobasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/okul-sobasi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1428,
+          "olcu": [
+            0.95,
+            0.706,
+            1.0
+          ],
+          "glbBoyut": 1123792
+        }
+      ]
+    },
+    {
+      "id": "onluk",
+      "ad": "Okul Önlüğü",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/onluk",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/onluk",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1256,
+          "olcu": [
+            0.493,
+            0.631,
+            0.155
+          ],
+          "glbBoyut": 930060
         }
       ]
     },
@@ -704,6 +2432,222 @@
       ]
     },
     {
+      "id": "plastik-sandalye",
+      "ad": "Plastik Sandalye",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/plastik-sandalye",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/plastik-sandalye",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 6428,
+          "olcu": [
+            0.593,
+            0.867,
+            0.648
+          ],
+          "glbBoyut": 698200
+        }
+      ]
+    },
+    {
+      "id": "saban",
+      "ad": "Saban",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/saban",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/saban",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 7134,
+          "olcu": [
+            0.485,
+            0.811,
+            2.274
+          ],
+          "glbBoyut": 1252612
+        }
+      ]
+    },
+    {
+      "id": "samandira",
+      "ad": "Şamandıra",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/samandira",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/samandira",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3192,
+          "olcu": [
+            0.42,
+            0.633,
+            0.42
+          ],
+          "glbBoyut": 724116
+        }
+      ]
+    },
+    {
+      "id": "sedir",
+      "ad": "Sedir",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/sedir",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/sedir",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1228,
+          "olcu": [
+            2.0,
+            0.957,
+            0.761
+          ],
+          "glbBoyut": 3910264
+        }
+      ]
+    },
+    {
+      "id": "sele",
+      "ad": "Üzüm Selesi",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/sele",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/sele",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 23648,
+          "olcu": [
+            0.602,
+            0.195,
+            0.629
+          ],
+          "glbBoyut": 1982200
+        }
+      ]
+    },
+    {
+      "id": "semaver",
+      "ad": "Semaver",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/semaver",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/semaver",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2966,
+          "olcu": [
+            0.45,
+            0.762,
+            0.395
+          ],
+          "glbBoyut": 1300200
+        }
+      ]
+    },
+    {
+      "id": "sepet-elma",
+      "ad": "Elma Sepeti",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/sepet-elma",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/sepet-elma",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3444,
+          "olcu": [
+            0.347,
+            0.375,
+            0.332
+          ],
+          "glbBoyut": 1152628
+        }
+      ]
+    },
+    {
+      "id": "sise",
+      "ad": "Cam Şişe",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/sise",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/sise",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1032,
+          "olcu": [
+            0.066,
+            0.239,
+            0.066
+          ],
+          "glbBoyut": 138572
+        }
+      ]
+    },
+    {
+      "id": "soba-kahve",
+      "ad": "Döküm Soba",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/soba-kahve",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/soba-kahve",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1926,
+          "olcu": [
+            0.464,
+            2.634,
+            0.818
+          ],
+          "glbBoyut": 1078756
+        }
+      ]
+    },
+    {
       "id": "sokak-lambasi",
       "ad": "Sokak Lambası",
       "kategori": "obje",
@@ -747,6 +2691,54 @@
       ]
     },
     {
+      "id": "tabela",
+      "ad": "Kâğıt Tabela",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/tabela",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/tabela",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 300,
+          "olcu": [
+            0.4,
+            0.77,
+            0.03
+          ],
+          "glbBoyut": 90348
+        }
+      ]
+    },
+    {
+      "id": "tavla",
+      "ad": "Tavla",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/tavla",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/tavla",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 5272,
+          "olcu": [
+            0.504,
+            0.048,
+            0.48
+          ],
+          "glbBoyut": 1286196
+        }
+      ]
+    },
+    {
       "id": "telefon-kulubesi",
       "ad": "Telefon Kulübesi",
       "kategori": "obje",
@@ -786,6 +2778,126 @@
             2.288
           ],
           "glbBoyut": 95496
+        }
+      ]
+    },
+    {
+      "id": "terek",
+      "ad": "Bakır Kaplı Raf",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/terek",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/terek",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3234,
+          "olcu": [
+            1.4,
+            0.454,
+            0.275
+          ],
+          "glbBoyut": 1319468
+        }
+      ]
+    },
+    {
+      "id": "testi",
+      "ad": "Toprak Testi",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/testi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/testi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 3060,
+          "olcu": [
+            0.254,
+            0.405,
+            0.241
+          ],
+          "glbBoyut": 312380
+        }
+      ]
+    },
+    {
+      "id": "un-ambari",
+      "ad": "Un Ambarı",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/un-ambari",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/un-ambari",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 772,
+          "olcu": [
+            1.05,
+            0.888,
+            0.6
+          ],
+          "glbBoyut": 3734900
+        }
+      ]
+    },
+    {
+      "id": "uzerlik",
+      "ad": "Üzerlik",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/uzerlik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/uzerlik",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 1726,
+          "olcu": [
+            0.24,
+            0.242,
+            0.012
+          ],
+          "glbBoyut": 412200
+        }
+      ]
+    },
+    {
+      "id": "yer-sofrasi",
+      "ad": "Yer Sofrası",
+      "kategori": "obje",
+      "aciklama": "KARASU oyunundan.",
+      "klasor": "modeller/obje/yer-sofrasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/yer-sofrasi",
+          "kaynaklar": [
+            "Karasu"
+          ],
+          "surum": [],
+          "ucgen": 2708,
+          "olcu": [
+            1.64,
+            0.351,
+            1.64
+          ],
+          "glbBoyut": 1332848
         }
       ]
     }

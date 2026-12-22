@@ -16,6 +16,9 @@ JawkGames oyunlarındaki kodla çizilmiş 3D modellerin arşivi. Kullanıcı Tü
 - Aynı/farklı tespiti: dünya konumu + renk özetiyle (`geoOzet`). Aynıysa tek klasör, farklıysa kaynak başına alt klasör.
 - `motor/`, `modeller/`, `katalog.json`, README listesi elle düzenlenmez; betik yeniden yazar.
 
+## Sabit modeller
+`katalog.json`da `sabit: true` olanlar (KARASU) tek dosyalık oyundan bir kez çıkarıldı; yalnız `model.glb` + `README.md`, "güncelle" bunlara dokunmaz.
+
 ## Kurallar
 - Kategori klasörleri: cevre, obje, arac, karakter, silah. Model id: küçük harf, Türkçe karaktersiz, tireli (`koy-evi`).
 - Görsel test / ekran görüntüsü yok; `node --check` yeter.
