@@ -1,17 +1,17 @@
 {
-  "guncelleme": "2026-12-22T13:04:32.924Z",
+  "guncelleme": "2026-12-22T13:12:43.747Z",
   "kaynaklar": {
     "kameraoyunu": {
       "repo": "JawkGames/kameraoyunu",
-      "surum": "0.09",
-      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
-      "tarih": "2026-12-20T19:20:35+00:00"
+      "surum": "0.10",
+      "commit": "5b6bbe5f826eb695ff5546b05f7642a5453aa4e2",
+      "tarih": "2026-12-22T13:12:19+00:00"
     },
     "interactivegame": {
       "repo": "JawkGames/InteractiveGame",
-      "surum": "6.2",
-      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
-      "tarih": "2026-12-22T15:50:13+03:00"
+      "surum": "6.3",
+      "commit": "897b27865cf97c491eca9d819ee5ca46b6424c93",
+      "tarih": "2026-12-22T13:12:16+00:00"
     }
   },
   "modeller": [
@@ -28,7 +28,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "a1c16ff262205d1b",
           "ucgen": 4928,
@@ -45,7 +45,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "384a41a140e097a4",
           "ucgen": 10304,
@@ -71,7 +71,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "6a77e9c218d8b1c6",
           "ucgen": 7152,
@@ -88,7 +88,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "cbbe3a7439351be3",
           "ucgen": 12720,
@@ -114,7 +114,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "2ed6379456b130d7",
           "ucgen": 1080,
@@ -131,7 +131,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "d2c2115e22c5b71e",
           "ucgen": 2320,
@@ -157,7 +157,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "6ea5f3cad5c2f300",
           "ucgen": 6146,
@@ -174,7 +174,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "a20f8b2977b71b10",
           "ucgen": 1908,
@@ -184,6 +184,49 @@
             4.32
           ],
           "glbBoyut": 172216
+        }
+      ]
+    },
+    {
+      "id": "cesme",
+      "ad": "Süs Çeşmesi",
+      "kategori": "cevre",
+      "aciklama": "Köy meydanının ortasındaki havuzlu süs çeşmesi, çiçek tarhı ve fıskiyesiyle (Saklambaç köyü).",
+      "klasor": "modeller/cevre/cesme",
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/cesme/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.10"
+          ],
+          "geoOzet": "08227a0568cabcce",
+          "ucgen": 7088,
+          "olcu": [
+            6.15,
+            2.96,
+            6.14
+          ],
+          "glbBoyut": 249124
+        },
+        {
+          "klasor": "modeller/cevre/cesme/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.3"
+          ],
+          "geoOzet": "1285a1b184c364bb",
+          "ucgen": 24408,
+          "olcu": [
+            6.15,
+            2.96,
+            6.14
+          ],
+          "glbBoyut": 777596
         }
       ]
     },
@@ -200,7 +243,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "e869f3eae49efebd",
           "ucgen": 4352,
@@ -217,7 +260,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "4f2eb7b0c0e85ce9",
           "ucgen": 6184,
@@ -243,9 +286,9 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
-          "geoOzet": "c1ff36a7e4ee73ec",
+          "geoOzet": "29769963e8520156",
           "ucgen": 2928,
           "olcu": [
             4.947,
@@ -260,7 +303,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "61d0ce0f1d8fa488",
           "ucgen": 11228,
@@ -286,7 +329,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "88c9a0867f938398",
           "ucgen": 12708,
@@ -303,7 +346,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "cf53987c23ce36e8",
           "ucgen": 17732,
@@ -329,7 +372,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "c90c2cd70cc63c44",
           "ucgen": 180,
@@ -346,7 +389,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "7c6086e36d58d431",
           "ucgen": 980,
@@ -372,7 +415,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "796d1b4e80ab5bc0",
           "ucgen": 21036,
@@ -389,7 +432,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "b8917c6bde5ddc40",
           "ucgen": 39634,
@@ -415,7 +458,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "354e07d756e65507",
           "ucgen": 612788,
@@ -432,7 +475,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "623b30fd7937a392",
           "ucgen": 893756,
@@ -458,7 +501,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "bc40803f5d491445",
           "ucgen": 3232,
@@ -475,7 +518,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "c996436d77883e91",
           "ucgen": 7716,
@@ -501,7 +544,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "876dc93a3ae62080",
           "ucgen": 1308,
@@ -518,7 +561,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "6824c3c5bfc6e820",
           "ucgen": 1860,
@@ -528,6 +571,178 @@
             2.288
           ],
           "glbBoyut": 67964
+        }
+      ]
+    },
+    {
+      "id": "park-banki",
+      "ad": "Park Bankı",
+      "kategori": "obje",
+      "aciklama": "Ahşap oturaklı, demir ayaklı park bankı (Saklambaç köyü meydanı).",
+      "klasor": "modeller/obje/park-banki",
+      "surumler": [
+        {
+          "klasor": "modeller/obje/park-banki/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.10"
+          ],
+          "geoOzet": "120127bd18aadbb6",
+          "ucgen": 48,
+          "olcu": [
+            1.8,
+            1,
+            0.525
+          ],
+          "glbBoyut": 5188
+        },
+        {
+          "klasor": "modeller/obje/park-banki/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.3"
+          ],
+          "geoOzet": "537dcbe2eb180736",
+          "ucgen": 176,
+          "olcu": [
+            1.8,
+            1,
+            0.525
+          ],
+          "glbBoyut": 13072
+        }
+      ]
+    },
+    {
+      "id": "pazar-tezgahi",
+      "ad": "Pazar Tezgâhı",
+      "kategori": "obje",
+      "aciklama": "Çizgili tenteli, meyveli pazar tezgâhı (Saklambaç köyü pazarı).",
+      "klasor": "modeller/obje/pazar-tezgahi",
+      "surumler": [
+        {
+          "klasor": "modeller/obje/pazar-tezgahi/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.10"
+          ],
+          "geoOzet": "027b9517fc674e0f",
+          "ucgen": 4472,
+          "olcu": [
+            5.47,
+            3.44,
+            3.6
+          ],
+          "glbBoyut": 289940
+        },
+        {
+          "klasor": "modeller/obje/pazar-tezgahi/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.3"
+          ],
+          "geoOzet": "e7e66247e13bf740",
+          "ucgen": 5736,
+          "olcu": [
+            5.47,
+            3.44,
+            3.6
+          ],
+          "glbBoyut": 189032
+        }
+      ]
+    },
+    {
+      "id": "piknik-masasi",
+      "ad": "Piknik Masası",
+      "kategori": "obje",
+      "aciklama": "Oturaklı ahşap piknik masası, örtüsü ve üstündekilerle (Saklambaç köyü piknik alanı).",
+      "klasor": "modeller/obje/piknik-masasi",
+      "surumler": [
+        {
+          "klasor": "modeller/obje/piknik-masasi/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.10"
+          ],
+          "geoOzet": "24d73986c39448fe",
+          "ucgen": 1300,
+          "olcu": [
+            3.6,
+            1.645,
+            3.05
+          ],
+          "glbBoyut": 101188
+        },
+        {
+          "klasor": "modeller/obje/piknik-masasi/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.3"
+          ],
+          "geoOzet": "0a765b559cd92f80",
+          "ucgen": 2840,
+          "olcu": [
+            3.6,
+            1.645,
+            3.05
+          ],
+          "glbBoyut": 107424
+        }
+      ]
+    },
+    {
+      "id": "sokak-lambasi",
+      "ad": "Sokak Lambası",
+      "kategori": "obje",
+      "aciklama": "Kafesli başlıklı demir sokak lambası (Saklambaç köyü).",
+      "klasor": "modeller/obje/sokak-lambasi",
+      "surumler": [
+        {
+          "klasor": "modeller/obje/sokak-lambasi/kameraoyunu",
+          "kaynaklar": [
+            "JawkGames/kameraoyunu"
+          ],
+          "surum": [
+            "0.10"
+          ],
+          "geoOzet": "8771f70843572d4f",
+          "ucgen": 1022,
+          "olcu": [
+            0.723,
+            5.21,
+            0.76
+          ],
+          "glbBoyut": 38964
+        },
+        {
+          "klasor": "modeller/obje/sokak-lambasi/interactivegame",
+          "kaynaklar": [
+            "JawkGames/InteractiveGame"
+          ],
+          "surum": [
+            "6.3"
+          ],
+          "geoOzet": "cd3f48549c4cc9d6",
+          "ucgen": 2412,
+          "olcu": [
+            0.76,
+            5.21,
+            0.76
+          ],
+          "glbBoyut": 74828
         }
       ]
     },
@@ -544,7 +759,7 @@
             "JawkGames/kameraoyunu"
           ],
           "surum": [
-            "0.09"
+            "0.10"
           ],
           "geoOzet": "a31291c1b6b63f07",
           "ucgen": 1724,
@@ -561,7 +776,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.2"
+            "6.3"
           ],
           "geoOzet": "4e1e714bd48d9358",
           "ucgen": 2680,

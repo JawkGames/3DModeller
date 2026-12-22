@@ -3,9 +3,9 @@
     {
       "oyun": "Interactive Game",
       "repo": "JawkGames/InteractiveGame",
-      "surum": "6.2",
-      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
-      "tarih": "2026-12-22T15:50:13+03:00",
+      "surum": "6.3",
+      "commit": "897b27865cf97c491eca9d819ee5ca46b6424c93",
+      "tarih": "2026-12-22T13:12:16+00:00",
       "dosya": "cevre.js",
       "fonksiyonlar": [
         {
@@ -15,7 +15,7 @@
             159
           ],
           "ozet": "95e5b7513b6ac46d",
-          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/cevre.js#L153-L159"
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/cevre.js#L153-L159"
         }
       ],
       "tarif": "O.cevre.agacL(B.doga, 0, 0, 1.55, \"yaprak\");",

@@ -23,6 +23,9 @@ const sha = v => crypto.createHash("sha256").update(v).digest("hex").slice(0, 16
 const yaz = (d, v) => { fs.mkdirSync(path.dirname(d), { recursive: true }); fs.writeFileSync(d, v); };
 const log = (...a) => console.log(...a);
 
+// Tarif: kaynağa özel kurulum satırı varsa o (ör. iki oyunda farklı renk), yoksa ortak satır
+const tarifAl = (m, ad) => (m.kurKaynak && m.kurKaynak[ad]) || m.kur;
+
 // 1) Kaynakları çek
 function kaynakCek(ad, k) {
   let dizin = yerel[ad];
@@ -72,7 +75,7 @@ function motorYaz(kay, k, modeller) {
   ortakAd.forEach((a, i) => ice.push(`import ortak${i} from ${JSON.stringify(k.ortak[a])};`));
   oyunDosyalari.forEach((d, i) => ice.push(`import oyun${i} from ${JSON.stringify("./" + d)};`));
   const hazir = ortakAd.map((a, i) => `if (!O.${a}) O.${a} = ortak${i}(O);`).join(" ");
-  const tarif = modeller.map(x => `  ${JSON.stringify(x.id)}: { dosya: ${JSON.stringify(x.dosya || null)}, kovalar: ${JSON.stringify(x.kovalar)}, ortala: ${x.ortala !== false}, kaynak: ${JSON.stringify(kay.ad)},\n    kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { ${x.kur} } }`).join(",\n");
+  const tarif = modeller.map(x => `  ${JSON.stringify(x.id)}: { dosya: ${JSON.stringify(x.dosya || null)}, kovalar: ${JSON.stringify(x.kovalar)}, ortala: ${x.ortala !== false}, kaynak: ${JSON.stringify(kay.ad)},\n    kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { ${tarifAl(x, kay.ad)} } }`).join(",\n");
   const metin = `// ${k.ad} (${k.repo}) arşiv motoru — kendiliğinden üretildi (scripts/guncelle.mjs), elle düzenleme güncellemede silinir.
 // Kaynak: ${kay.surum} @ ${kay.commit} (${kay.tarih})
 ${ice.join("\n")}
@@ -140,7 +143,7 @@ const KATEGORI = { cevre: "Çevre", obje: "Obje", karakter: "Karakter", silah: "
         return { oyun: k.ad, repo: k.repo, surum: kay.surum, commit: kay.commit, tarih: kay.tarih, dosya,
           fonksiyonlar: (m.fonksiyonlar || []).map(f => ({ ad: f, satir: fn[f]?.satir || null, ozet: fn[f]?.ozet || null,
             link: fn[f] ? `https://github.com/${k.repo}/blob/${kay.commit}/${dosya}#L${fn[f].satir[0]}-L${fn[f].satir[1]}` : null })),
-          tarif: m.kur, sahteKullanilan: s.sahteKullanilan };
+          tarif: tarifAl(m, s.ad), sahteKullanilan: s.sahteKullanilan };
       });
       const derinlik = path.relative(hedef, KOK).split(path.sep).join("/");
       const yorum = kaynaklar.map(x => `//   ${x.repo} ${x.surum} @ ${x.commit.slice(0, 7)} — ${x.dosya}: ${x.fonksiyonlar.map(f => f.ad + (f.satir ? ` (satır ${f.satir[0]}-${f.satir[1]})` : "")).join(", ")}`).join("\n");

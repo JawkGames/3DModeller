@@ -2,66 +2,328 @@
   "aciklama": "3DModeller kaynak listesi. Yeni model = modeller listesine yeni satır. Yeni oyun = kaynaklar'a yeni satır. 'node scripts/guncelle.mjs' her şeyi oyunların son hâlinden yeniden üretir.",
   "kaynaklar": {
     "kameraoyunu": {
-      "repo": "JawkGames/kameraoyunu", "dal": "main", "ad": "Kamera Oyunu",
-      "sayfa": "index.html", "surumDeseni": "const SURUM = \"([^\"]+)\"",
-      "motor": "ortak", "ortak": { "cevre": "./cevre.js" }
+      "repo": "JawkGames/kameraoyunu",
+      "dal": "main",
+      "ad": "Kamera Oyunu",
+      "sayfa": "index.html",
+      "surumDeseni": "const SURUM = \"([^\"]+)\"",
+      "motor": "ortak",
+      "ortak": {
+        "cevre": "./cevre.js"
+      }
     },
     "interactivegame": {
-      "repo": "JawkGames/InteractiveGame", "dal": "main", "ad": "Interactive Game",
-      "sayfa": "index.html", "surumDeseni": "const SURUM = \"([^\"]+)\"",
-      "motor": "ortak", "ortak": { "cevre": "./cevre.js" }
+      "repo": "JawkGames/InteractiveGame",
+      "dal": "main",
+      "ad": "Interactive Game",
+      "sayfa": "index.html",
+      "surumDeseni": "const SURUM = \"([^\"]+)\"",
+      "motor": "ortak",
+      "ortak": {
+        "cevre": "./cevre.js"
+      }
     }
   },
   "motorlar": {
     "ortak": {
-      "adlar": ["THREE", "R", "CANLI", "PI", "p", "birlestir", "yuz", "yuzeyli", "yuzBul", "yuzeyZaman", "yuzeyDoku", "kure", "sil", "koni", "kapsul", "simit", "yKutu", "kupEkle", "dokuYap",
-        "mPlastik", "mPelus", "mBoya", "mCam", "mKumas", "mDokuma", "mTen", "mGoz", "mParlak", "mMetal", "mCelik", "mElmas", "N", "sade", "geoInce", "dogaInce", "grafikDuzeyi", "govdeOr", "rast", "sinirla", "yaklas"],
-      "degistir": { "cizer": "{ capabilities: { getMaxAnisotropy: () => 8 } }" }
+      "adlar": [
+        "THREE",
+        "R",
+        "CANLI",
+        "PI",
+        "p",
+        "birlestir",
+        "yuz",
+        "yuzeyli",
+        "yuzBul",
+        "yuzeyZaman",
+        "yuzeyDoku",
+        "kure",
+        "sil",
+        "koni",
+        "kapsul",
+        "simit",
+        "yKutu",
+        "kupEkle",
+        "dokuYap",
+        "mPlastik",
+        "mPelus",
+        "mBoya",
+        "mCam",
+        "mKumas",
+        "mDokuma",
+        "mTen",
+        "mGoz",
+        "mParlak",
+        "mMetal",
+        "mCelik",
+        "mElmas",
+        "N",
+        "sade",
+        "geoInce",
+        "dogaInce",
+        "grafikDuzeyi",
+        "govdeOr",
+        "rast",
+        "sinirla",
+        "yaklas"
+      ],
+      "degistir": {
+        "cizer": "{ capabilities: { getMaxAnisotropy: () => 8 } }"
+      }
     }
   },
   "kovalar": {
-    "saklambac": { "doga": "cevre.dogal", "plastik": "mPlastik", "boya": "mBoya", "cam": "mCam", "celik": "mCelik", "parlak": "mParlak", "kaba": "mPlastik" },
-    "doga": { "doga": "cevre.dogal", "plastik": "mPlastik" }
+    "saklambac": {
+      "doga": "cevre.dogal",
+      "plastik": "mPlastik",
+      "boya": "mBoya",
+      "cam": "mCam",
+      "celik": "mCelik",
+      "parlak": "mParlak",
+      "kaba": "mPlastik"
+    },
+    "doga": {
+      "doga": "cevre.dogal",
+      "plastik": "mPlastik"
+    }
   },
   "modeller": [
-    { "id": "koy-evi", "kategori": "cevre", "ad": "Köy Evi", "aciklama": "İçi mobilyalı, açılır kapılı, dış merdivenli ve çatı teraslı köy evi (Saklambaç köyü).",
-      "dosya": "saklambac.js", "fonksiyonlar": ["evKur", "evDetay"], "kovalar": "saklambac",
-      "kur": "F.evKur(B, 0, 0, 6.6, 5.6, 3.4, 0xfff0d2, R.kirmizi); F.evDetay(B, D.yapilar.ev.at(-1));" },
-    { "id": "kargo-konteyneri", "kategori": "cevre", "ad": "Kargo Konteyneri", "aciklama": "İçine girilen, üstüne merdivenle çıkılan oluklu kargo konteyneri (Saklambaç köyü).",
-      "dosya": "saklambac.js", "fonksiyonlar": ["konteynerKur", "konteynerDetay"], "kovalar": "saklambac",
-      "kur": "F.konteynerKur(B, 0, 0, 4.4, 6.8, 3.2, 0x2ec4b6); F.konteynerDetay(B, D.yapilar.konteyner.at(-1));" },
-    { "id": "gozetleme-kulesi", "kategori": "cevre", "ad": "Ahşap Gözetleme Kulesi", "aciklama": "Merdivenli, korkuluklu, çatılı ahşap gözetleme kulesi / ağaç ev (Saklambaç köyü).",
-      "dosya": "saklambac.js", "fonksiyonlar": ["kuleKur", "kuleDetay"], "kovalar": "saklambac",
-      "kur": "F.kuleKur(B, 0, 0, 3.2); F.kuleDetay(B, D.yapilar.kule.at(-1));" },
-    { "id": "kamp-cadiri", "kategori": "cevre", "ad": "Kamp Çadırı", "aciklama": "Piknik alanındaki kamp çadırı (Saklambaç köyü).",
-      "dosya": "saklambac.js", "fonksiyonlar": ["cadirKur", "cadirDetay"], "kovalar": "saklambac",
-      "kur": "F.cadirKur(B, 0, 0, R.turuncu); F.cadirDetay(B, D.yapilar.cadir.at(-1));" },
-    { "id": "telefon-kulubesi", "kategori": "obje", "ad": "Telefon Kulübesi", "aciklama": "Kapısı açılan, içine girilen kırmızı telefon kulübesi (Saklambaç köyü).",
-      "dosya": "saklambac.js", "fonksiyonlar": ["dolapKur"], "kovalar": "saklambac",
-      "kur": "F.dolapKur(B, 0, 0, R.kirmizi, true);" },
-    { "id": "ahsap-dolap", "kategori": "obje", "ad": "Ahşap Dolap", "aciklama": "Kapısı açılan, içine saklanılan ahşap dolap (Saklambaç köyü).",
-      "dosya": "saklambac.js", "fonksiyonlar": ["dolapKur"], "kovalar": "saklambac",
-      "kur": "F.dolapKur(B, 0, 0, 0x8f5e38, false);" },
-    { "id": "kamyon", "kategori": "arac", "ad": "Kamyon", "aciklama": "Köy meydanında duran kasalı kamyon (Saklambaç köyü).",
-      "dosya": "saklambac.js", "fonksiyonlar": ["aracKur", "aracDetay"], "kovalar": "saklambac",
-      "kur": "F.aracKur(B, \"kamyon\", 0, 0, R.sari); F.aracDetay(B, D.yapilar.arac.at(-1));" },
-    { "id": "binek-araba", "kategori": "arac", "ad": "Binek Araba", "aciklama": "Köy sokağında park etmiş binek araba (Saklambaç köyü).",
-      "dosya": "saklambac.js", "fonksiyonlar": ["aracKur", "aracDetay"], "kovalar": "saklambac",
-      "kur": "F.aracKur(B, \"araba\", 0, 0, R.kirmizi); F.aracDetay(B, D.yapilar.arac.at(-1));" },
-    { "id": "yaprakli-agac", "kategori": "cevre", "ad": "Yapraklı Ağaç", "aciklama": "Ortak doğa kütüphanesinin yapraklı ağacı (köyde ve birçok oyunda).",
-      "dosya": null, "kaynakDosya": "cevre.js", "fonksiyonlar": ["agacL"], "kovalar": "doga",
-      "kur": "O.cevre.agacL(B.doga, 0, 0, 1.55, \"yaprak\");" },
-    { "id": "cam-agaci", "kategori": "cevre", "ad": "Çam Ağacı", "aciklama": "Ortak doğa kütüphanesinin çam ağacı (köyde ve birçok oyunda).",
-      "dosya": null, "kaynakDosya": "cevre.js", "fonksiyonlar": ["agacL"], "kovalar": "doga",
-      "kur": "O.cevre.agacL(B.doga, 0, 0, 1.63, \"cam\");" },
-    { "id": "cali", "kategori": "cevre", "ad": "Çalı Öbeği", "aciklama": "Ortak doğa kütüphanesinin çalı öbeği (köyde saklanılan çalılar).",
-      "dosya": null, "kaynakDosya": "cevre.js", "fonksiyonlar": ["caliL"], "kovalar": "doga",
-      "kur": "O.cevre.caliL(B.doga, 0, 0, 2.05);" },
-    { "id": "kaya", "kategori": "cevre", "ad": "Kaya", "aciklama": "Ortak nesne kütüphanesinin kayası (dere kıyısı, çevre).",
-      "dosya": null, "kaynakDosya": "nesne.js", "fonksiyonlar": ["kayaGeo"], "kovalar": "doga",
-      "kur": "B.plastik.push(O.p(O.cevre.tasGeo, 0x8b929e, 0, 0, 0, 0, 0, 0, 0.9, 0.55, 0.75));" },
-    { "id": "saklambac-koyu", "kategori": "cevre", "ad": "Saklambaç Köyü (tamamı)", "aciklama": "Saklambaç oyununun bütün köy haritası: evler, meydan, çeşme, pazar, dere, köprü, orman, piknik alanı, değirmen.",
-      "dosya": "saklambac.js", "fonksiyonlar": ["parkKur", "detayKatmani", "ortamDetay"], "kovalar": "saklambac", "ortala": false,
-      "kur": "oyun.kur(); const g = D.grup; g.position.set(0, 0, 0); g.visible = true; return g;" }
+    {
+      "id": "koy-evi",
+      "kategori": "cevre",
+      "ad": "Köy Evi",
+      "aciklama": "İçi mobilyalı, açılır kapılı, dış merdivenli ve çatı teraslı köy evi (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "evKur",
+        "evDetay"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.evKur(B, 0, 0, 6.6, 5.6, 3.4, 0xfff0d2, R.kirmizi); F.evDetay(B, D.yapilar.ev.at(-1));"
+    },
+    {
+      "id": "kargo-konteyneri",
+      "kategori": "cevre",
+      "ad": "Kargo Konteyneri",
+      "aciklama": "İçine girilen, üstüne merdivenle çıkılan oluklu kargo konteyneri (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "konteynerKur",
+        "konteynerDetay"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.konteynerKur(B, 0, 0, 4.4, 6.8, 3.2, 0x2ec4b6); F.konteynerDetay(B, D.yapilar.konteyner.at(-1));"
+    },
+    {
+      "id": "gozetleme-kulesi",
+      "kategori": "cevre",
+      "ad": "Ahşap Gözetleme Kulesi",
+      "aciklama": "Merdivenli, korkuluklu, çatılı ahşap gözetleme kulesi / ağaç ev (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "kuleKur",
+        "kuleDetay"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.kuleKur(B, 0, 0, 3.2); F.kuleDetay(B, D.yapilar.kule.at(-1));"
+    },
+    {
+      "id": "kamp-cadiri",
+      "kategori": "cevre",
+      "ad": "Kamp Çadırı",
+      "aciklama": "Piknik alanındaki kamp çadırı (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "cadirKur",
+        "cadirDetay"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.cadirKur(B, 0, 0, R.turuncu); F.cadirDetay(B, D.yapilar.cadir.at(-1));",
+      "kurKaynak": {
+        "kameraoyunu": "F.cadirKur(B, 0, 0, 0x6b6a3e); F.cadirDetay(B, D.yapilar.cadir.at(-1));"
+      }
+    },
+    {
+      "id": "telefon-kulubesi",
+      "kategori": "obje",
+      "ad": "Telefon Kulübesi",
+      "aciklama": "Kapısı açılan, içine girilen kırmızı telefon kulübesi (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "dolapKur"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.dolapKur(B, 0, 0, R.kirmizi, true);"
+    },
+    {
+      "id": "ahsap-dolap",
+      "kategori": "obje",
+      "ad": "Ahşap Dolap",
+      "aciklama": "Kapısı açılan, içine saklanılan ahşap dolap (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "dolapKur"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.dolapKur(B, 0, 0, 0x8f5e38, false);"
+    },
+    {
+      "id": "kamyon",
+      "kategori": "arac",
+      "ad": "Kamyon",
+      "aciklama": "Köy meydanında duran kasalı kamyon (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "aracKur",
+        "aracDetay"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.aracKur(B, \"kamyon\", 0, 0, R.sari); F.aracDetay(B, D.yapilar.arac.at(-1));"
+    },
+    {
+      "id": "binek-araba",
+      "kategori": "arac",
+      "ad": "Binek Araba",
+      "aciklama": "Köy sokağında park etmiş binek araba (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "aracKur",
+        "aracDetay"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.aracKur(B, \"araba\", 0, 0, R.kirmizi); F.aracDetay(B, D.yapilar.arac.at(-1));"
+    },
+    {
+      "id": "yaprakli-agac",
+      "kategori": "cevre",
+      "ad": "Yapraklı Ağaç",
+      "aciklama": "Ortak doğa kütüphanesinin yapraklı ağacı (köyde ve birçok oyunda).",
+      "dosya": null,
+      "kaynakDosya": "cevre.js",
+      "fonksiyonlar": [
+        "agacL"
+      ],
+      "kovalar": "doga",
+      "kur": "O.cevre.agacL(B.doga, 0, 0, 1.55, \"yaprak\");"
+    },
+    {
+      "id": "cam-agaci",
+      "kategori": "cevre",
+      "ad": "Çam Ağacı",
+      "aciklama": "Ortak doğa kütüphanesinin çam ağacı (köyde ve birçok oyunda).",
+      "dosya": null,
+      "kaynakDosya": "cevre.js",
+      "fonksiyonlar": [
+        "agacL"
+      ],
+      "kovalar": "doga",
+      "kur": "O.cevre.agacL(B.doga, 0, 0, 1.63, \"cam\");"
+    },
+    {
+      "id": "cali",
+      "kategori": "cevre",
+      "ad": "Çalı Öbeği",
+      "aciklama": "Ortak doğa kütüphanesinin çalı öbeği (köyde saklanılan çalılar).",
+      "dosya": null,
+      "kaynakDosya": "cevre.js",
+      "fonksiyonlar": [
+        "caliL"
+      ],
+      "kovalar": "doga",
+      "kur": "O.cevre.caliL(B.doga, 0, 0, 2.05);"
+    },
+    {
+      "id": "kaya",
+      "kategori": "cevre",
+      "ad": "Kaya",
+      "aciklama": "Ortak nesne kütüphanesinin kayası (dere kıyısı, çevre).",
+      "dosya": null,
+      "kaynakDosya": "nesne.js",
+      "fonksiyonlar": [
+        "kayaGeo"
+      ],
+      "kovalar": "doga",
+      "kur": "B.plastik.push(O.p(O.cevre.tasGeo, 0x8b929e, 0, 0, 0, 0, 0, 0, 0.9, 0.55, 0.75));"
+    },
+    {
+      "id": "cesme",
+      "kategori": "cevre",
+      "ad": "Süs Çeşmesi",
+      "aciklama": "Köy meydanının ortasındaki havuzlu süs çeşmesi, çiçek tarhı ve fıskiyesiyle (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "cesmeKur",
+        "cesmeDetay"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.cesmeKur(B, 0, 0); F.cesmeDetay(B, 0, 0);"
+    },
+    {
+      "id": "park-banki",
+      "kategori": "obje",
+      "ad": "Park Bankı",
+      "aciklama": "Ahşap oturaklı, demir ayaklı park bankı (Saklambaç köyü meydanı).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "bankKur"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.bankKur(B, 0, 0, 0);"
+    },
+    {
+      "id": "sokak-lambasi",
+      "kategori": "obje",
+      "ad": "Sokak Lambası",
+      "aciklama": "Kafesli başlıklı demir sokak lambası (Saklambaç köyü).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "lambaKur",
+        "lambaDetay"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.lambaKur(B, 0, 0); F.lambaDetay(B, 0, 0);"
+    },
+    {
+      "id": "pazar-tezgahi",
+      "kategori": "obje",
+      "ad": "Pazar Tezgâhı",
+      "aciklama": "Çizgili tenteli, meyveli pazar tezgâhı (Saklambaç köyü pazarı).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "tezgahKur",
+        "siperKur"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.tezgahKur(B, 0, 0, R.kirmizi, 0);"
+    },
+    {
+      "id": "piknik-masasi",
+      "kategori": "obje",
+      "ad": "Piknik Masası",
+      "aciklama": "Oturaklı ahşap piknik masası, örtüsü ve üstündekilerle (Saklambaç köyü piknik alanı).",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "masaKur",
+        "masaDetay"
+      ],
+      "kovalar": "saklambac",
+      "kur": "F.masaKur(B, 0, 0); F.masaDetay(B, 0, 0);"
+    },
+    {
+      "id": "saklambac-koyu",
+      "kategori": "cevre",
+      "ad": "Saklambaç Köyü (tamamı)",
+      "aciklama": "Saklambaç oyununun bütün köy haritası: evler, meydan, çeşme, pazar, dere, köprü, orman, piknik alanı, değirmen.",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        "parkKur",
+        "detayKatmani",
+        "ortamDetay"
+      ],
+      "kovalar": "saklambac",
+      "ortala": false,
+      "kur": "oyun.kur(); const g = D.grup; g.position.set(0, 0, 0); g.visible = true; return g;"
+    }
   ]
 }

@@ -8,14 +8,14 @@ Kategori: Çevre
 
 - Dosyalar: `kameraoyunu/model.glb` (her motor), `model.js` (three.js, oyundaki hâli), `kaynak.json`
 - Ölçü (m): 7.16 x 5.94 x 6.77 · 21.036 üçgen · GLB 1.65 MB
-- Kaynak: **Kamera Oyunu** (JawkGames/kameraoyunu) 0.09, commit `e2f4fd6` — `saklambac.js`
-  - `evKur` → [satır 33-122](https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L33-L122)
-  - `evDetay` → [satır 418-486](https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L418-L486)
+- Kaynak: **Kamera Oyunu** (JawkGames/kameraoyunu) 0.10, commit `5b6bbe5` — `saklambac.js`
+  - `evKur` → [satır 33-122](https://github.com/JawkGames/kameraoyunu/blob/5b6bbe5f826eb695ff5546b05f7642a5453aa4e2/saklambac.js#L33-L122)
+  - `evDetay` → [satır 435-503](https://github.com/JawkGames/kameraoyunu/blob/5b6bbe5f826eb695ff5546b05f7642a5453aa4e2/saklambac.js#L435-L503)
 
 ## Sürüm: interactivegame
 
 - Dosyalar: `interactivegame/model.glb` (her motor), `model.js` (three.js, oyundaki hâli), `kaynak.json`
 - Ölçü (m): 7.16 x 5.94 x 6.77 · 39.634 üçgen · GLB 1.26 MB
-- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.2, commit `36d6821` — `saklambac.js`
-  - `evKur` → [satır 33-122](https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L33-L122)
-  - `evDetay` → [satır 417-485](https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L417-L485)
+- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.3, commit `897b278` — `saklambac.js`
+  - `evKur` → [satır 33-122](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L33-L122)
+  - `evDetay` → [satır 434-502](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L434-L502)

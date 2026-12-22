@@ -3,9 +3,9 @@
     {
       "oyun": "Kamera Oyunu",
       "repo": "JawkGames/kameraoyunu",
-      "surum": "0.09",
-      "commit": "e2f4fd62687934906f24a314e762758c01e83c6d",
-      "tarih": "2026-12-20T19:20:35+00:00",
+      "surum": "0.10",
+      "commit": "5b6bbe5f826eb695ff5546b05f7642a5453aa4e2",
+      "tarih": "2026-12-22T13:12:19+00:00",
       "dosya": "saklambac.js",
       "fonksiyonlar": [
         {
@@ -15,16 +15,16 @@
             122
           ],
           "ozet": "f3e406504e78f998",
-          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L33-L122"
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/5b6bbe5f826eb695ff5546b05f7642a5453aa4e2/saklambac.js#L33-L122"
         },
         {
           "ad": "evDetay",
           "satir": [
-            418,
-            486
+            435,
+            503
           ],
           "ozet": "759223d3dd90e7ff",
-          "link": "https://github.com/JawkGames/kameraoyunu/blob/e2f4fd62687934906f24a314e762758c01e83c6d/saklambac.js#L418-L486"
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/5b6bbe5f826eb695ff5546b05f7642a5453aa4e2/saklambac.js#L435-L503"
         }
       ],
       "tarif": "F.evKur(B, 0, 0, 6.6, 5.6, 3.4, 0xfff0d2, R.kirmizi); F.evDetay(B, D.yapilar.ev.at(-1));",

@@ -1,0 +1,44 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Kamera Oyunu",
+      "repo": "JawkGames/kameraoyunu",
+      "surum": "0.10",
+      "commit": "5b6bbe5f826eb695ff5546b05f7642a5453aa4e2",
+      "tarih": "2026-12-22T13:12:19+00:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "masaKur",
+          "satir": [
+            293,
+            296
+          ],
+          "ozet": "dc0177db5a72ddb6",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/5b6bbe5f826eb695ff5546b05f7642a5453aa4e2/saklambac.js#L293-L296"
+        },
+        {
+          "ad": "masaDetay",
+          "satir": [
+            619,
+            624
+          ],
+          "ozet": "f61270755175a38a",
+          "link": "https://github.com/JawkGames/kameraoyunu/blob/5b6bbe5f826eb695ff5546b05f7642a5453aa4e2/saklambac.js#L619-L624"
+        }
+      ],
+      "tarif": "F.masaKur(B, 0, 0); F.masaDetay(B, 0, 0);",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    3.6,
+    1.645,
+    3.05
+  ],
+  "ucgen": 1300,
+  "parca": 1,
+  "glbBoyut": 101188,
+  "geoOzet": "24d73986c39448fe",
+  "dokular": []
+}

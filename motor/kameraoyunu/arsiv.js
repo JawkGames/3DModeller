@@ -1,12 +1,12 @@
 // Kamera Oyunu (JawkGames/kameraoyunu) arşiv motoru — kendiliğinden üretildi (scripts/guncelle.mjs), elle düzenleme güncellemede silinir.
-// Kaynak: 0.09 @ e2f4fd62687934906f24a314e762758c01e83c6d (2026-12-20T19:20:35+00:00)
+// Kaynak: 0.10 @ 5b6bbe5f826eb695ff5546b05f7642a5453aa4e2 (2026-12-22T13:12:19+00:00)
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js";
 import { MOTOR, O_PARCA, O_ADLARI } from "./__motor.js";
 import { cekirdek } from "../cekirdek.js";
 import ortak0 from "./cevre.js";
 import oyun0 from "./saklambac.js";
 
-export const KAYNAK = {"ad":"kameraoyunu","repo":"JawkGames/kameraoyunu","surum":"0.09","commit":"e2f4fd62687934906f24a314e762758c01e83c6d","tarih":"2026-12-20T19:20:35+00:00","three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"};
+export const KAYNAK = {"ad":"kameraoyunu","repo":"JawkGames/kameraoyunu","surum":"0.10","commit":"5b6bbe5f826eb695ff5546b05f7642a5453aa4e2","tarih":"2026-12-22T13:12:19+00:00","three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"};
 const KOVALAR = {"saklambac":{"doga":"cevre.dogal","plastik":"mPlastik","boya":"mBoya","cam":"mCam","celik":"mCelik","parlak":"mParlak","kaba":"mPlastik"},"doga":{"doga":"cevre.dogal","plastik":"mPlastik"}};
 const DOSYALAR = { "saklambac.js": oyun0 };
 const TARIF = {
@@ -17,7 +17,7 @@ const TARIF = {
   "gozetleme-kulesi": { dosya: "saklambac.js", kovalar: "saklambac", ortala: true, kaynak: "kameraoyunu",
     kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { F.kuleKur(B, 0, 0, 3.2); F.kuleDetay(B, D.yapilar.kule.at(-1)); } },
   "kamp-cadiri": { dosya: "saklambac.js", kovalar: "saklambac", ortala: true, kaynak: "kameraoyunu",
-    kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { F.cadirKur(B, 0, 0, R.turuncu); F.cadirDetay(B, D.yapilar.cadir.at(-1)); } },
+    kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { F.cadirKur(B, 0, 0, 0x6b6a3e); F.cadirDetay(B, D.yapilar.cadir.at(-1)); } },
   "telefon-kulubesi": { dosya: "saklambac.js", kovalar: "saklambac", ortala: true, kaynak: "kameraoyunu",
     kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { F.dolapKur(B, 0, 0, R.kirmizi, true); } },
   "ahsap-dolap": { dosya: "saklambac.js", kovalar: "saklambac", ortala: true, kaynak: "kameraoyunu",
@@ -34,6 +34,16 @@ const TARIF = {
     kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { O.cevre.caliL(B.doga, 0, 0, 2.05); } },
   "kaya": { dosya: null, kovalar: "doga", ortala: true, kaynak: "kameraoyunu",
     kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { B.plastik.push(O.p(O.cevre.tasGeo, 0x8b929e, 0, 0, 0, 0, 0, 0, 0.9, 0.55, 0.75)); } },
+  "cesme": { dosya: "saklambac.js", kovalar: "saklambac", ortala: true, kaynak: "kameraoyunu",
+    kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { F.cesmeKur(B, 0, 0); F.cesmeDetay(B, 0, 0); } },
+  "park-banki": { dosya: "saklambac.js", kovalar: "saklambac", ortala: true, kaynak: "kameraoyunu",
+    kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { F.bankKur(B, 0, 0, 0); } },
+  "sokak-lambasi": { dosya: "saklambac.js", kovalar: "saklambac", ortala: true, kaynak: "kameraoyunu",
+    kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { F.lambaKur(B, 0, 0); F.lambaDetay(B, 0, 0); } },
+  "pazar-tezgahi": { dosya: "saklambac.js", kovalar: "saklambac", ortala: true, kaynak: "kameraoyunu",
+    kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { F.tezgahKur(B, 0, 0, R.kirmizi, 0); } },
+  "piknik-masasi": { dosya: "saklambac.js", kovalar: "saklambac", ortala: true, kaynak: "kameraoyunu",
+    kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { F.masaKur(B, 0, 0); F.masaDetay(B, 0, 0); } },
   "saklambac-koyu": { dosya: "saklambac.js", kovalar: "saklambac", ortala: false, kaynak: "kameraoyunu",
     kur({ F, D, B, O, R, THREE, oyun, grup, PI }) { oyun.kur(); const g = D.grup; g.position.set(0, 0, 0); g.visible = true; return g; } }
 };

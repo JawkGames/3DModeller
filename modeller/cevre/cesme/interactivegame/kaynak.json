@@ -1,0 +1,47 @@
+{
+  "kaynaklar": [
+    {
+      "oyun": "Interactive Game",
+      "repo": "JawkGames/InteractiveGame",
+      "surum": "6.3",
+      "commit": "897b27865cf97c491eca9d819ee5ca46b6424c93",
+      "tarih": "2026-12-22T13:12:16+00:00",
+      "dosya": "saklambac.js",
+      "fonksiyonlar": [
+        {
+          "ad": "cesmeKur",
+          "satir": [
+            270,
+            279
+          ],
+          "ozet": "d97a787b79aac724",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L270-L279"
+        },
+        {
+          "ad": "cesmeDetay",
+          "satir": [
+            595,
+            601
+          ],
+          "ozet": "04af0ea6febc1604",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L595-L601"
+        }
+      ],
+      "tarif": "F.cesmeKur(B, 0, 0); F.cesmeDetay(B, 0, 0);",
+      "sahteKullanilan": []
+    }
+  ],
+  "olcu": [
+    6.15,
+    2.96,
+    6.14
+  ],
+  "ucgen": 24408,
+  "parca": 2,
+  "glbBoyut": 777596,
+  "geoOzet": "1285a1b184c364bb",
+  "dokular": [
+    "metal",
+    "boya"
+  ]
+}

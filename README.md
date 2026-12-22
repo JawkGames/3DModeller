@@ -57,6 +57,7 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Araç | [Kamyon](modeller/arac/kamyon/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Çevre | [Çalı Öbeği](modeller/cevre/cali/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Çevre | [Çam Ağacı](modeller/cevre/cam-agaci/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
+| Çevre | [Süs Çeşmesi](modeller/cevre/cesme/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Çevre | [Ahşap Gözetleme Kulesi](modeller/cevre/gozetleme-kulesi/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Çevre | [Kamp Çadırı](modeller/cevre/kamp-cadiri/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Çevre | [Kargo Konteyneri](modeller/cevre/kargo-konteyneri/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
@@ -65,5 +66,9 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Çevre | [Saklambaç Köyü (tamamı)](modeller/cevre/saklambac-koyu/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Çevre | [Yapraklı Ağaç](modeller/cevre/yaprakli-agac/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Obje | [Ahşap Dolap](modeller/obje/ahsap-dolap/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
+| Obje | [Park Bankı](modeller/obje/park-banki/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
+| Obje | [Pazar Tezgâhı](modeller/obje/pazar-tezgahi/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
+| Obje | [Piknik Masası](modeller/obje/piknik-masasi/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
+| Obje | [Sokak Lambası](modeller/obje/sokak-lambasi/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Obje | [Telefon Kulübesi](modeller/obje/telefon-kulubesi/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 <!-- /LISTE -->

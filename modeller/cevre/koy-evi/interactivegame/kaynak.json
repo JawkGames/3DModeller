@@ -3,9 +3,9 @@
     {
       "oyun": "Interactive Game",
       "repo": "JawkGames/InteractiveGame",
-      "surum": "6.2",
-      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
-      "tarih": "2026-12-22T15:50:13+03:00",
+      "surum": "6.3",
+      "commit": "897b27865cf97c491eca9d819ee5ca46b6424c93",
+      "tarih": "2026-12-22T13:12:16+00:00",
       "dosya": "saklambac.js",
       "fonksiyonlar": [
         {
@@ -15,16 +15,16 @@
             122
           ],
           "ozet": "f3e406504e78f998",
-          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L33-L122"
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L33-L122"
         },
         {
           "ad": "evDetay",
           "satir": [
-            417,
-            485
+            434,
+            502
           ],
           "ozet": "759223d3dd90e7ff",
-          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L417-L485"
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L434-L502"
         }
       ],
       "tarif": "F.evKur(B, 0, 0, 6.6, 5.6, 3.4, 0xfff0d2, R.kirmizi); F.evDetay(B, D.yapilar.ev.at(-1));",

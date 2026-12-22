@@ -3,37 +3,37 @@
     {
       "oyun": "Interactive Game",
       "repo": "JawkGames/InteractiveGame",
-      "surum": "6.2",
-      "commit": "36d6821b91225f2c3e424de95d5d961052fe16f5",
-      "tarih": "2026-12-22T15:50:13+03:00",
+      "surum": "6.3",
+      "commit": "897b27865cf97c491eca9d819ee5ca46b6424c93",
+      "tarih": "2026-12-22T13:12:16+00:00",
       "dosya": "saklambac.js",
       "fonksiyonlar": [
         {
           "ad": "parkKur",
           "satir": [
-            266,
-            406
+            298,
+            423
           ],
-          "ozet": "6928cbe3e75e8d65",
-          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L266-L406"
+          "ozet": "c6e4b805e89ef081",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L298-L423"
         },
         {
           "ad": "detayKatmani",
           "satir": [
-            716,
-            724
+            743,
+            751
           ],
           "ozet": "7d9cb28812c10426",
-          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L716-L724"
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L743-L751"
         },
         {
           "ad": "ortamDetay",
           "satir": [
-            584,
-            714
+            625,
+            741
           ],
-          "ozet": "64a69d7f1399047b",
-          "link": "https://github.com/JawkGames/InteractiveGame/blob/36d6821b91225f2c3e424de95d5d961052fe16f5/saklambac.js#L584-L714"
+          "ozet": "1b4ebef641b113d3",
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L625-L741"
         }
       ],
       "tarif": "oyun.kur(); const g = D.grup; g.position.set(0, 0, 0); g.visible = true; return g;",
