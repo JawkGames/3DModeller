@@ -1673,6 +1673,294 @@
       ]
     },
     {
+      "id": "ev-1",
+      "ad": "Sarıkuyu köy evi 1",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-1",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-1",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 42930,
+          "olcu": [
+            8.886,
+            8.553,
+            8.56
+          ],
+          "glbBoyut": 1954524
+        }
+      ]
+    },
+    {
+      "id": "ev-10",
+      "ad": "Sarıkuyu köy evi 10",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-10",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-10",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 29856,
+          "olcu": [
+            8.109,
+            5.74,
+            9.2
+          ],
+          "glbBoyut": 1448972
+        }
+      ]
+    },
+    {
+      "id": "ev-11",
+      "ad": "Sarıkuyu köy evi 11",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-11",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-11",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 45910,
+          "olcu": [
+            8.744,
+            8.532,
+            8.764
+          ],
+          "glbBoyut": 2317000
+        }
+      ]
+    },
+    {
+      "id": "ev-12",
+      "ad": "Sarıkuyu köy evi 12",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-12",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-12",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 29604,
+          "olcu": [
+            8.08,
+            5.736,
+            8.438
+          ],
+          "glbBoyut": 1454460
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "ad": "Sarıkuyu köy evi 2",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-2",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-2",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 46398,
+          "olcu": [
+            8.721,
+            8.504,
+            8.553
+          ],
+          "glbBoyut": 2294952
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "ad": "Sarıkuyu köy evi 3",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-3",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-3",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 42950,
+          "olcu": [
+            8.753,
+            8.537,
+            8.775
+          ],
+          "glbBoyut": 1975236
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "ad": "Sarıkuyu köy evi 4",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-4",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-4",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 30026,
+          "olcu": [
+            8.471,
+            5.642,
+            7.441
+          ],
+          "glbBoyut": 1687464
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "ad": "Sarıkuyu köy evi 5",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-5",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-5",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 41158,
+          "olcu": [
+            8.513,
+            8.498,
+            9.658
+          ],
+          "glbBoyut": 1910052
+        }
+      ]
+    },
+    {
+      "id": "ev-6",
+      "ad": "Sarıkuyu köy evi 6",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-6",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-6",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 28330,
+          "olcu": [
+            7.594,
+            5.665,
+            8.134
+          ],
+          "glbBoyut": 1628560
+        }
+      ]
+    },
+    {
+      "id": "ev-7",
+      "ad": "Sarıkuyu köy evi 7",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-7",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-7",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 45186,
+          "olcu": [
+            9.265,
+            8.506,
+            8.566
+          ],
+          "glbBoyut": 2078660
+        }
+      ]
+    },
+    {
+      "id": "ev-8",
+      "ad": "Sarıkuyu köy evi 8",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-8",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-8",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 45900,
+          "olcu": [
+            9.662,
+            8.51,
+            8.592
+          ],
+          "glbBoyut": 2225176
+        }
+      ]
+    },
+    {
+      "id": "ev-9",
+      "ad": "Sarıkuyu köy evi 9",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/ev-9",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/ev-9",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 44144,
+          "olcu": [
+            9.187,
+            8.598,
+            8.595
+          ],
+          "glbBoyut": 1949640
+        }
+      ]
+    },
+    {
       "id": "goktasi",
       "ad": "Göktaşı",
       "kategori": "cevre",
@@ -1989,6 +2277,126 @@
             1.411
           ],
           "glbBoyut": 30868
+        }
+      ]
+    },
+    {
+      "id": "kis-agaci-1",
+      "ad": "Kış ağacı 1",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/kis-agaci-1",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kis-agaci-1",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 5340,
+          "olcu": [
+            2.997,
+            3.229,
+            1.512
+          ],
+          "glbBoyut": 196344
+        }
+      ]
+    },
+    {
+      "id": "kis-agaci-2",
+      "ad": "Kış ağacı 2",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/kis-agaci-2",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kis-agaci-2",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 5340,
+          "olcu": [
+            2.754,
+            2.713,
+            2.186
+          ],
+          "glbBoyut": 196272
+        }
+      ]
+    },
+    {
+      "id": "kis-agaci-3",
+      "ad": "Kış ağacı 3",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/kis-agaci-3",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kis-agaci-3",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 5340,
+          "olcu": [
+            2.898,
+            3.14,
+            1.708
+          ],
+          "glbBoyut": 196320
+        }
+      ]
+    },
+    {
+      "id": "koknar-1",
+      "ad": "Köknar 1",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/koknar-1",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/koknar-1",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 868,
+          "olcu": [
+            3.752,
+            6.919,
+            3.445
+          ],
+          "glbBoyut": 284480
+        }
+      ]
+    },
+    {
+      "id": "koknar-2",
+      "ad": "Köknar 2",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/koknar-2",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/koknar-2",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 988,
+          "olcu": [
+            3.978,
+            8.098,
+            4.055
+          ],
+          "glbBoyut": 288396
         }
       ]
     },
@@ -2347,6 +2755,222 @@
             340
           ],
           "glbBoyut": 38913712
+        }
+      ]
+    },
+    {
+      "id": "sarikuyu-bakkal",
+      "ad": "Bakkal dükkânı",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/sarikuyu-bakkal",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sarikuyu-bakkal",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 111652,
+          "olcu": [
+            7.847,
+            5.196,
+            7.003
+          ],
+          "glbBoyut": 4411240
+        }
+      ]
+    },
+    {
+      "id": "sarikuyu-cami",
+      "ad": "Cami",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/sarikuyu-cami",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sarikuyu-cami",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 200937,
+          "olcu": [
+            20.6,
+            28.512,
+            24.51
+          ],
+          "glbBoyut": 7405400
+        }
+      ]
+    },
+    {
+      "id": "sarikuyu-demirci",
+      "ad": "Demirci dükkânı",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/sarikuyu-demirci",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sarikuyu-demirci",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 31348,
+          "olcu": [
+            22.151,
+            5.15,
+            13.335
+          ],
+          "glbBoyut": 2669900
+        }
+      ]
+    },
+    {
+      "id": "sarikuyu-kahve",
+      "ad": "Köy kahvesi",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/sarikuyu-kahve",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sarikuyu-kahve",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 46800,
+          "olcu": [
+            11.117,
+            5.419,
+            9.003
+          ],
+          "glbBoyut": 3797448
+        }
+      ]
+    },
+    {
+      "id": "sarikuyu-kuyu",
+      "ad": "Meydan kuyusu",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/sarikuyu-kuyu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sarikuyu-kuyu",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 14532,
+          "olcu": [
+            3.483,
+            3.715,
+            2.622
+          ],
+          "glbBoyut": 1548676
+        }
+      ]
+    },
+    {
+      "id": "sarikuyu-meydan",
+      "ad": "Köy meydanı",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/sarikuyu-meydan",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sarikuyu-meydan",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 96589,
+          "olcu": [
+            68.235,
+            7.51,
+            55.297
+          ],
+          "glbBoyut": 3649940
+        }
+      ]
+    },
+    {
+      "id": "sarikuyu-mezarlik",
+      "ad": "Mezarlık",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/sarikuyu-mezarlik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sarikuyu-mezarlik",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 166088,
+          "olcu": [
+            14.811,
+            3.677,
+            14.199
+          ],
+          "glbBoyut": 5147868
+        }
+      ]
+    },
+    {
+      "id": "sarikuyu-ofis",
+      "ad": "Müfettişlik binası",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/sarikuyu-ofis",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sarikuyu-ofis",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 25334,
+          "olcu": [
+            7.033,
+            5.301,
+            8.003
+          ],
+          "glbBoyut": 2592132
+        }
+      ]
+    },
+    {
+      "id": "sarikuyu-yanik",
+      "ad": "Yanık ev",
+      "kategori": "cevre",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/cevre/sarikuyu-yanik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sarikuyu-yanik",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 67350,
+          "olcu": [
+            8.439,
+            3.384,
+            7.609
+          ],
+          "glbBoyut": 3240084
         }
       ]
     },
@@ -4585,6 +5209,30 @@
       ]
     },
     {
+      "id": "bez-bebek",
+      "ad": "Bez bebek",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/bez-bebek",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/bez-bebek",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 4368,
+          "olcu": [
+            0.17,
+            0.249,
+            0.114
+          ],
+          "glbBoyut": 658248
+        }
+      ]
+    },
+    {
       "id": "bez-top",
       "ad": "Bez Top",
       "kategori": "obje",
@@ -4811,6 +5459,30 @@
             0.4
           ],
           "glbBoyut": 45980
+        }
+      ]
+    },
+    {
+      "id": "cam-sise",
+      "ad": "Cam şişe",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/cam-sise",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cam-sise",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 452,
+          "olcu": [
+            0.072,
+            0.283,
+            0.072
+          ],
+          "glbBoyut": 116020
         }
       ]
     },
@@ -5189,6 +5861,102 @@
       ]
     },
     {
+      "id": "dizi-biber",
+      "ad": "Kuru biber dizisi",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/dizi-biber",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/dizi-biber",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 620,
+          "olcu": [
+            0.176,
+            0.666,
+            0.122
+          ],
+          "glbBoyut": 244424
+        }
+      ]
+    },
+    {
+      "id": "dizi-sarimsak",
+      "ad": "Sarımsak dizisi",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/dizi-sarimsak",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/dizi-sarimsak",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2780,
+          "olcu": [
+            0.193,
+            0.616,
+            0.195
+          ],
+          "glbBoyut": 273624
+        }
+      ]
+    },
+    {
+      "id": "dizi-sogan",
+      "ad": "Soğan dizisi",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/dizi-sogan",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/dizi-sogan",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2780,
+          "olcu": [
+            0.189,
+            0.616,
+            0.189
+          ],
+          "glbBoyut": 273628
+        }
+      ]
+    },
+    {
+      "id": "dizi-sucuk",
+      "ad": "Sucuk dizisi",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/dizi-sucuk",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/dizi-sucuk",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 660,
+          "olcu": [
+            0.202,
+            0.6,
+            0.168
+          ],
+          "glbBoyut": 233044
+        }
+      ]
+    },
+    {
       "id": "dost-hedefi",
       "ad": "Dost Hedefi",
       "kategori": "obje",
@@ -5223,6 +5991,30 @@
             0.25
           ],
           "glbBoyut": 161620
+        }
+      ]
+    },
+    {
+      "id": "duduk",
+      "ad": "Düdük",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/duduk",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/duduk",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1502,
+          "olcu": [
+            0.091,
+            0.116,
+            0.027
+          ],
+          "glbBoyut": 677924
         }
       ]
     },
@@ -5343,6 +6135,30 @@
             1.748
           ],
           "glbBoyut": 776724
+        }
+      ]
+    },
+    {
+      "id": "el-feneri-1936",
+      "ad": "Eski fener (1936)",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/el-feneri-1936",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/el-feneri-1936",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 14944,
+          "olcu": [
+            0.225,
+            0.358,
+            0.171
+          ],
+          "glbBoyut": 747724
         }
       ]
     },
@@ -6259,6 +7075,30 @@
       ]
     },
     {
+      "id": "gaz-feneri",
+      "ad": "Gaz feneri",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/gaz-feneri",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/gaz-feneri",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 14944,
+          "olcu": [
+            0.225,
+            0.358,
+            0.171
+          ],
+          "glbBoyut": 747724
+        }
+      ]
+    },
+    {
       "id": "gaz-lambasi",
       "ad": "Gaz Lambası",
       "kategori": "obje",
@@ -6517,6 +7357,30 @@
       ]
     },
     {
+      "id": "isim-kagidi",
+      "ad": "İsim kâğıdı",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/isim-kagidi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/isim-kagidi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 96,
+          "olcu": [
+            0.15,
+            0.2,
+            0.019
+          ],
+          "glbBoyut": 20452
+        }
+      ]
+    },
+    {
       "id": "kalem-engeli",
       "ad": "Kalem Engeli",
       "kategori": "obje",
@@ -6579,6 +7443,54 @@
       ]
     },
     {
+      "id": "kapali-cuval",
+      "ad": "Kapalı çuval",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/kapali-cuval",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kapali-cuval",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1000,
+          "olcu": [
+            0.54,
+            0.658,
+            0.542
+          ],
+          "glbBoyut": 370272
+        }
+      ]
+    },
+    {
+      "id": "kapi-surgusu",
+      "ad": "Kapı sürgüsü",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/kapi-surgusu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kapi-surgusu",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 308,
+          "olcu": [
+            1.62,
+            0.18,
+            0.114
+          ],
+          "glbBoyut": 227296
+        }
+      ]
+    },
+    {
       "id": "karpuz-sergisi",
       "ad": "Karpuz Sergisi",
       "kategori": "obje",
@@ -6623,6 +7535,30 @@
             2.018
           ],
           "glbBoyut": 4069300
+        }
+      ]
+    },
+    {
+      "id": "kavanoz",
+      "ad": "Bakkal kavanozu",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/kavanoz",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kavanoz",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 708,
+          "olcu": [
+            0.135,
+            0.233,
+            0.136
+          ],
+          "glbBoyut": 111960
         }
       ]
     },
@@ -6699,6 +7635,54 @@
       ]
     },
     {
+      "id": "koli",
+      "ad": "Koli",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/koli",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/koli",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 48,
+          "olcu": [
+            0.3,
+            0.201,
+            0.221
+          ],
+          "glbBoyut": 114832
+        }
+      ]
+    },
+    {
+      "id": "konserve",
+      "ad": "Konserve kutusu",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/konserve",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/konserve",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 520,
+          "olcu": [
+            0.119,
+            0.12,
+            0.12
+          ],
+          "glbBoyut": 123076
+        }
+      ]
+    },
+    {
       "id": "kopru-engeli",
       "ad": "Köprü Engeli",
       "kategori": "obje",
@@ -6719,6 +7703,54 @@
             0.95
           ],
           "glbBoyut": 794568
+        }
+      ]
+    },
+    {
+      "id": "kopuk-ip",
+      "ad": "Kopuk düdük ipi",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/kopuk-ip",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kopuk-ip",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1248,
+          "olcu": [
+            0.239,
+            0.01,
+            0.09
+          ],
+          "glbBoyut": 194120
+        }
+      ]
+    },
+    {
+      "id": "kor-demir",
+      "ad": "Kor demir",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/kor-demir",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kor-demir",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 88,
+          "olcu": [
+            0.03,
+            0.013,
+            0.36
+          ],
+          "glbBoyut": 145948
         }
       ]
     },
@@ -6805,6 +7837,30 @@
             0.38
           ],
           "glbBoyut": 206680
+        }
+      ]
+    },
+    {
+      "id": "kumas-topu",
+      "ad": "Kumaş topu",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/kumas-topu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kumas-topu",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 384,
+          "olcu": [
+            0.65,
+            0.162,
+            0.163
+          ],
+          "glbBoyut": 114340
         }
       ]
     },
@@ -6901,6 +7957,30 @@
             0.628
           ],
           "glbBoyut": 1248244
+        }
+      ]
+    },
+    {
+      "id": "mendil",
+      "ad": "Mendil",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/mendil",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/mendil",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1352,
+          "olcu": [
+            0.24,
+            0.045,
+            0.24
+          ],
+          "glbBoyut": 62992
         }
       ]
     },
@@ -7101,6 +8181,30 @@
       ]
     },
     {
+      "id": "mum",
+      "ad": "Mum",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/mum",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/mum",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 576,
+          "olcu": [
+            0.08,
+            0.155,
+            0.08
+          ],
+          "glbBoyut": 359052
+        }
+      ]
+    },
+    {
       "id": "nar",
       "ad": "Nar",
       "kategori": "obje",
@@ -7169,6 +8273,54 @@
             0.935
           ],
           "glbBoyut": 4582776
+        }
+      ]
+    },
+    {
+      "id": "ofis-esya",
+      "ad": "Müfettişlik oda eşyaları",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/ofis-esya",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ofis-esya",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 18386,
+          "olcu": [
+            5.75,
+            2.58,
+            5.545
+          ],
+          "glbBoyut": 1608908
+        }
+      ]
+    },
+    {
+      "id": "ofis-masa",
+      "ad": "Müfettiş masası eşyaları",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/ofis-masa",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ofis-masa",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 10984,
+          "olcu": [
+            5.32,
+            2.259,
+            2.875
+          ],
+          "glbBoyut": 766840
         }
       ]
     },
@@ -7934,6 +9086,30 @@
       ]
     },
     {
+      "id": "sarikuyu-cuval",
+      "ad": "Açık çuval",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/sarikuyu-cuval",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/sarikuyu-cuval",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 980,
+          "olcu": [
+            0.59,
+            0.552,
+            0.59
+          ],
+          "glbBoyut": 249636
+        }
+      ]
+    },
+    {
       "id": "sarkacli-saat",
       "ad": "Sarkaçlı Boy Saati",
       "kategori": "obje",
@@ -8313,6 +9489,30 @@
       ]
     },
     {
+      "id": "tahta-zar",
+      "ad": "Zar",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/tahta-zar",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/tahta-zar",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 264,
+          "olcu": [
+            0.018,
+            0.018,
+            0.018
+          ],
+          "glbBoyut": 209860
+        }
+      ]
+    },
+    {
       "id": "tatli-patates",
       "ad": "Tatlı Patates",
       "kategori": "obje",
@@ -8400,6 +9600,30 @@
             2.288
           ],
           "glbBoyut": 95496
+        }
+      ]
+    },
+    {
+      "id": "teneke-kutu",
+      "ad": "Teneke kutu",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/teneke-kutu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/teneke-kutu",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 196,
+          "olcu": [
+            0.162,
+            0.212,
+            0.122
+          ],
+          "glbBoyut": 118708
         }
       ]
     },
@@ -8624,6 +9848,30 @@
       ]
     },
     {
+      "id": "yanan-kiris",
+      "ad": "Yanan kiriş",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/yanan-kiris",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/yanan-kiris",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 88,
+          "olcu": [
+            0.33,
+            0.395,
+            2.7
+          ],
+          "glbBoyut": 124032
+        }
+      ]
+    },
+    {
       "id": "yer-sofrasi",
       "ad": "Yer Sofrası",
       "kategori": "obje",
@@ -8668,6 +9916,30 @@
             0.664
           ],
           "glbBoyut": 576932
+        }
+      ]
+    },
+    {
+      "id": "yon-tabelasi",
+      "ad": "Yön tabelası",
+      "kategori": "obje",
+      "aciklama": "The Next Door köyünden.",
+      "klasor": "modeller/obje/yon-tabelasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/yon-tabelasi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 372,
+          "olcu": [
+            1.142,
+            2.79,
+            0.438
+          ],
+          "glbBoyut": 759696
         }
       ]
     },

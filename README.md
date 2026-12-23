@@ -100,6 +100,18 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Çevre | [Deniz Yosunu](modeller/cevre/deniz-yosunu/) | 1 | Interactive Game |
 | Çevre | [Eğrelti Otu](modeller/cevre/egrelti/) | 1 | The Next Door |
 | Çevre | [Eğrelti Öbeği](modeller/cevre/egrelti-obegi/) | 1 | Interactive Game |
+| Çevre | [Sarıkuyu köy evi 1](modeller/cevre/ev-1/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 10](modeller/cevre/ev-10/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 11](modeller/cevre/ev-11/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 12](modeller/cevre/ev-12/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 2](modeller/cevre/ev-2/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 3](modeller/cevre/ev-3/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 4](modeller/cevre/ev-4/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 5](modeller/cevre/ev-5/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 6](modeller/cevre/ev-6/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 7](modeller/cevre/ev-7/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 8](modeller/cevre/ev-8/) | 1 | The Next Door |
+| Çevre | [Sarıkuyu köy evi 9](modeller/cevre/ev-9/) | 1 | The Next Door |
 | Çevre | [Göktaşı](modeller/cevre/goktasi/) | 1 | Interactive Game |
 | Çevre | [Gölet](modeller/cevre/golet/) | 1 | Interactive Game |
 | Çevre | [Ahşap Gözetleme Kulesi](modeller/cevre/gozetleme-kulesi/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
@@ -109,6 +121,11 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Çevre | [Kargo Konteyneri](modeller/cevre/kargo-konteyneri/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Çevre | [Karlı Çam](modeller/cevre/karli-cam/) | 2 | Interactive Game, Kamera Oyunu |
 | Çevre | [Kaya](modeller/cevre/kaya/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
+| Çevre | [Kış ağacı 1](modeller/cevre/kis-agaci-1/) | 1 | The Next Door |
+| Çevre | [Kış ağacı 2](modeller/cevre/kis-agaci-2/) | 1 | The Next Door |
+| Çevre | [Kış ağacı 3](modeller/cevre/kis-agaci-3/) | 1 | The Next Door |
+| Çevre | [Köknar 1](modeller/cevre/koknar-1/) | 1 | The Next Door |
+| Çevre | [Köknar 2](modeller/cevre/koknar-2/) | 1 | The Next Door |
 | Çevre | [Köy Evi](modeller/cevre/koy-evi/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
 | Çevre | [Kuru Ağaç Gövdesi](modeller/cevre/kuru-agac-govdesi/) | 1 | The Next Door |
 | Çevre | [Kuru Dallar](modeller/cevre/kuru-dallar/) | 1 | The Next Door |
@@ -120,6 +137,15 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Çevre | [Meyve Ağacı](modeller/cevre/meyve-agaci/) | 2 | Interactive Game, Kamera Oyunu |
 | Çevre | [Palmiye](modeller/cevre/palmiye/) | 2 | Interactive Game, Kamera Oyunu |
 | Çevre | [Saklambaç Köyü (tamamı)](modeller/cevre/saklambac-koyu/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
+| Çevre | [Bakkal dükkânı](modeller/cevre/sarikuyu-bakkal/) | 1 | The Next Door |
+| Çevre | [Cami](modeller/cevre/sarikuyu-cami/) | 1 | The Next Door |
+| Çevre | [Demirci dükkânı](modeller/cevre/sarikuyu-demirci/) | 1 | The Next Door |
+| Çevre | [Köy kahvesi](modeller/cevre/sarikuyu-kahve/) | 1 | The Next Door |
+| Çevre | [Meydan kuyusu](modeller/cevre/sarikuyu-kuyu/) | 1 | The Next Door |
+| Çevre | [Köy meydanı](modeller/cevre/sarikuyu-meydan/) | 1 | The Next Door |
+| Çevre | [Mezarlık](modeller/cevre/sarikuyu-mezarlik/) | 1 | The Next Door |
+| Çevre | [Müfettişlik binası](modeller/cevre/sarikuyu-ofis/) | 1 | The Next Door |
+| Çevre | [Yanık ev](modeller/cevre/sarikuyu-yanik/) | 1 | The Next Door |
 | Çevre | [Şehir Evi](modeller/cevre/sehir-evi/) | 2 | Interactive Game, Kamera Oyunu |
 | Çevre | [Sahil Palmiyesi](modeller/cevre/sorf-palmiyesi/) | 2 | Interactive Game, Kamera Oyunu |
 | Çevre | [Taş Duvar](modeller/cevre/tas-duvar/) | 2 | Interactive Game, Kamera Oyunu |
@@ -194,6 +220,7 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Obje | [Balık Kılçığı](modeller/obje/balik-kilcigi/) | 1 | Karasu |
 | Obje | [Balon](modeller/obje/balon/) | 2 | Interactive Game, Kamera Oyunu |
 | Obje | [Beşik](modeller/obje/besik/) | 1 | Karasu |
+| Obje | [Bez bebek](modeller/obje/bez-bebek/) | 1 | The Next Door |
 | Obje | [Bez Top](modeller/obje/bez-top/) | 1 | Karasu |
 | Obje | [Bohça](modeller/obje/bohca/) | 1 | Karasu |
 | Obje | [Bowling Lobutu](modeller/obje/bowling-pimi/) | 1 | Interactive Game |
@@ -203,6 +230,7 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Obje | [Boyalı Ahşap Sıra](modeller/obje/boyali-sira/) | 1 | The Next Door |
 | Obje | [Büyüteç](modeller/obje/buyutec/) | 1 | The Next Door |
 | Obje | [Cadde Lambası](modeller/obje/cadde-lambasi/) | 2 | Interactive Game, Kamera Oyunu |
+| Obje | [Cam şişe](modeller/obje/cam-sise/) | 1 | The Next Door |
 | Obje | [Gemi Çapası](modeller/obje/capa/) | 1 | Karasu |
 | Obje | [Çay Bardağı](modeller/obje/cay-bardagi/) | 1 | Karasu |
 | Obje | [Çaydanlık](modeller/obje/caydanlik/) | 1 | Karasu |
@@ -218,12 +246,18 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Obje | [Deniz Mayını](modeller/obje/deniz-mayini/) | 2 | Interactive Game, Kamera Oyunu |
 | Obje | [Dikiş Makinesi](modeller/obje/dikis-makinesi/) | 1 | Karasu |
 | Obje | [Direksiyon](modeller/obje/direksiyon/) | 1 | Interactive Game |
+| Obje | [Kuru biber dizisi](modeller/obje/dizi-biber/) | 1 | The Next Door |
+| Obje | [Sarımsak dizisi](modeller/obje/dizi-sarimsak/) | 1 | The Next Door |
+| Obje | [Soğan dizisi](modeller/obje/dizi-sogan/) | 1 | The Next Door |
+| Obje | [Sucuk dizisi](modeller/obje/dizi-sucuk/) | 1 | The Next Door |
 | Obje | [Dost Hedefi](modeller/obje/dost-hedefi/) | 2 | Interactive Game, Kamera Oyunu |
+| Obje | [Düdük](modeller/obje/duduk/) | 1 | The Next Door |
 | Obje | [Çerçeveli Düğün Fotoğrafı](modeller/obje/dugun-fotografi/) | 1 | Karasu |
 | Obje | [Duvar Haritası](modeller/obje/duvar-haritasi/) | 1 | Karasu |
 | Obje | [Duvar Telefonu / Saati](modeller/obje/duvar-telefonu/) | 1 | The Next Door |
 | Obje | [Yuvarlak Ekmek](modeller/obje/ekmek/) | 1 | The Next Door |
 | Obje | [Ahşap El Arabası](modeller/obje/el-arabasi/) | 1 | Karasu |
+| Obje | [Eski fener (1936)](modeller/obje/el-feneri-1936/) | 1 | The Next Door |
 | Obje | [El Testeresi](modeller/obje/el-testeresi/) | 1 | The Next Door |
 | Obje | [Elma](modeller/obje/elma/) | 1 | The Next Door |
 | Obje | [Elmas](modeller/obje/elmas/) | 1 | Interactive Game |
@@ -262,6 +296,7 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Obje | [El Zili](modeller/obje/esya-zil/) | 1 | Karasu |
 | Obje | [Zurna](modeller/obje/esya-zurna/) | 1 | Karasu |
 | Obje | [Dört Kollu Çapa](modeller/obje/filika-demiri/) | 1 | Karasu |
+| Obje | [Gaz feneri](modeller/obje/gaz-feneri/) | 1 | The Next Door |
 | Obje | [Gaz Lambası](modeller/obje/gaz-lambasi/) | 1 | Karasu |
 | Obje | [Süt Güğümü](modeller/obje/gugum/) | 1 | Karasu |
 | Obje | [Halka Kulesi](modeller/obje/halka-kulesi/) | 1 | Interactive Game |
@@ -271,21 +306,31 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Obje | [Hava Hokeyi Diski](modeller/obje/hokey-diski/) | 2 | Interactive Game, Kamera Oyunu |
 | Obje | [Hava Hokeyi Tokmağı](modeller/obje/hokey-tokmagi/) | 2 | Interactive Game, Kamera Oyunu |
 | Obje | [İp Direği](modeller/obje/ip-diregi/) | 1 | Interactive Game |
+| Obje | [İsim kâğıdı](modeller/obje/isim-kagidi/) | 1 | The Next Door |
 | Obje | [Kalem Engeli](modeller/obje/kalem-engeli/) | 1 | Interactive Game |
 | Obje | [Kalp](modeller/obje/kalp/) | 2 | Interactive Game, Kamera Oyunu |
+| Obje | [Kapalı çuval](modeller/obje/kapali-cuval/) | 1 | The Next Door |
+| Obje | [Kapı sürgüsü](modeller/obje/kapi-surgusu/) | 1 | The Next Door |
 | Obje | [Karpuz Sergisi](modeller/obje/karpuz-sergisi/) | 1 | Karasu |
 | Obje | [Pirinç Karyola](modeller/obje/karyola/) | 1 | Karasu |
+| Obje | [Bakkal kavanozu](modeller/obje/kavanoz/) | 1 | The Next Door |
 | Obje | [Kazma](modeller/obje/kazma/) | 1 | The Next Door |
 | Obje | [Kesme Tahtası](modeller/obje/kesme-tahtasi/) | 1 | The Next Door |
 | Obje | [Kitap Yığını](modeller/obje/kitap-yigini/) | 1 | Interactive Game |
+| Obje | [Koli](modeller/obje/koli/) | 1 | The Next Door |
+| Obje | [Konserve kutusu](modeller/obje/konserve/) | 1 | The Next Door |
 | Obje | [Köprü Engeli](modeller/obje/kopru-engeli/) | 1 | Interactive Game |
+| Obje | [Kopuk düdük ipi](modeller/obje/kopuk-ip/) | 1 | The Next Door |
+| Obje | [Kor demir](modeller/obje/kor-demir/) | 1 | The Next Door |
 | Obje | [Kovboy Şapkası](modeller/obje/kovboy-sapkasi/) | 2 | Interactive Game, Kamera Oyunu |
 | Obje | [Küfe](modeller/obje/kufe/) | 1 | Karasu |
 | Obje | [Kum Torbası Siperi](modeller/obje/kum-torbasi-siperi/) | 1 | Interactive Game |
+| Obje | [Kumaş topu](modeller/obje/kumas-topu/) | 1 | The Next Door |
 | Obje | [Oyuncak Küp Kulesi](modeller/obje/kup-kulesi/) | 1 | Interactive Game |
 | Obje | [Dünya Küresi](modeller/obje/kure-dunya/) | 1 | Karasu |
 | Obje | [Kuş Kafesi](modeller/obje/kus-kafesi/) | 1 | Karasu |
 | Obje | [Araba Lastiği](modeller/obje/lastik-tekerlek/) | 1 | Karasu |
+| Obje | [Mendil](modeller/obje/mendil/) | 1 | The Next Door |
 | Obje | [Tezgâh Mengenesi](modeller/obje/mengene/) | 1 | The Next Door |
 | Obje | [Mermer Kahve Masası](modeller/obje/mermer-masa/) | 1 | Karasu |
 | Obje | [Fıçı](modeller/obje/mesrube-ficisi/) | 2 | Interactive Game, Kamera Oyunu |
@@ -293,9 +338,12 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Obje | [Metal Süzgeçli Kova](modeller/obje/metal-sulama-kovasi/) | 1 | The Next Door |
 | Obje | [Metal Varil](modeller/obje/metal-varil/) | 2 | Interactive Game, Kamera Oyunu |
 | Obje | [Meyve Kasası](modeller/obje/meyve-kasasi/) | 1 | Interactive Game |
+| Obje | [Mum](modeller/obje/mum/) | 1 | The Next Door |
 | Obje | [Nar](modeller/obje/nar/) | 1 | The Next Door |
 | Obje | [Nargile](modeller/obje/nargile/) | 1 | Karasu |
 | Obje | [Taş Ocak](modeller/obje/ocak/) | 1 | Karasu |
+| Obje | [Müfettişlik oda eşyaları](modeller/obje/ofis-esya/) | 1 | The Next Door |
+| Obje | [Müfettiş masası eşyaları](modeller/obje/ofis-masa/) | 1 | The Next Door |
 | Obje | [Pirinç Çan](modeller/obje/okul-cani/) | 1 | Karasu |
 | Obje | [Okul Çantası](modeller/obje/okul-cantasi/) | 1 | Karasu |
 | Obje | [Hasır Sandalye](modeller/obje/okul-sandalyesi/) | 1 | Karasu |
@@ -323,6 +371,7 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Obje | [Atlama Kutusu](modeller/obje/pliometri-kutusu/) | 2 | Interactive Game, Kamera Oyunu |
 | Obje | [Saban](modeller/obje/saban/) | 1 | Karasu |
 | Obje | [Şamandıra](modeller/obje/samandira/) | 1 | Karasu |
+| Obje | [Açık çuval](modeller/obje/sarikuyu-cuval/) | 1 | The Next Door |
 | Obje | [Sarkaçlı Boy Saati](modeller/obje/sarkacli-saat/) | 1 | The Next Door |
 | Obje | [Sedir](modeller/obje/sedir/) | 1 | Karasu |
 | Obje | [Üzüm Selesi](modeller/obje/sele/) | 1 | Karasu |
@@ -338,9 +387,11 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Obje | [Ahşap Tabure 1](modeller/obje/tabure-1/) | 1 | The Next Door |
 | Obje | [Ahşap Tabure 2](modeller/obje/tabure-2/) | 1 | The Next Door |
 | Obje | [Tahta Kaşık](modeller/obje/tahta-kasik/) | 1 | The Next Door |
+| Obje | [Zar](modeller/obje/tahta-zar/) | 1 | The Next Door |
 | Obje | [Tatlı Patates](modeller/obje/tatli-patates/) | 1 | The Next Door |
 | Obje | [Tavla](modeller/obje/tavla/) | 1 | Karasu |
 | Obje | [Telefon Kulübesi](modeller/obje/telefon-kulubesi/) | 2 | JawkGames/kameraoyunu, JawkGames/InteractiveGame |
+| Obje | [Teneke kutu](modeller/obje/teneke-kutu/) | 1 | The Next Door |
 | Obje | [Bakır Kaplı Raf](modeller/obje/terek/) | 1 | Karasu |
 | Obje | [Toprak Testi](modeller/obje/testi/) | 1 | Karasu |
 | Obje | [Top](modeller/obje/top/) | 1 | Interactive Game |
@@ -349,8 +400,10 @@ Yeni model eklemek: `kaynaklar.json` → `modeller` listesine bir satır (katego
 | Obje | [Un Ambarı](modeller/obje/un-ambari/) | 1 | Karasu |
 | Obje | [Üzerlik](modeller/obje/uzerlik/) | 1 | Karasu |
 | Obje | [Yağ Tenekesi (taranmış)](modeller/obje/yag-tenekesi-tarama/) | 1 | The Next Door |
+| Obje | [Yanan kiriş](modeller/obje/yanan-kiris/) | 1 | The Next Door |
 | Obje | [Yer Sofrası](modeller/obje/yer-sofrasi/) | 1 | Karasu |
 | Obje | [Yeşil Sandalye](modeller/obje/yesil-koltuk/) | 1 | The Next Door |
+| Obje | [Yön tabelası](modeller/obje/yon-tabelasi/) | 1 | The Next Door |
 | Obje | [Yumurta](modeller/obje/yumurta/) | 2 | Interactive Game, Kamera Oyunu |
 | Obje | [Yuvarlak Gözlük](modeller/obje/yuvarlak-gozluk/) | 1 | The Next Door |
 | Obje | [Yuvarlak Ahşap Masa](modeller/obje/yuvarlak-masa/) | 1 | The Next Door |
