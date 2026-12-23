@@ -16,6 +16,44 @@
   },
   "modeller": [
     {
+      "id": "balikci-teknesi",
+      "ad": "Tekne",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/balikci-teknesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/balikci-teknesi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 10228,
+          "olcu": [
+            1.84,
+            3.016,
+            4.57
+          ],
+          "glbBoyut": 937044
+        },
+        {
+          "klasor": "modeller/arac/balikci-teknesi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 7524,
+          "olcu": [
+            1.84,
+            3.016,
+            4.57
+          ],
+          "glbBoyut": 387000
+        }
+      ]
+    },
+    {
       "id": "binek-araba",
       "ad": "Binek Araba",
       "kategori": "arac",
@@ -83,6 +121,296 @@
       ]
     },
     {
+      "id": "damperli-kamyon",
+      "ad": "Damperli Kamyon",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/damperli-kamyon",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/damperli-kamyon/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 37640,
+          "olcu": [
+            2.479,
+            2.709,
+            6.113
+          ],
+          "glbBoyut": 5990920
+        },
+        {
+          "klasor": "modeller/arac/damperli-kamyon/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 13276,
+          "olcu": [
+            2.588,
+            2.712,
+            6.063
+          ],
+          "glbBoyut": 627452
+        }
+      ]
+    },
+    {
+      "id": "denizalti",
+      "ad": "Denizaltı",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/denizalti",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/denizalti/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 48128,
+          "olcu": [
+            3.553,
+            3.598,
+            5.428
+          ],
+          "glbBoyut": 2386328
+        },
+        {
+          "klasor": "modeller/arac/denizalti/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 10552,
+          "olcu": [
+            2.337,
+            3.025,
+            5.231
+          ],
+          "glbBoyut": 345828
+        }
+      ]
+    },
+    {
+      "id": "dusman-tanki",
+      "ad": "Düşman Tankı",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/dusman-tanki",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/dusman-tanki/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 15668,
+          "olcu": [
+            1.25,
+            1.072,
+            1.82
+          ],
+          "glbBoyut": 1269944
+        },
+        {
+          "klasor": "modeller/arac/dusman-tanki/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 12380,
+          "olcu": [
+            1.251,
+            1.074,
+            1.816
+          ],
+          "glbBoyut": 1181284
+        }
+      ]
+    },
+    {
+      "id": "gazeteci-bisikleti",
+      "ad": "Bisiklet (gazeteci)",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/gazeteci-bisikleti",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/gazeteci-bisikleti/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 22408,
+          "olcu": [
+            0.818,
+            1.545,
+            3.008
+          ],
+          "glbBoyut": 4177360
+        },
+        {
+          "klasor": "modeller/arac/gazeteci-bisikleti/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 13680,
+          "olcu": [
+            0.917,
+            1.517,
+            3.008
+          ],
+          "glbBoyut": 825880
+        }
+      ]
+    },
+    {
+      "id": "go-kart",
+      "ad": "Go-Kart",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/go-kart",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/go-kart/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 39960,
+          "olcu": [
+            2.01,
+            0.984,
+            3.215
+          ],
+          "glbBoyut": 3831196
+        },
+        {
+          "klasor": "modeller/arac/go-kart/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 9724,
+          "olcu": [
+            1.955,
+            0.922,
+            3.113
+          ],
+          "glbBoyut": 187548
+        }
+      ]
+    },
+    {
+      "id": "helikopter",
+      "ad": "Helikopter",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/helikopter",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/helikopter/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 7656,
+          "olcu": [
+            1.72,
+            1.035,
+            2.38
+          ],
+          "glbBoyut": 831352
+        },
+        {
+          "klasor": "modeller/arac/helikopter/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 5392,
+          "olcu": [
+            1.72,
+            1.035,
+            2.38
+          ],
+          "glbBoyut": 444212
+        }
+      ]
+    },
+    {
+      "id": "is-makinesi",
+      "ad": "Kepçe",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/is-makinesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/is-makinesi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 35312,
+          "olcu": [
+            2.464,
+            2.985,
+            5.971
+          ],
+          "glbBoyut": 5154164
+        },
+        {
+          "klasor": "modeller/arac/is-makinesi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 12176,
+          "olcu": [
+            2.549,
+            2.988,
+            5.971
+          ],
+          "glbBoyut": 741480
+        }
+      ]
+    },
+    {
+      "id": "itfaiye-araci",
+      "ad": "İtfaiye Aracı",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/itfaiye-araci",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/itfaiye-araci",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 40204,
+          "olcu": [
+            2.648,
+            2.739,
+            5.956
+          ],
+          "glbBoyut": 5462248
+        }
+      ]
+    },
+    {
       "id": "kamyon",
       "ad": "Kamyon",
       "kategori": "arac",
@@ -126,6 +454,44 @@
       ]
     },
     {
+      "id": "kayak-takimi",
+      "ad": "Kayak Takımı",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/kayak-takimi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/kayak-takimi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1632,
+          "olcu": [
+            0.51,
+            0.2,
+            1.625
+          ],
+          "glbBoyut": 547472
+        },
+        {
+          "klasor": "modeller/arac/kayak-takimi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1360,
+          "olcu": [
+            0.511,
+            0.2,
+            1.625
+          ],
+          "glbBoyut": 156480
+        }
+      ]
+    },
+    {
       "id": "kayik",
       "ad": "Ahşap Kayık",
       "kategori": "arac",
@@ -146,6 +512,82 @@
             4.933
           ],
           "glbBoyut": 6927568
+        }
+      ]
+    },
+    {
+      "id": "kulup-arabasi",
+      "ad": "Kulüp Arabası",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/kulup-arabasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/kulup-arabasi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 38592,
+          "olcu": [
+            2.139,
+            1.282,
+            3.783
+          ],
+          "glbBoyut": 3789720
+        },
+        {
+          "klasor": "modeller/arac/kulup-arabasi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 9724,
+          "olcu": [
+            2.08,
+            1.213,
+            3.663
+          ],
+          "glbBoyut": 187444
+        }
+      ]
+    },
+    {
+      "id": "lokomotif",
+      "ad": "Lokomotif",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/lokomotif",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/lokomotif/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 28852,
+          "olcu": [
+            1.416,
+            2.053,
+            3.598
+          ],
+          "glbBoyut": 4839492
+        },
+        {
+          "klasor": "modeller/arac/lokomotif/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 12052,
+          "olcu": [
+            1.47,
+            2.05,
+            3.895
+          ],
+          "glbBoyut": 718280
         }
       ]
     },
@@ -174,6 +616,614 @@
       ]
     },
     {
+      "id": "motosiklet",
+      "ad": "Motosiklet",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/motosiklet",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/motosiklet/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 38976,
+          "olcu": [
+            1.138,
+            1.753,
+            3.19
+          ],
+          "glbBoyut": 1875244
+        },
+        {
+          "klasor": "modeller/arac/motosiklet/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 6032,
+          "olcu": [
+            1.29,
+            1.556,
+            3.181
+          ],
+          "glbBoyut": 339160
+        }
+      ]
+    },
+    {
+      "id": "oyuncak-kamyon",
+      "ad": "Oyuncak Kamyon",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/oyuncak-kamyon",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/oyuncak-kamyon/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 6544,
+          "olcu": [
+            1.9,
+            1.925,
+            3.77
+          ],
+          "glbBoyut": 784828
+        },
+        {
+          "klasor": "modeller/arac/oyuncak-kamyon/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 4000,
+          "olcu": [
+            1.95,
+            1.925,
+            3.77
+          ],
+          "glbBoyut": 419584
+        }
+      ]
+    },
+    {
+      "id": "oyuncak-tank",
+      "ad": "Oyuncak Tank",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/oyuncak-tank",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/oyuncak-tank/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 67584,
+          "olcu": [
+            3.453,
+            3.042,
+            5.237
+          ],
+          "glbBoyut": 1990416
+        },
+        {
+          "klasor": "modeller/arac/oyuncak-tank/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 66240,
+          "olcu": [
+            3.453,
+            3.048,
+            5.237
+          ],
+          "glbBoyut": 4087352
+        }
+      ]
+    },
+    {
+      "id": "ralli-arabasi",
+      "ad": "Ralli Arabası",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/ralli-arabasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/ralli-arabasi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 33620,
+          "olcu": [
+            2.139,
+            1.428,
+            3.783
+          ],
+          "glbBoyut": 3227900
+        },
+        {
+          "klasor": "modeller/arac/ralli-arabasi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 9724,
+          "olcu": [
+            2.08,
+            1.344,
+            3.663
+          ],
+          "glbBoyut": 187428
+        }
+      ]
+    },
+    {
+      "id": "savas-ucagi",
+      "ad": "Uçak",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/savas-ucagi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/savas-ucagi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 7050,
+          "olcu": [
+            2.232,
+            0.906,
+            1.742
+          ],
+          "glbBoyut": 820036
+        },
+        {
+          "klasor": "modeller/arac/savas-ucagi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 5548,
+          "olcu": [
+            2.232,
+            0.908,
+            1.742
+          ],
+          "glbBoyut": 400428
+        }
+      ]
+    },
+    {
+      "id": "sicak-hava-balonu",
+      "ad": "Sıcak Hava Balonu",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/sicak-hava-balonu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/sicak-hava-balonu/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 62581,
+          "olcu": [
+            4.869,
+            7.79,
+            4.869
+          ],
+          "glbBoyut": 2872244
+        },
+        {
+          "klasor": "modeller/arac/sicak-hava-balonu/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1165,
+          "olcu": [
+            4.76,
+            7.77,
+            4.76
+          ],
+          "glbBoyut": 45628
+        }
+      ]
+    },
+    {
+      "id": "sorf-tahtasi",
+      "ad": "Sörf Tahtası",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/sorf-tahtasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/sorf-tahtasi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 8472,
+          "olcu": [
+            1.138,
+            0.456,
+            3.263
+          ],
+          "glbBoyut": 294236
+        },
+        {
+          "klasor": "modeller/arac/sorf-tahtasi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 2352,
+          "olcu": [
+            1.135,
+            0.456,
+            3.266
+          ],
+          "glbBoyut": 100368
+        }
+      ]
+    },
+    {
+      "id": "spor-araba",
+      "ad": "Spor Araba",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/spor-araba",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/spor-araba/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 39960,
+          "olcu": [
+            2.139,
+            1.295,
+            3.783
+          ],
+          "glbBoyut": 3831084
+        },
+        {
+          "klasor": "modeller/arac/spor-araba/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 9724,
+          "olcu": [
+            2.08,
+            1.213,
+            3.663
+          ],
+          "glbBoyut": 187436
+        }
+      ]
+    },
+    {
+      "id": "sumo-dozeri",
+      "ad": "Dozer",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/sumo-dozeri",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/sumo-dozeri/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 41960,
+          "olcu": [
+            3.42,
+            2.646,
+            4.761
+          ],
+          "glbBoyut": 7801596
+        },
+        {
+          "klasor": "modeller/arac/sumo-dozeri/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 17968,
+          "olcu": [
+            3.42,
+            2.646,
+            4.761
+          ],
+          "glbBoyut": 695116
+        }
+      ]
+    },
+    {
+      "id": "taksi",
+      "ad": "Taksi",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/taksi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/taksi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 35188,
+          "olcu": [
+            2.139,
+            1.545,
+            3.783
+          ],
+          "glbBoyut": 3288360
+        },
+        {
+          "klasor": "modeller/arac/taksi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 9748,
+          "olcu": [
+            2.08,
+            1.475,
+            3.663
+          ],
+          "glbBoyut": 189220
+        }
+      ]
+    },
+    {
+      "id": "traktor",
+      "ad": "Traktör",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/traktor",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/traktor/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 28584,
+          "olcu": [
+            2.3,
+            1.781,
+            4.187
+          ],
+          "glbBoyut": 4608472
+        },
+        {
+          "klasor": "modeller/arac/traktor/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 10720,
+          "olcu": [
+            2.3,
+            1.731,
+            4.14
+          ],
+          "glbBoyut": 823964
+        }
+      ]
+    },
+    {
+      "id": "ufo",
+      "ad": "UFO",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/ufo",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/ufo/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 11448,
+          "olcu": [
+            2.496,
+            0.98,
+            2.487
+          ],
+          "glbBoyut": 453060
+        },
+        {
+          "klasor": "modeller/arac/ufo/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 4840,
+          "olcu": [
+            2.5,
+            0.98,
+            2.5
+          ],
+          "glbBoyut": 173280
+        }
+      ]
+    },
+    {
+      "id": "uzay-gemisi",
+      "ad": "Uzay Gemisi",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/uzay-gemisi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/uzay-gemisi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 22424,
+          "olcu": [
+            4,
+            1.127,
+            6.23
+          ],
+          "glbBoyut": 765072
+        },
+        {
+          "klasor": "modeller/arac/uzay-gemisi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 8680,
+          "olcu": [
+            4,
+            1.134,
+            6.29
+          ],
+          "glbBoyut": 329508
+        }
+      ]
+    },
+    {
+      "id": "uzay-kesif-araci",
+      "ad": "Ay Aracı",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/uzay-kesif-araci",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/uzay-kesif-araci/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 35636,
+          "olcu": [
+            4.038,
+            2.249,
+            3.061
+          ],
+          "glbBoyut": 5484028
+        },
+        {
+          "klasor": "modeller/arac/uzay-kesif-araci/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 13356,
+          "olcu": [
+            4.044,
+            2.253,
+            3.066
+          ],
+          "glbBoyut": 687252
+        }
+      ]
+    },
+    {
+      "id": "vagon",
+      "ad": "Vagon",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/vagon",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/vagon/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 16736,
+          "olcu": [
+            1.47,
+            1.603,
+            2.746
+          ],
+          "glbBoyut": 3242916
+        },
+        {
+          "klasor": "modeller/arac/vagon/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 8320,
+          "olcu": [
+            1.475,
+            1.6,
+            2.746
+          ],
+          "glbBoyut": 554384
+        }
+      ]
+    },
+    {
+      "id": "vinc",
+      "ad": "Kule Vinci",
+      "kategori": "arac",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/arac/vinc",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/arac/vinc/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1668,
+          "olcu": [
+            1.39,
+            3.142,
+            1.154
+          ],
+          "glbBoyut": 73516
+        },
+        {
+          "klasor": "modeller/arac/vinc/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 724,
+          "olcu": [
+            1.39,
+            3.142,
+            1.154
+          ],
+          "glbBoyut": 85428
+        }
+      ]
+    },
+    {
       "id": "agac-kutugu",
       "ad": "Ağaç Kütüğü",
       "kategori": "cevre",
@@ -194,6 +1244,120 @@
             1.59
           ],
           "glbBoyut": 1149244
+        }
+      ]
+    },
+    {
+      "id": "apartman",
+      "ad": "Apartman",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/apartman",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/apartman/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 9504,
+          "olcu": [
+            5.46,
+            9.68,
+            4.87
+          ],
+          "glbBoyut": 865424
+        },
+        {
+          "klasor": "modeller/cevre/apartman/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1968,
+          "olcu": [
+            5.422,
+            9.65,
+            4.835
+          ],
+          "glbBoyut": 154900
+        }
+      ]
+    },
+    {
+      "id": "bahceli-ev",
+      "ad": "Bahçeli Ev",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/bahceli-ev",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/bahceli-ev/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 9154,
+          "olcu": [
+            3.62,
+            4.235,
+            3.862
+          ],
+          "glbBoyut": 1142720
+        },
+        {
+          "klasor": "modeller/cevre/bahceli-ev/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1746,
+          "olcu": [
+            3.62,
+            4.235,
+            3.725
+          ],
+          "glbBoyut": 137356
+        }
+      ]
+    },
+    {
+      "id": "bulut",
+      "ad": "Bulut",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/bulut",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/bulut/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1780,
+          "olcu": [
+            5.067,
+            1.72,
+            2.384
+          ],
+          "glbBoyut": 172920
+        },
+        {
+          "klasor": "modeller/cevre/bulut/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1440,
+          "olcu": [
+            5.247,
+            2.388,
+            2.253
+          ],
+          "glbBoyut": 165708
         }
       ]
     },
@@ -308,6 +1472,44 @@
       ]
     },
     {
+      "id": "cayir-obegi",
+      "ad": "Çayır Öbeği",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/cayir-obegi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/cayir-obegi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 288,
+          "olcu": [
+            0.82,
+            0.63,
+            1.206
+          ],
+          "glbBoyut": 413888
+        },
+        {
+          "klasor": "modeller/cevre/cayir-obegi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 81,
+          "olcu": [
+            0.87,
+            0.546,
+            0.99
+          ],
+          "glbBoyut": 6888
+        }
+      ]
+    },
+    {
       "id": "cesme",
       "ad": "Süs Çeşmesi",
       "kategori": "cevre",
@@ -351,6 +1553,30 @@
       ]
     },
     {
+      "id": "cicek",
+      "ad": "Çiçek Öbeği",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/cicek",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/cicek",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 142,
+          "olcu": [
+            0.173,
+            0.417,
+            0.245
+          ],
+          "glbBoyut": 252396
+        }
+      ]
+    },
+    {
       "id": "demir-kapi",
       "ad": "Büyük Demir Kapı",
       "kategori": "cevre",
@@ -375,6 +1601,30 @@
       ]
     },
     {
+      "id": "deniz-yosunu",
+      "ad": "Deniz Yosunu",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/deniz-yosunu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/deniz-yosunu",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 252,
+          "olcu": [
+            0.693,
+            2.866,
+            0.705
+          ],
+          "glbBoyut": 49612
+        }
+      ]
+    },
+    {
       "id": "egrelti",
       "ad": "Eğrelti Otu",
       "kategori": "cevre",
@@ -395,6 +1645,78 @@
             1.724
           ],
           "glbBoyut": 259288
+        }
+      ]
+    },
+    {
+      "id": "egrelti-obegi",
+      "ad": "Eğrelti Öbeği",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/egrelti-obegi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/egrelti-obegi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 144,
+          "olcu": [
+            1.807,
+            1.169,
+            1.64
+          ],
+          "glbBoyut": 211584
+        }
+      ]
+    },
+    {
+      "id": "goktasi",
+      "ad": "Göktaşı",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/goktasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/goktasi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 500,
+          "olcu": [
+            2.108,
+            2.062,
+            2.061
+          ],
+          "glbBoyut": 67604
+        }
+      ]
+    },
+    {
+      "id": "golet",
+      "ad": "Gölet",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/golet",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/golet",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 18144,
+          "olcu": [
+            7.582,
+            1.27,
+            7.206
+          ],
+          "glbBoyut": 857144
         }
       ]
     },
@@ -462,6 +1784,44 @@
             0.095
           ],
           "glbBoyut": 767328
+        }
+      ]
+    },
+    {
+      "id": "kaktus",
+      "ad": "Kaktüs",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/kaktus",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kaktus/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3264,
+          "olcu": [
+            1.223,
+            2.361,
+            0.44
+          ],
+          "glbBoyut": 305696
+        },
+        {
+          "klasor": "modeller/cevre/kaktus/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 3096,
+          "olcu": [
+            1.223,
+            2.361,
+            0.44
+          ],
+          "glbBoyut": 101772
         }
       ]
     },
@@ -548,6 +1908,44 @@
             7.1
           ],
           "glbBoyut": 664744
+        }
+      ]
+    },
+    {
+      "id": "karli-cam",
+      "ad": "Karlı Çam",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/karli-cam",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/karli-cam/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 2916,
+          "olcu": [
+            3.004,
+            4.464,
+            2.65
+          ],
+          "glbBoyut": 640392
+        },
+        {
+          "klasor": "modeller/cevre/karli-cam/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 7334,
+          "olcu": [
+            3.283,
+            4.55,
+            3.361
+          ],
+          "glbBoyut": 211040
         }
       ]
     },
@@ -686,6 +2084,230 @@
       ]
     },
     {
+      "id": "kutuk",
+      "ad": "Kütük",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/kutuk",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kutuk/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 2144,
+          "olcu": [
+            2.02,
+            0.655,
+            0.518
+          ],
+          "glbBoyut": 428368
+        },
+        {
+          "klasor": "modeller/cevre/kutuk/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1904,
+          "olcu": [
+            2.02,
+            0.655,
+            0.518
+          ],
+          "glbBoyut": 65776
+        }
+      ]
+    },
+    {
+      "id": "mahalle-evi",
+      "ad": "Mahalle Evi",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/mahalle-evi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/mahalle-evi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 19280,
+          "olcu": [
+            11.213,
+            7.148,
+            7.289
+          ],
+          "glbBoyut": 1754120
+        },
+        {
+          "klasor": "modeller/cevre/mahalle-evi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 3006,
+          "olcu": [
+            10.515,
+            6.999,
+            7
+          ],
+          "glbBoyut": 236928
+        }
+      ]
+    },
+    {
+      "id": "mantar",
+      "ad": "Mantar",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/mantar",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/mantar",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1772,
+          "olcu": [
+            0.4,
+            0.366,
+            0.4
+          ],
+          "glbBoyut": 263628
+        }
+      ]
+    },
+    {
+      "id": "mercan",
+      "ad": "Mercan",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/mercan",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/mercan",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 9168,
+          "olcu": [
+            0.942,
+            0.92,
+            0.948
+          ],
+          "glbBoyut": 539720
+        }
+      ]
+    },
+    {
+      "id": "mercan-dalli",
+      "ad": "Dallı Mercan",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/mercan-dalli",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/mercan-dalli",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 2000,
+          "olcu": [
+            1.237,
+            0.96,
+            1.265
+          ],
+          "glbBoyut": 282964
+        }
+      ]
+    },
+    {
+      "id": "meyve-agaci",
+      "ad": "Meyve Ağacı",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/meyve-agaci",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/meyve-agaci/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 7716,
+          "olcu": [
+            3.936,
+            4.372,
+            3.576
+          ],
+          "glbBoyut": 850516
+        },
+        {
+          "klasor": "modeller/cevre/meyve-agaci/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 3232,
+          "olcu": [
+            3.609,
+            4.282,
+            3.316
+          ],
+          "glbBoyut": 94536
+        }
+      ]
+    },
+    {
+      "id": "palmiye",
+      "ad": "Palmiye",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/palmiye",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/palmiye/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3144,
+          "olcu": [
+            4.262,
+            4.015,
+            4.086
+          ],
+          "glbBoyut": 530928
+        },
+        {
+          "klasor": "modeller/cevre/palmiye/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 7056,
+          "olcu": [
+            3.527,
+            3.489,
+            3.527
+          ],
+          "glbBoyut": 256208
+        }
+      ]
+    },
+    {
       "id": "saklambac-koyu",
       "ad": "Saklambaç Köyü (tamamı)",
       "kategori": "cevre",
@@ -725,6 +2347,182 @@
             340
           ],
           "glbBoyut": 38913712
+        }
+      ]
+    },
+    {
+      "id": "sehir-evi",
+      "ad": "Şehir Evi",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/sehir-evi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sehir-evi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 13246,
+          "olcu": [
+            9.583,
+            7.313,
+            7.02
+          ],
+          "glbBoyut": 1349304
+        },
+        {
+          "klasor": "modeller/cevre/sehir-evi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 2970,
+          "olcu": [
+            9.215,
+            7.313,
+            7.02
+          ],
+          "glbBoyut": 234144
+        }
+      ]
+    },
+    {
+      "id": "sorf-palmiyesi",
+      "ad": "Sahil Palmiyesi",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/sorf-palmiyesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/sorf-palmiyesi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 8362,
+          "olcu": [
+            6.627,
+            6.429,
+            7.864
+          ],
+          "glbBoyut": 999888
+        },
+        {
+          "klasor": "modeller/cevre/sorf-palmiyesi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 7718,
+          "olcu": [
+            6.088,
+            5.829,
+            7.748
+          ],
+          "glbBoyut": 297812
+        }
+      ]
+    },
+    {
+      "id": "tas-duvar",
+      "ad": "Taş Duvar",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/tas-duvar",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/tas-duvar/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3776,
+          "olcu": [
+            3.508,
+            0.809,
+            0.65
+          ],
+          "glbBoyut": 606936
+        },
+        {
+          "klasor": "modeller/cevre/tas-duvar/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 2816,
+          "olcu": [
+            3.518,
+            0.811,
+            0.645
+          ],
+          "glbBoyut": 123216
+        }
+      ]
+    },
+    {
+      "id": "tas-sutun",
+      "ad": "Taş Sütun",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/tas-sutun",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/tas-sutun/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 2324,
+          "olcu": [
+            1.858,
+            2.252,
+            1.451
+          ],
+          "glbBoyut": 556340
+        },
+        {
+          "klasor": "modeller/cevre/tas-sutun/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1284,
+          "olcu": [
+            1.858,
+            2.228,
+            1.451
+          ],
+          "glbBoyut": 66524
+        }
+      ]
+    },
+    {
+      "id": "tepe",
+      "ad": "Tepe",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/tepe",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/tepe",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1232,
+          "olcu": [
+            12.464,
+            3.18,
+            12.433
+          ],
+          "glbBoyut": 114936
         }
       ]
     },
@@ -796,6 +2594,82 @@
       ]
     },
     {
+      "id": "yaris-citi",
+      "ad": "Arena Çiti",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/yaris-citi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/yaris-citi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 10736,
+          "olcu": [
+            16.42,
+            1.745,
+            16.42
+          ],
+          "glbBoyut": 517568
+        },
+        {
+          "klasor": "modeller/cevre/yaris-citi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1136,
+          "olcu": [
+            16.3,
+            1.3,
+            16.3
+          ],
+          "glbBoyut": 117012
+        }
+      ]
+    },
+    {
+      "id": "yosunlu-kaya",
+      "ad": "Yosunlu Kaya",
+      "kategori": "cevre",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/cevre/yosunlu-kaya",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/yosunlu-kaya/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1300,
+          "olcu": [
+            1.899,
+            1.273,
+            1.538
+          ],
+          "glbBoyut": 520088
+        },
+        {
+          "klasor": "modeller/cevre/yosunlu-kaya/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 260,
+          "olcu": [
+            1.883,
+            1.315,
+            1.732
+          ],
+          "glbBoyut": 31188
+        }
+      ]
+    },
+    {
       "id": "yosunlu-kayalar-1",
       "ad": "Yosunlu Kayalar 1",
       "kategori": "cevre",
@@ -840,6 +2714,724 @@
             3.41
           ],
           "glbBoyut": 807804
+        }
+      ]
+    },
+    {
+      "id": "balik",
+      "ad": "Balık",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/balik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/balik/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 7164,
+          "olcu": [
+            0.691,
+            0.698,
+            1.483
+          ],
+          "glbBoyut": 1193584
+        },
+        {
+          "klasor": "modeller/karakter/balik/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 3156,
+          "olcu": [
+            0.681,
+            0.698,
+            1.471
+          ],
+          "glbBoyut": 103532
+        }
+      ]
+    },
+    {
+      "id": "bekci",
+      "ad": "Bekçi",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/bekci",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/bekci",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 76512,
+          "olcu": [
+            0.716,
+            2.244,
+            1.215
+          ],
+          "glbBoyut": 3462612
+        }
+      ]
+    },
+    {
+      "id": "boksor",
+      "ad": "Boksör",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/boksor",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/boksor",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 78894,
+          "olcu": [
+            0.826,
+            2.251,
+            0.807
+          ],
+          "glbBoyut": 3489800
+        }
+      ]
+    },
+    {
+      "id": "boz-ayi",
+      "ad": "Ayı",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/boz-ayi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/boz-ayi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 19880,
+          "olcu": [
+            1.78,
+            3.13,
+            1.541
+          ],
+          "glbBoyut": 802716
+        }
+      ]
+    },
+    {
+      "id": "cocuk-ada",
+      "ad": "Çocuk: Şeker",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-ada",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-ada/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 76792,
+          "olcu": [
+            0.835,
+            2.107,
+            0.89
+          ],
+          "glbBoyut": 3675256
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-ada/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 60076,
+          "olcu": [
+            0.814,
+            2.099,
+            0.801
+          ],
+          "glbBoyut": 1949904
+        }
+      ]
+    },
+    {
+      "id": "cocuk-ali",
+      "ad": "Çocuk: Pıtır",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-ali",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-ali/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 71252,
+          "olcu": [
+            0.86,
+            2.324,
+            0.913
+          ],
+          "glbBoyut": 3435324
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-ali/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 64456,
+          "olcu": [
+            0.783,
+            2.33,
+            0.725
+          ],
+          "glbBoyut": 2400212
+        }
+      ]
+    },
+    {
+      "id": "cocuk-can",
+      "ad": "Çocuk: Haylaz",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-can",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-can/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 65408,
+          "olcu": [
+            0.862,
+            2.225,
+            0.964
+          ],
+          "glbBoyut": 3058876
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-can/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 50716,
+          "olcu": [
+            0.783,
+            2.222,
+            0.673
+          ],
+          "glbBoyut": 1680392
+        }
+      ]
+    },
+    {
+      "id": "cocuk-defne",
+      "ad": "Çocuk: Cimcime",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-defne",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-defne/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 80132,
+          "olcu": [
+            1.212,
+            2.361,
+            0.739
+          ],
+          "glbBoyut": 3578792
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-defne/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 54368,
+          "olcu": [
+            1.066,
+            2.312,
+            0.74
+          ],
+          "glbBoyut": 1820436
+        }
+      ]
+    },
+    {
+      "id": "cocuk-elif",
+      "ad": "Çocuk: Karamel",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-elif",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-elif/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 75776,
+          "olcu": [
+            0.917,
+            2.132,
+            0.885
+          ],
+          "glbBoyut": 3356128
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-elif/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 61096,
+          "olcu": [
+            0.818,
+            2.157,
+            0.757
+          ],
+          "glbBoyut": 2061340
+        }
+      ]
+    },
+    {
+      "id": "cocuk-emir",
+      "ad": "Çocuk: Havuç",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-emir",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-emir/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 67904,
+          "olcu": [
+            0.913,
+            2.223,
+            1.088
+          ],
+          "glbBoyut": 3031344
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-emir/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 58522,
+          "olcu": [
+            0.812,
+            2.131,
+            0.877
+          ],
+          "glbBoyut": 1981284
+        }
+      ]
+    },
+    {
+      "id": "cocuk-kerem",
+      "ad": "Çocuk: Fişek",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-kerem",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-kerem/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 68764,
+          "olcu": [
+            0.892,
+            2.243,
+            0.968
+          ],
+          "glbBoyut": 3052376
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-kerem/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 57824,
+          "olcu": [
+            0.78,
+            2.212,
+            0.734
+          ],
+          "glbBoyut": 1980348
+        }
+      ]
+    },
+    {
+      "id": "cocuk-lina",
+      "ad": "Çocuk: Minnoş",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-lina",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-lina/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 83268,
+          "olcu": [
+            0.792,
+            2.286,
+            0.854
+          ],
+          "glbBoyut": 3820068
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-lina/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 62808,
+          "olcu": [
+            0.783,
+            2.22,
+            0.757
+          ],
+          "glbBoyut": 2472932
+        }
+      ]
+    },
+    {
+      "id": "cocuk-mert",
+      "ad": "Çocuk: Leblebi",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-mert",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-mert/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 65676,
+          "olcu": [
+            0.844,
+            2.205,
+            0.939
+          ],
+          "glbBoyut": 3111536
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-mert/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 43968,
+          "olcu": [
+            0.783,
+            2.112,
+            0.668
+          ],
+          "glbBoyut": 1431536
+        }
+      ]
+    },
+    {
+      "id": "cocuk-poncik",
+      "ad": "Çocuk: Ponçik",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-poncik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-poncik/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 80084,
+          "olcu": [
+            0.939,
+            2.157,
+            0.806
+          ],
+          "glbBoyut": 3488356
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-poncik/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 57916,
+          "olcu": [
+            0.948,
+            2.178,
+            0.796
+          ],
+          "glbBoyut": 2040308
+        }
+      ]
+    },
+    {
+      "id": "cocuk-zeynep",
+      "ad": "Çocuk: Lokum",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-zeynep",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-zeynep/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 70598,
+          "olcu": [
+            0.78,
+            2.138,
+            0.872
+          ],
+          "glbBoyut": 3333004
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-zeynep/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 49508,
+          "olcu": [
+            0.783,
+            2.097,
+            0.757
+          ],
+          "glbBoyut": 1632936
+        }
+      ]
+    },
+    {
+      "id": "cocuk-zipir",
+      "ad": "Çocuk: Zıpır",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/cocuk-zipir",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/cocuk-zipir/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 67190,
+          "olcu": [
+            0.72,
+            2.249,
+            1.041
+          ],
+          "glbBoyut": 3084448
+        },
+        {
+          "klasor": "modeller/karakter/cocuk-zipir/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 57662,
+          "olcu": [
+            0.796,
+            2.247,
+            0.911
+          ],
+          "glbBoyut": 2202568
+        }
+      ]
+    },
+    {
+      "id": "dev-robot",
+      "ad": "Dev Oyuncak Robot",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/dev-robot",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/dev-robot/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 17580,
+          "olcu": [
+            1.26,
+            2.095,
+            0.872
+          ],
+          "glbBoyut": 783388
+        },
+        {
+          "klasor": "modeller/karakter/dev-robot/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 5524,
+          "olcu": [
+            1.032,
+            2.205,
+            1.034
+          ],
+          "glbBoyut": 690408
+        }
+      ]
+    },
+    {
+      "id": "dinozor",
+      "ad": "Dinozor",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/dinozor",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/dinozor/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 43656,
+          "olcu": [
+            1.404,
+            2.36,
+            3.708
+          ],
+          "glbBoyut": 2095288
+        },
+        {
+          "klasor": "modeller/karakter/dinozor/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 39808,
+          "olcu": [
+            1.404,
+            2.36,
+            3.7
+          ],
+          "glbBoyut": 1229096
+        }
+      ]
+    },
+    {
+      "id": "egitim-mankeni",
+      "ad": "Eğitim Mankeni",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/egitim-mankeni",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/egitim-mankeni/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 9484,
+          "olcu": [
+            1.4,
+            3.059,
+            0.54
+          ],
+          "glbBoyut": 324884
+        },
+        {
+          "klasor": "modeller/karakter/egitim-mankeni/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 7748,
+          "olcu": [
+            1.4,
+            3.059,
+            0.538
+          ],
+          "glbBoyut": 288728
+        }
+      ]
+    },
+    {
+      "id": "kopek",
+      "ad": "Köpek",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/kopek",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/kopek/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 4904,
+          "olcu": [
+            0.639,
+            0.84,
+            1.472
+          ],
+          "glbBoyut": 795512
+        },
+        {
+          "klasor": "modeller/karakter/kopek/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 2944,
+          "olcu": [
+            0.638,
+            0.84,
+            1.473
+          ],
+          "glbBoyut": 90120
         }
       ]
     },
@@ -1204,6 +3796,144 @@
       ]
     },
     {
+      "id": "kurmali-robot",
+      "ad": "Kurmalı Teneke Robot",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/kurmali-robot",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/kurmali-robot/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 14564,
+          "olcu": [
+            0.812,
+            1.645,
+            0.796
+          ],
+          "glbBoyut": 647476
+        },
+        {
+          "klasor": "modeller/karakter/kurmali-robot/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 5420,
+          "olcu": [
+            0.788,
+            1.411,
+            0.761
+          ],
+          "glbBoyut": 695428
+        }
+      ]
+    },
+    {
+      "id": "kus",
+      "ad": "Kuş",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/kus",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/kus",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 5148,
+          "olcu": [
+            3.592,
+            0.728,
+            2.1
+          ],
+          "glbBoyut": 1593372
+        }
+      ]
+    },
+    {
+      "id": "maymun",
+      "ad": "Maymun",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/maymun",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/maymun/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 25476,
+          "olcu": [
+            2.486,
+            3.415,
+            1.34
+          ],
+          "glbBoyut": 4013540
+        },
+        {
+          "klasor": "modeller/karakter/maymun/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 7748,
+          "olcu": [
+            1.4,
+            3.059,
+            0.538
+          ],
+          "glbBoyut": 288720
+        }
+      ]
+    },
+    {
+      "id": "oyuncak-asker",
+      "ad": "Oyuncak Asker",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/oyuncak-asker",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/oyuncak-asker/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 16308,
+          "olcu": [
+            0.574,
+            1.699,
+            0.989
+          ],
+          "glbBoyut": 533216
+        },
+        {
+          "klasor": "modeller/karakter/oyuncak-asker/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 5052,
+          "olcu": [
+            0.633,
+            1.362,
+            0.878
+          ],
+          "glbBoyut": 645868
+        }
+      ]
+    },
+    {
       "id": "sokak-faresi",
       "ad": "Sokak Faresi",
       "kategori": "karakter",
@@ -1224,6 +3954,106 @@
             0.148
           ],
           "glbBoyut": 653116
+        }
+      ]
+    },
+    {
+      "id": "tribun-seyircisi",
+      "ad": "Tribün Seyircisi",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/tribun-seyircisi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/tribun-seyircisi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1760,
+          "olcu": [
+            0.838,
+            1.035,
+            0.412
+          ],
+          "glbBoyut": 178320
+        }
+      ]
+    },
+    {
+      "id": "yilan-basi",
+      "ad": "Yılan Başı",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/yilan-basi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/yilan-basi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3212,
+          "olcu": [
+            0.54,
+            0.344,
+            0.999
+          ],
+          "glbBoyut": 326792
+        },
+        {
+          "klasor": "modeller/karakter/yilan-basi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1992,
+          "olcu": [
+            0.54,
+            0.344,
+            0.991
+          ],
+          "glbBoyut": 68192
+        }
+      ]
+    },
+    {
+      "id": "yolcu",
+      "ad": "Yolcu",
+      "kategori": "karakter",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/karakter/yolcu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/yolcu/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 6036,
+          "olcu": [
+            0.894,
+            1.415,
+            0.658
+          ],
+          "glbBoyut": 317248
+        },
+        {
+          "klasor": "modeller/karakter/yolcu/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 3140,
+          "olcu": [
+            0.894,
+            1.415,
+            0.658
+          ],
+          "glbBoyut": 119512
         }
       ]
     },
@@ -1339,6 +4169,30 @@
             0.755
           ],
           "glbBoyut": 632764
+        }
+      ]
+    },
+    {
+      "id": "ahsap-kasa",
+      "ad": "Ahşap Kasa (arena)",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/ahsap-kasa",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-kasa",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1768,
+          "olcu": [
+            1.32,
+            1.212,
+            1.32
+          ],
+          "glbBoyut": 242884
         }
       ]
     },
@@ -1607,6 +4461,44 @@
       ]
     },
     {
+      "id": "bahce-banki",
+      "ad": "Bahçe Bankı",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/bahce-banki",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/bahce-banki/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 528,
+          "olcu": [
+            2.27,
+            1.268,
+            0.631
+          ],
+          "glbBoyut": 460192
+        },
+        {
+          "klasor": "modeller/obje/bahce-banki/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 144,
+          "olcu": [
+            2.27,
+            1.268,
+            0.631
+          ],
+          "glbBoyut": 12620
+        }
+      ]
+    },
+    {
       "id": "balik-kilcigi",
       "ad": "Balık Kılçığı",
       "kategori": "obje",
@@ -1627,6 +4519,44 @@
             0.527
           ],
           "glbBoyut": 474876
+        }
+      ]
+    },
+    {
+      "id": "balon",
+      "ad": "Balon",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/balon",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/balon/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 2026,
+          "olcu": [
+            1.04,
+            2.24,
+            1.04
+          ],
+          "glbBoyut": 266044
+        },
+        {
+          "klasor": "modeller/obje/balon/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1988,
+          "olcu": [
+            1.034,
+            0.275,
+            1.034
+          ],
+          "glbBoyut": 161412
         }
       ]
     },
@@ -1703,6 +4633,78 @@
       ]
     },
     {
+      "id": "bowling-pimi",
+      "ad": "Bowling Lobutu",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/bowling-pimi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/bowling-pimi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1984,
+          "olcu": [
+            0.512,
+            1.19,
+            0.512
+          ],
+          "glbBoyut": 58388
+        }
+      ]
+    },
+    {
+      "id": "bowling-topu",
+      "ad": "Bowling Topu",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/bowling-topu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/bowling-topu",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 8872,
+          "olcu": [
+            0.9,
+            0.9,
+            0.9
+          ],
+          "glbBoyut": 260608
+        }
+      ]
+    },
+    {
+      "id": "boya-kalemleri",
+      "ad": "Boya Kalemleri",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/boya-kalemleri",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/boya-kalemleri",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3668,
+          "olcu": [
+            2.365,
+            3.242,
+            2.274
+          ],
+          "glbBoyut": 629324
+        }
+      ]
+    },
+    {
       "id": "boyali-sandalye",
       "ad": "Boyalı Ahşap Sandalye",
       "kategori": "obje",
@@ -1771,6 +4773,44 @@
             0.027
           ],
           "glbBoyut": 99048
+        }
+      ]
+    },
+    {
+      "id": "cadde-lambasi",
+      "ad": "Cadde Lambası",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/cadde-lambasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cadde-lambasi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 2076,
+          "olcu": [
+            0.58,
+            4.635,
+            0.58
+          ],
+          "glbBoyut": 508112
+        },
+        {
+          "klasor": "modeller/obje/cadde-lambasi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 440,
+          "olcu": [
+            1.421,
+            4.325,
+            0.4
+          ],
+          "glbBoyut": 45980
         }
       ]
     },
@@ -1919,6 +4959,30 @@
       ]
     },
     {
+      "id": "cetvel-engeli",
+      "ad": "Cetvel Engeli",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/cetvel-engeli",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cetvel-engeli",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 8040,
+          "olcu": [
+            6.799,
+            0.71,
+            0.81
+          ],
+          "glbBoyut": 941668
+        }
+      ]
+    },
+    {
       "id": "cikrik",
       "ad": "Çıkrık",
       "kategori": "obje",
@@ -2039,6 +5103,44 @@
       ]
     },
     {
+      "id": "deniz-mayini",
+      "ad": "Deniz Mayını",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/deniz-mayini",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/deniz-mayini/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 9072,
+          "olcu": [
+            2.077,
+            2.478,
+            2.082
+          ],
+          "glbBoyut": 863696
+        },
+        {
+          "klasor": "modeller/obje/deniz-mayini/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1864,
+          "olcu": [
+            2.013,
+            2.864,
+            1.868
+          ],
+          "glbBoyut": 80748
+        }
+      ]
+    },
+    {
       "id": "dikis-makinesi",
       "ad": "Dikiş Makinesi",
       "kategori": "obje",
@@ -2059,6 +5161,68 @@
             0.481
           ],
           "glbBoyut": 1238512
+        }
+      ]
+    },
+    {
+      "id": "direksiyon",
+      "ad": "Direksiyon",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/direksiyon",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/direksiyon",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1412,
+          "olcu": [
+            0.38,
+            0.38,
+            0.043
+          ],
+          "glbBoyut": 415560
+        }
+      ]
+    },
+    {
+      "id": "dost-hedefi",
+      "ad": "Dost Hedefi",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/dost-hedefi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/dost-hedefi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 4536,
+          "olcu": [
+            1.39,
+            2.32,
+            0.25
+          ],
+          "glbBoyut": 803064
+        },
+        {
+          "klasor": "modeller/obje/dost-hedefi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 2684,
+          "olcu": [
+            1.39,
+            2.32,
+            0.25
+          ],
+          "glbBoyut": 161620
         }
       ]
     },
@@ -2231,6 +5395,30 @@
       ]
     },
     {
+      "id": "elmas",
+      "ad": "Elmas",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/elmas",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/elmas",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 160,
+          "olcu": [
+            0.706,
+            0.6,
+            0.706
+          ],
+          "glbBoyut": 13012
+        }
+      ]
+    },
+    {
       "id": "emaye-tencere",
       "ad": "Emaye Tencere",
       "kategori": "obje",
@@ -2251,6 +5439,30 @@
             0.388
           ],
           "glbBoyut": 1269636
+        }
+      ]
+    },
+    {
+      "id": "enerji-kristali",
+      "ad": "Enerji Kristali",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/enerji-kristali",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/enerji-kristali",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 160,
+          "olcu": [
+            1.412,
+            1.2,
+            1.412
+          ],
+          "glbBoyut": 13128
         }
       ]
     },
@@ -3095,6 +6307,30 @@
       ]
     },
     {
+      "id": "halka-kulesi",
+      "ad": "Halka Kulesi",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/halka-kulesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/halka-kulesi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 11968,
+          "olcu": [
+            1.834,
+            3.38,
+            1.84
+          ],
+          "glbBoyut": 725500
+        }
+      ]
+    },
+    {
       "id": "hasir-sepet-1",
       "ad": "Hasır Sepet 1",
       "kategori": "obje",
@@ -3139,6 +6375,206 @@
             0.254
           ],
           "glbBoyut": 401708
+        }
+      ]
+    },
+    {
+      "id": "haydut-hedefi",
+      "ad": "Haydut Hedefi",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/haydut-hedefi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/haydut-hedefi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 9805,
+          "olcu": [
+            1.541,
+            2.32,
+            0.308
+          ],
+          "glbBoyut": 1050972
+        },
+        {
+          "klasor": "modeller/obje/haydut-hedefi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 8273,
+          "olcu": [
+            1.539,
+            2.32,
+            0.308
+          ],
+          "glbBoyut": 530292
+        }
+      ]
+    },
+    {
+      "id": "hokey-diski",
+      "ad": "Hava Hokeyi Diski",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/hokey-diski",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/hokey-diski/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1200,
+          "olcu": [
+            0.6,
+            0.143,
+            0.6
+          ],
+          "glbBoyut": 35244
+        },
+        {
+          "klasor": "modeller/obje/hokey-diski/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 856,
+          "olcu": [
+            0.6,
+            0.143,
+            0.6
+          ],
+          "glbBoyut": 36316
+        }
+      ]
+    },
+    {
+      "id": "hokey-tokmagi",
+      "ad": "Hava Hokeyi Tokmağı",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/hokey-tokmagi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/hokey-tokmagi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3944,
+          "olcu": [
+            0.84,
+            0.55,
+            0.84
+          ],
+          "glbBoyut": 148520
+        },
+        {
+          "klasor": "modeller/obje/hokey-tokmagi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 2704,
+          "olcu": [
+            0.84,
+            0.55,
+            0.84
+          ],
+          "glbBoyut": 127568
+        }
+      ]
+    },
+    {
+      "id": "ip-diregi",
+      "ad": "İp Direği",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/ip-diregi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ip-diregi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1280,
+          "olcu": [
+            7.18,
+            0.34,
+            0.34
+          ],
+          "glbBoyut": 65984
+        }
+      ]
+    },
+    {
+      "id": "kalem-engeli",
+      "ad": "Kalem Engeli",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/kalem-engeli",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kalem-engeli",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3524,
+          "olcu": [
+            6.33,
+            0.853,
+            0.78
+          ],
+          "glbBoyut": 772408
+        }
+      ]
+    },
+    {
+      "id": "kalp",
+      "ad": "Kalp",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/kalp",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kalp/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3516,
+          "olcu": [
+            1.32,
+            1.205,
+            0.48
+          ],
+          "glbBoyut": 296908
+        },
+        {
+          "klasor": "modeller/obje/kalp/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1792,
+          "olcu": [
+            0.921,
+            0.65,
+            0.46
+          ],
+          "glbBoyut": 172676
         }
       ]
     },
@@ -3239,6 +6675,92 @@
       ]
     },
     {
+      "id": "kitap-yigini",
+      "ad": "Kitap Yığını",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/kitap-yigini",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kitap-yigini",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 2952,
+          "olcu": [
+            3.07,
+            1.334,
+            2.494
+          ],
+          "glbBoyut": 309196
+        }
+      ]
+    },
+    {
+      "id": "kopru-engeli",
+      "ad": "Köprü Engeli",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/kopru-engeli",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kopru-engeli",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 14625,
+          "olcu": [
+            7.25,
+            2.49,
+            0.95
+          ],
+          "glbBoyut": 794568
+        }
+      ]
+    },
+    {
+      "id": "kovboy-sapkasi",
+      "ad": "Kovboy Şapkası",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/kovboy-sapkasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kovboy-sapkasi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 2060,
+          "olcu": [
+            1.13,
+            0.427,
+            1.062
+          ],
+          "glbBoyut": 426372
+        },
+        {
+          "klasor": "modeller/obje/kovboy-sapkasi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1396,
+          "olcu": [
+            1.13,
+            0.427,
+            1.062
+          ],
+          "glbBoyut": 63872
+        }
+      ]
+    },
+    {
       "id": "kufe",
       "ad": "Küfe",
       "kategori": "obje",
@@ -3259,6 +6781,54 @@
             0.505
           ],
           "glbBoyut": 1769284
+        }
+      ]
+    },
+    {
+      "id": "kum-torbasi-siperi",
+      "ad": "Kum Torbası Siperi",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/kum-torbasi-siperi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kum-torbasi-siperi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1440,
+          "olcu": [
+            1.7,
+            0.5,
+            0.38
+          ],
+          "glbBoyut": 206680
+        }
+      ]
+    },
+    {
+      "id": "kup-kulesi",
+      "ad": "Oyuncak Küp Kulesi",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/kup-kulesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kup-kulesi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 6912,
+          "olcu": [
+            0.698,
+            1.545,
+            0.7
+          ],
+          "glbBoyut": 455496
         }
       ]
     },
@@ -3383,6 +6953,44 @@
       ]
     },
     {
+      "id": "mesrube-ficisi",
+      "ad": "Fıçı",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/mesrube-ficisi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/mesrube-ficisi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1608,
+          "olcu": [
+            0.739,
+            0.9,
+            0.739
+          ],
+          "glbBoyut": 416860
+        },
+        {
+          "klasor": "modeller/obje/mesrube-ficisi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1160,
+          "olcu": [
+            0.739,
+            0.9,
+            0.739
+          ],
+          "glbBoyut": 55784
+        }
+      ]
+    },
+    {
       "id": "metal-ibrik",
       "ad": "Metal Testi",
       "kategori": "obje",
@@ -3427,6 +7035,68 @@
             0.452
           ],
           "glbBoyut": 274424
+        }
+      ]
+    },
+    {
+      "id": "metal-varil",
+      "ad": "Metal Varil",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/metal-varil",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/metal-varil/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1536,
+          "olcu": [
+            0.621,
+            0.915,
+            0.621
+          ],
+          "glbBoyut": 333312
+        },
+        {
+          "klasor": "modeller/obje/metal-varil/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1032,
+          "olcu": [
+            0.621,
+            0.915,
+            0.621
+          ],
+          "glbBoyut": 49044
+        }
+      ]
+    },
+    {
+      "id": "meyve-kasasi",
+      "ad": "Meyve Kasası",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/meyve-kasasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/meyve-kasasi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1768,
+          "olcu": [
+            1.265,
+            1.161,
+            1.265
+          ],
+          "glbBoyut": 242888
         }
       ]
     },
@@ -3643,6 +7313,154 @@
             0.155
           ],
           "glbBoyut": 930060
+        }
+      ]
+    },
+    {
+      "id": "oyuncak-ayi",
+      "ad": "Oyuncak Ayıcık",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/oyuncak-ayi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/oyuncak-ayi",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 15352,
+          "olcu": [
+            2.506,
+            2.86,
+            2.06
+          ],
+          "glbBoyut": 1145132
+        }
+      ]
+    },
+    {
+      "id": "oyuncak-bomba",
+      "ad": "Oyuncak Bomba",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/oyuncak-bomba",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/oyuncak-bomba/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3776,
+          "olcu": [
+            1.04,
+            1.531,
+            1.05
+          ],
+          "glbBoyut": 848196
+        },
+        {
+          "klasor": "modeller/obje/oyuncak-bomba/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 3064,
+          "olcu": [
+            0.71,
+            1.227,
+            0.71
+          ],
+          "glbBoyut": 286388
+        }
+      ]
+    },
+    {
+      "id": "oyuncak-ordek",
+      "ad": "Oyuncak Ördek",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/oyuncak-ordek",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/oyuncak-ordek",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 10800,
+          "olcu": [
+            2.04,
+            2.316,
+            2.724
+          ],
+          "glbBoyut": 512164
+        }
+      ]
+    },
+    {
+      "id": "oyuncak-pence-ayi",
+      "ad": "Pençe Oyuncağı",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/oyuncak-pence-ayi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/oyuncak-pence-ayi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 6676,
+          "olcu": [
+            0.828,
+            1.14,
+            0.67
+          ],
+          "glbBoyut": 853732
+        },
+        {
+          "klasor": "modeller/obje/oyuncak-pence-ayi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1336,
+          "olcu": [
+            0.942,
+            1.065,
+            0.54
+          ],
+          "glbBoyut": 57612
+        }
+      ]
+    },
+    {
+      "id": "oyuncak-roket",
+      "ad": "Oyuncak Roket",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/oyuncak-roket",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/oyuncak-roket",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 11894,
+          "olcu": [
+            2.011,
+            4.365,
+            1.883
+          ],
+          "glbBoyut": 665812
         }
       ]
     },
@@ -3944,6 +7762,30 @@
       ]
     },
     {
+      "id": "plaj-topu",
+      "ad": "Oyuncak Top",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/plaj-topu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/plaj-topu",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1768,
+          "olcu": [
+            2.588,
+            2.593,
+            2.599
+          ],
+          "glbBoyut": 257640
+        }
+      ]
+    },
+    {
       "id": "plastik-sandalye",
       "ad": "Plastik Sandalye",
       "kategori": "obje",
@@ -3964,6 +7806,82 @@
             0.648
           ],
           "glbBoyut": 698200
+        }
+      ]
+    },
+    {
+      "id": "plastik-varil",
+      "ad": "Plastik Varil",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/plastik-varil",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/plastik-varil/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 1760,
+          "olcu": [
+            0.807,
+            1.179,
+            0.807
+          ],
+          "glbBoyut": 341660
+        },
+        {
+          "klasor": "modeller/obje/plastik-varil/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1032,
+          "olcu": [
+            0.807,
+            1.179,
+            0.807
+          ],
+          "glbBoyut": 49040
+        }
+      ]
+    },
+    {
+      "id": "pliometri-kutusu",
+      "ad": "Atlama Kutusu",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/pliometri-kutusu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/pliometri-kutusu/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 584,
+          "olcu": [
+            0.918,
+            0.891,
+            0.749
+          ],
+          "glbBoyut": 470020
+        },
+        {
+          "klasor": "modeller/obje/pliometri-kutusu/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 800,
+          "olcu": [
+            0.918,
+            0.891,
+            0.749
+          ],
+          "glbBoyut": 76072
         }
       ]
     },
@@ -4534,6 +8452,106 @@
       ]
     },
     {
+      "id": "top",
+      "ad": "Top",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/top",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/top",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 10260,
+          "olcu": [
+            0.599,
+            0.599,
+            0.599
+          ],
+          "glbBoyut": 1109328
+        }
+      ]
+    },
+    {
+      "id": "trafik-konisi",
+      "ad": "Trafik Konisi",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/trafik-konisi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/trafik-konisi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 876,
+          "olcu": [
+            0.56,
+            0.674,
+            0.56
+          ],
+          "glbBoyut": 236152
+        },
+        {
+          "klasor": "modeller/obje/trafik-konisi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 524,
+          "olcu": [
+            0.561,
+            0.674,
+            0.56
+          ],
+          "glbBoyut": 42496
+        }
+      ]
+    },
+    {
+      "id": "ucurtma",
+      "ad": "Uçurtma",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/ucurtma",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ucurtma/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 5200,
+          "olcu": [
+            2.672,
+            4.804,
+            0.62
+          ],
+          "glbBoyut": 648884
+        },
+        {
+          "klasor": "modeller/obje/ucurtma/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 2520,
+          "olcu": [
+            2.672,
+            4.807,
+            0.618
+          ],
+          "glbBoyut": 121240
+        }
+      ]
+    },
+    {
       "id": "un-ambari",
       "ad": "Un Ambarı",
       "kategori": "obje",
@@ -4654,6 +8672,44 @@
       ]
     },
     {
+      "id": "yumurta",
+      "ad": "Yumurta",
+      "kategori": "obje",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/obje/yumurta",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/yumurta/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 3152,
+          "olcu": [
+            0.56,
+            0.68,
+            0.54
+          ],
+          "glbBoyut": 98784
+        },
+        {
+          "klasor": "modeller/obje/yumurta/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1616,
+          "olcu": [
+            0.56,
+            0.68,
+            0.54
+          ],
+          "glbBoyut": 48716
+        }
+      ]
+    },
+    {
       "id": "yuvarlak-gozluk",
       "ad": "Yuvarlak Gözlük",
       "kategori": "obje",
@@ -4722,6 +8778,158 @@
             0.214
           ],
           "glbBoyut": 172444
+        }
+      ]
+    },
+    {
+      "id": "ninja-yildizi",
+      "ad": "Ninja Yıldızı",
+      "kategori": "silah",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/silah/ninja-yildizi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/silah/ninja-yildizi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 336,
+          "olcu": [
+            0.88,
+            0.88,
+            0.08
+          ],
+          "glbBoyut": 297036
+        },
+        {
+          "klasor": "modeller/silah/ninja-yildizi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 192,
+          "olcu": [
+            0.88,
+            0.88,
+            0.08
+          ],
+          "glbBoyut": 13360
+        }
+      ]
+    },
+    {
+      "id": "ok",
+      "ad": "Ok",
+      "kategori": "silah",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/silah/ok",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/silah/ok/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 796,
+          "olcu": [
+            0.23,
+            1.305,
+            0.23
+          ],
+          "glbBoyut": 469880
+        },
+        {
+          "klasor": "modeller/silah/ok/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 876,
+          "olcu": [
+            0.23,
+            1.305,
+            0.23
+          ],
+          "glbBoyut": 92596
+        }
+      ]
+    },
+    {
+      "id": "su-tabancasi",
+      "ad": "Kovboy Tabancası",
+      "kategori": "silah",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/silah/su-tabancasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/silah/su-tabancasi/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 996,
+          "olcu": [
+            0.13,
+            0.41,
+            0.294
+          ],
+          "glbBoyut": 560036
+        },
+        {
+          "klasor": "modeller/silah/su-tabancasi/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 812,
+          "olcu": [
+            0.13,
+            0.409,
+            0.292
+          ],
+          "glbBoyut": 72080
+        }
+      ]
+    },
+    {
+      "id": "yay",
+      "ad": "Yay",
+      "kategori": "silah",
+      "aciklama": "Kamera oyunlarından.",
+      "klasor": "modeller/silah/yay",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/silah/yay/interactivegame",
+          "kaynaklar": [
+            "Interactive Game"
+          ],
+          "surum": [],
+          "ucgen": 2264,
+          "olcu": [
+            1.265,
+            0.398,
+            0.144
+          ],
+          "glbBoyut": 434860
+        },
+        {
+          "klasor": "modeller/silah/yay/kameraoyunu",
+          "kaynaklar": [
+            "Kamera Oyunu"
+          ],
+          "surum": [],
+          "ucgen": 1344,
+          "olcu": [
+            1.262,
+            0.398,
+            0.144
+          ],
+          "glbBoyut": 41224
         }
       ]
     }
