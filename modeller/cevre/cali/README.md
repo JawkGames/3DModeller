@@ -15,5 +15,5 @@ Kategori: Çevre
 
 - Dosyalar: `interactivegame/model.glb` (her motor), `model.js` (three.js, oyundaki hâli), `kaynak.json`
 - Ölçü (m): 3.55 x 2.34 x 3.06 · 2.320 üçgen · GLB 0.15 MB
-- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.3, commit `897b278` — `cevre.js`
-  - `caliL` → [satır 169-176](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/cevre.js#L169-L176)
+- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.5, commit `d0244d6` — `cevre.js`
+  - `caliL` → [satır 169-176](https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/cevre.js#L169-L176)

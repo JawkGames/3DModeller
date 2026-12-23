@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T13:12:43.747Z",
+  "guncelleme": "2026-12-23T05:30:37.366Z",
   "kaynaklar": {
     "kameraoyunu": {
       "repo": "JawkGames/kameraoyunu",
@@ -9,9 +9,9 @@
     },
     "interactivegame": {
       "repo": "JawkGames/InteractiveGame",
-      "surum": "6.3",
-      "commit": "897b27865cf97c491eca9d819ee5ca46b6424c93",
-      "tarih": "2026-12-22T13:12:16+00:00"
+      "surum": "6.5",
+      "commit": "d0244d63a1715f75d18e3891bc77702a0d9aadd8",
+      "tarih": "2026-12-22T19:42:59+03:00"
     }
   },
   "modeller": [
@@ -45,7 +45,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "384a41a140e097a4",
           "ucgen": 10304,
@@ -112,7 +112,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "cbbe3a7439351be3",
           "ucgen": 12720,
@@ -174,6 +174,30 @@
       ]
     },
     {
+      "id": "agac-kutugu",
+      "ad": "Ağaç Kütüğü",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/tree_stump_01",
+      "klasor": "modeller/cevre/agac-kutugu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/agac-kutugu",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 5200,
+          "olcu": [
+            1.426,
+            0.571,
+            1.59
+          ],
+          "glbBoyut": 1149244
+        }
+      ]
+    },
+    {
       "id": "cali",
       "ad": "Çalı Öbeği",
       "kategori": "cevre",
@@ -203,7 +227,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "d2c2115e22c5b71e",
           "ucgen": 2320,
@@ -213,6 +237,30 @@
             3.06
           ],
           "glbBoyut": 155052
+        }
+      ]
+    },
+    {
+      "id": "calilik",
+      "ad": "Çalılık",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/shrub_04",
+      "klasor": "modeller/cevre/calilik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/calilik",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 20000,
+          "olcu": [
+            0.584,
+            0.219,
+            0.146
+          ],
+          "glbBoyut": 690452
         }
       ]
     },
@@ -246,7 +294,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "a20f8b2977b71b10",
           "ucgen": 1908,
@@ -289,7 +337,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "1285a1b184c364bb",
           "ucgen": 24408,
@@ -299,6 +347,54 @@
             6.14
           ],
           "glbBoyut": 777596
+        }
+      ]
+    },
+    {
+      "id": "demir-kapi",
+      "ad": "Büyük Demir Kapı",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/large_iron_gate",
+      "klasor": "modeller/cevre/demir-kapi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/demir-kapi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 11997,
+          "olcu": [
+            2.95,
+            2.928,
+            0.097
+          ],
+          "glbBoyut": 479080
+        }
+      ]
+    },
+    {
+      "id": "egrelti",
+      "ad": "Eğrelti Otu",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/fern_02",
+      "klasor": "modeller/cevre/egrelti",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/egrelti",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6232,
+          "olcu": [
+            1.973,
+            0.428,
+            1.724
+          ],
+          "glbBoyut": 259288
         }
       ]
     },
@@ -332,7 +428,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "4f2eb7b0c0e85ce9",
           "ucgen": 6184,
@@ -342,6 +438,30 @@
             6.716
           ],
           "glbBoyut": 222520
+        }
+      ]
+    },
+    {
+      "id": "isirgan",
+      "ad": "Isırgan Otu",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/nettle_plant",
+      "klasor": "modeller/cevre/isirgan",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/isirgan",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 17995,
+          "olcu": [
+            1.083,
+            0.218,
+            0.095
+          ],
+          "glbBoyut": 767328
         }
       ]
     },
@@ -375,7 +495,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "61d0ce0f1d8fa488",
           "ucgen": 11228,
@@ -418,7 +538,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "cf53987c23ce36e8",
           "ucgen": 17732,
@@ -461,7 +581,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "7c6086e36d58d431",
           "ucgen": 980,
@@ -504,7 +624,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "b8917c6bde5ddc40",
           "ucgen": 39634,
@@ -514,6 +634,54 @@
             6.77
           ],
           "glbBoyut": 1325848
+        }
+      ]
+    },
+    {
+      "id": "kuru-agac-govdesi",
+      "ad": "Kuru Ağaç Gövdesi",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/dead_tree_trunk_02",
+      "klasor": "modeller/cevre/kuru-agac-govdesi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kuru-agac-govdesi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6992,
+          "olcu": [
+            4.05,
+            1.054,
+            1.053
+          ],
+          "glbBoyut": 1170464
+        }
+      ]
+    },
+    {
+      "id": "kuru-dallar",
+      "ad": "Kuru Dallar",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/dry_branches_medium_01",
+      "klasor": "modeller/cevre/kuru-dallar",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/kuru-dallar",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 3597,
+          "olcu": [
+            1.058,
+            0.34,
+            1.296
+          ],
+          "glbBoyut": 389964
         }
       ]
     },
@@ -547,7 +715,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "623b30fd7937a392",
           "ucgen": 893756,
@@ -557,6 +725,30 @@
             340
           ],
           "glbBoyut": 38913712
+        }
+      ]
+    },
+    {
+      "id": "yabani-ot",
+      "ad": "Yabani Ot",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/weed_plant_02",
+      "klasor": "modeller/cevre/yabani-ot",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/yabani-ot",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 11116,
+          "olcu": [
+            2.125,
+            0.075,
+            0.291
+          ],
+          "glbBoyut": 479596
         }
       ]
     },
@@ -590,7 +782,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "c996436d77883e91",
           "ucgen": 7716,
@@ -600,6 +792,438 @@
             5.542
           ],
           "glbBoyut": 456384
+        }
+      ]
+    },
+    {
+      "id": "yosunlu-kayalar-1",
+      "ad": "Yosunlu Kayalar 1",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/rock_moss_set_01",
+      "klasor": "modeller/cevre/yosunlu-kayalar-1",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/yosunlu-kayalar-1",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 7194,
+          "olcu": [
+            8.005,
+            1.763,
+            6.944
+          ],
+          "glbBoyut": 686980
+        }
+      ]
+    },
+    {
+      "id": "yosunlu-kayalar-2",
+      "ad": "Yosunlu Kayalar 2",
+      "kategori": "cevre",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/rock_moss_set_02",
+      "klasor": "modeller/cevre/yosunlu-kayalar-2",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/cevre/yosunlu-kayalar-2",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 7188,
+          "olcu": [
+            8.276,
+            1.365,
+            3.41
+          ],
+          "glbBoyut": 807804
+        }
+      ]
+    },
+    {
+      "id": "koylu-aga1",
+      "ad": "Ağa 1 (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-aga1",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-aga1",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 8518,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 653684
+        }
+      ]
+    },
+    {
+      "id": "koylu-aga2",
+      "ad": "Ağa 2 (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-aga2",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-aga2",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 8980,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 652644
+        }
+      ]
+    },
+    {
+      "id": "koylu-aga3",
+      "ad": "Ağa 3 (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-aga3",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-aga3",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 8530,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 610532
+        }
+      ]
+    },
+    {
+      "id": "koylu-aga4",
+      "ad": "Ağa 4 (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-aga4",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-aga4",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 8876,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 653760
+        }
+      ]
+    },
+    {
+      "id": "koylu-ali",
+      "ad": "Ali (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-ali",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-ali",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6660,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 588732
+        }
+      ]
+    },
+    {
+      "id": "koylu-arif",
+      "ad": "Arif (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-arif",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-arif",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 7614,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 746328
+        }
+      ]
+    },
+    {
+      "id": "koylu-baba",
+      "ad": "Baba (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-baba",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-baba",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 10446,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 869100
+        }
+      ]
+    },
+    {
+      "id": "koylu-bekir",
+      "ad": "Bekir (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-bekir",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-bekir",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 8778,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 773104
+        }
+      ]
+    },
+    {
+      "id": "koylu-ben",
+      "ad": "Ben (oyuncu) (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-ben",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-ben",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 7312,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 1577508
+        }
+      ]
+    },
+    {
+      "id": "koylu-hacer",
+      "ad": "Hacer (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-hacer",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-hacer",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6992,
+          "olcu": [
+            0.004,
+            0.02,
+            0.014
+          ],
+          "glbBoyut": 1017288
+        }
+      ]
+    },
+    {
+      "id": "koylu-imam",
+      "ad": "İmam (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-imam",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-imam",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 10316,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 943116
+        }
+      ]
+    },
+    {
+      "id": "koylu-karalti",
+      "ad": "Karaltı (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-karalti",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-karalti",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 11606,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 757424
+        }
+      ]
+    },
+    {
+      "id": "koylu-nine",
+      "ad": "Nine (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-nine",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-nine",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6460,
+          "olcu": [
+            0.005,
+            0.02,
+            0.014
+          ],
+          "glbBoyut": 764388
+        }
+      ]
+    },
+    {
+      "id": "koylu-salih",
+      "ad": "Salih (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-salih",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-salih",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6800,
+          "olcu": [
+            0.004,
+            0.02,
+            0.015
+          ],
+          "glbBoyut": 963716
+        }
+      ]
+    },
+    {
+      "id": "koylu-zehra",
+      "ad": "Zehra (1936 köylüsü)",
+      "kategori": "karakter",
+      "aciklama": "İskeletli (rig), animasyonsuz. Lisans: `LICENSE.txt`.",
+      "klasor": "modeller/karakter/koylu-zehra",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/koylu-zehra",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6870,
+          "olcu": [
+            0.004,
+            0.02,
+            0.014
+          ],
+          "glbBoyut": 608352
+        }
+      ]
+    },
+    {
+      "id": "sokak-faresi",
+      "ad": "Sokak Faresi",
+      "kategori": "karakter",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/street_rat",
+      "klasor": "modeller/karakter/sokak-faresi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/karakter/sokak-faresi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 5200,
+          "olcu": [
+            0.032,
+            0.034,
+            0.148
+          ],
+          "glbBoyut": 653116
         }
       ]
     },
@@ -657,7 +1281,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "6824c3c5bfc6e820",
           "ucgen": 1860,
@@ -667,6 +1291,126 @@
             2.288
           ],
           "glbBoyut": 67964
+        }
+      ]
+    },
+    {
+      "id": "ahsap-fener",
+      "ad": "Ahşap Fener",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_lantern_01",
+      "klasor": "modeller/obje/ahsap-fener",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-fener",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 3625,
+          "olcu": [
+            0.221,
+            0.53,
+            0.235
+          ],
+          "glbBoyut": 335728
+        }
+      ]
+    },
+    {
+      "id": "ahsap-fici",
+      "ad": "Ahşap Fıçı",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wine_barrel_01",
+      "klasor": "modeller/obje/ahsap-fici",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-fici",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 3266,
+          "olcu": [
+            0.742,
+            0.87,
+            0.755
+          ],
+          "glbBoyut": 632764
+        }
+      ]
+    },
+    {
+      "id": "ahsap-kase",
+      "ad": "Ahşap Kâse",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_bowl_02",
+      "klasor": "modeller/obje/ahsap-kase",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-kase",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1500,
+          "olcu": [
+            0.131,
+            0.073,
+            0.124
+          ],
+          "glbBoyut": 250376
+        }
+      ]
+    },
+    {
+      "id": "ahsap-kova-1",
+      "ad": "Ahşap Kova 1",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_bucket_01",
+      "klasor": "modeller/obje/ahsap-kova-1",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-kova-1",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2399,
+          "olcu": [
+            0.366,
+            0.55,
+            0.342
+          ],
+          "glbBoyut": 232216
+        }
+      ]
+    },
+    {
+      "id": "ahsap-kova-2",
+      "ad": "Ahşap Kova 2",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_bucket_02",
+      "klasor": "modeller/obje/ahsap-kova-2",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-kova-2",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2796,
+          "olcu": [
+            0.614,
+            0.35,
+            0.614
+          ],
+          "glbBoyut": 647724
         }
       ]
     },
@@ -691,6 +1435,102 @@
             0.7
           ],
           "glbBoyut": 944880
+        }
+      ]
+    },
+    {
+      "id": "ahsap-merdiven",
+      "ad": "Ahşap Merdiven",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_ladder",
+      "klasor": "modeller/obje/ahsap-merdiven",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-merdiven",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2598,
+          "olcu": [
+            0.959,
+            1.335,
+            0.5
+          ],
+          "glbBoyut": 283492
+        }
+      ]
+    },
+    {
+      "id": "ahsap-sandik-kasa",
+      "ad": "Ahşap Kasa",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_crate_01",
+      "klasor": "modeller/obje/ahsap-sandik-kasa",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ahsap-sandik-kasa",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2196,
+          "olcu": [
+            0.824,
+            0.349,
+            0.407
+          ],
+          "glbBoyut": 549012
+        }
+      ]
+    },
+    {
+      "id": "ansiklopedi-takimi",
+      "ad": "Ansiklopedi Takımı",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/book_encyclopedia_set_01",
+      "klasor": "modeller/obje/ansiklopedi-takimi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ansiklopedi-takimi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 25800,
+          "olcu": [
+            0.551,
+            0.237,
+            0.163
+          ],
+          "glbBoyut": 1703764
+        }
+      ]
+    },
+    {
+      "id": "askeri-sandik",
+      "ad": "Askerî Sandık",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_military_crate",
+      "klasor": "modeller/obje/askeri-sandik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/askeri-sandik",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 5196,
+          "olcu": [
+            1.242,
+            0.465,
+            0.52
+          ],
+          "glbBoyut": 823580
         }
       ]
     },
@@ -863,6 +1703,78 @@
       ]
     },
     {
+      "id": "boyali-sandalye",
+      "ad": "Boyalı Ahşap Sandalye",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/painted_wooden_chair_02",
+      "klasor": "modeller/obje/boyali-sandalye",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/boyali-sandalye",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1246,
+          "olcu": [
+            0.639,
+            1.264,
+            0.662
+          ],
+          "glbBoyut": 201248
+        }
+      ]
+    },
+    {
+      "id": "boyali-sira",
+      "ad": "Boyalı Ahşap Sıra",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/painted_wooden_bench",
+      "klasor": "modeller/obje/boyali-sira",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/boyali-sira",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 630,
+          "olcu": [
+            1.165,
+            0.889,
+            0.496
+          ],
+          "glbBoyut": 144840
+        }
+      ]
+    },
+    {
+      "id": "buyutec",
+      "ad": "Büyüteç",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/magnifying_glass_01",
+      "klasor": "modeller/obje/buyutec",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/buyutec",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1997,
+          "olcu": [
+            0.132,
+            0.271,
+            0.027
+          ],
+          "glbBoyut": 99048
+        }
+      ]
+    },
+    {
       "id": "capa",
       "ad": "Gemi Çapası",
       "kategori": "obje",
@@ -935,6 +1847,30 @@
       ]
     },
     {
+      "id": "cekic",
+      "ad": "Çekiç",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/cross_pein_hammer",
+      "klasor": "modeller/obje/cekic",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cekic",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1200,
+          "olcu": [
+            0.099,
+            0.3,
+            0.024
+          ],
+          "glbBoyut": 147016
+        }
+      ]
+    },
+    {
       "id": "cember",
       "ad": "Çember Oyuncağı",
       "kategori": "obje",
@@ -959,6 +1895,30 @@
       ]
     },
     {
+      "id": "cep-saati",
+      "ad": "Cep Saati",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/vintage_pocket_watch",
+      "klasor": "modeller/obje/cep-saati",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cep-saati",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2782,
+          "olcu": [
+            0.061,
+            0.08,
+            0.014
+          ],
+          "glbBoyut": 205736
+        }
+      ]
+    },
+    {
       "id": "cikrik",
       "ad": "Çıkrık",
       "kategori": "obje",
@@ -979,6 +1939,30 @@
             0.603
           ],
           "glbBoyut": 1326628
+        }
+      ]
+    },
+    {
+      "id": "cikrik-tarama",
+      "ad": "Çıkrık (taranmış)",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/spinning_wheel_01",
+      "klasor": "modeller/obje/cikrik-tarama",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/cikrik-tarama",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 10965,
+          "olcu": [
+            0.489,
+            0.966,
+            1.024
+          ],
+          "glbBoyut": 1010684
         }
       ]
     },
@@ -1127,6 +2111,54 @@
       ]
     },
     {
+      "id": "duvar-telefonu",
+      "ad": "Duvar Telefonu / Saati",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/vintage_telephone_wall_clock",
+      "klasor": "modeller/obje/duvar-telefonu",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/duvar-telefonu",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6997,
+          "olcu": [
+            0.343,
+            0.501,
+            0.193
+          ],
+          "glbBoyut": 671192
+        }
+      ]
+    },
+    {
+      "id": "ekmek",
+      "ad": "Yuvarlak Ekmek",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/hamburger_buns",
+      "klasor": "modeller/obje/ekmek",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/ekmek",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2398,
+          "olcu": [
+            0.397,
+            0.063,
+            0.114
+          ],
+          "glbBoyut": 198872
+        }
+      ]
+    },
+    {
       "id": "el-arabasi",
       "ad": "Ahşap El Arabası",
       "kategori": "obje",
@@ -1151,6 +2183,54 @@
       ]
     },
     {
+      "id": "el-testeresi",
+      "ad": "El Testeresi",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/handsaw_wood",
+      "klasor": "modeller/obje/el-testeresi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/el-testeresi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1199,
+          "olcu": [
+            0.04,
+            0.167,
+            0.633
+          ],
+          "glbBoyut": 229360
+        }
+      ]
+    },
+    {
+      "id": "elma",
+      "ad": "Elma",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/food_apple_01",
+      "klasor": "modeller/obje/elma",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/elma",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 420,
+          "olcu": [
+            0.097,
+            0.085,
+            0.096
+          ],
+          "glbBoyut": 44996
+        }
+      ]
+    },
+    {
       "id": "emaye-tencere",
       "ad": "Emaye Tencere",
       "kategori": "obje",
@@ -1171,6 +2251,78 @@
             0.388
           ],
           "glbBoyut": 1269636
+        }
+      ]
+    },
+    {
+      "id": "eski-gaz-lambasi",
+      "ad": "Eski Gaz Lambası",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/vintage_oil_lamp",
+      "klasor": "modeller/obje/eski-gaz-lambasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/eski-gaz-lambasi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 3401,
+          "olcu": [
+            0.22,
+            0.802,
+            0.22
+          ],
+          "glbBoyut": 249152
+        }
+      ]
+    },
+    {
+      "id": "eski-karyola",
+      "ad": "Eski Karyola",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/old_bed_frame",
+      "klasor": "modeller/obje/eski-karyola",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/eski-karyola",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 10541,
+          "olcu": [
+            0.905,
+            1.201,
+            2.002
+          ],
+          "glbBoyut": 675752
+        }
+      ]
+    },
+    {
+      "id": "eski-valiz",
+      "ad": "Eski Valiz",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/vintage_suitcase",
+      "klasor": "modeller/obje/eski-valiz",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/eski-valiz",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 4188,
+          "olcu": [
+            1.608,
+            0.568,
+            0.236
+          ],
+          "glbBoyut": 305336
         }
       ]
     },
@@ -1943,6 +3095,54 @@
       ]
     },
     {
+      "id": "hasir-sepet-1",
+      "ad": "Hasır Sepet 1",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wicker_basket_01",
+      "klasor": "modeller/obje/hasir-sepet-1",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/hasir-sepet-1",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 7000,
+          "olcu": [
+            0.383,
+            0.117,
+            0.294
+          ],
+          "glbBoyut": 355592
+        }
+      ]
+    },
+    {
+      "id": "hasir-sepet-2",
+      "ad": "Hasır Sepet 2",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wicker_basket_02",
+      "klasor": "modeller/obje/hasir-sepet-2",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/hasir-sepet-2",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6498,
+          "olcu": [
+            0.347,
+            0.2,
+            0.254
+          ],
+          "glbBoyut": 401708
+        }
+      ]
+    },
+    {
       "id": "karpuz-sergisi",
       "ad": "Karpuz Sergisi",
       "kategori": "obje",
@@ -1987,6 +3187,54 @@
             2.018
           ],
           "glbBoyut": 4069300
+        }
+      ]
+    },
+    {
+      "id": "kazma",
+      "ad": "Kazma",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/picke_dirty_01",
+      "klasor": "modeller/obje/kazma",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kazma",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1300,
+          "olcu": [
+            0.55,
+            1.115,
+            0.069
+          ],
+          "glbBoyut": 184452
+        }
+      ]
+    },
+    {
+      "id": "kesme-tahtasi",
+      "ad": "Kesme Tahtası",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_cutting_board",
+      "klasor": "modeller/obje/kesme-tahtasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/kesme-tahtasi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 500,
+          "olcu": [
+            0.45,
+            0.041,
+            0.246
+          ],
+          "glbBoyut": 141524
         }
       ]
     },
@@ -2087,6 +3335,30 @@
       ]
     },
     {
+      "id": "mengene",
+      "ad": "Tezgâh Mengenesi",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/bench_vice_01",
+      "klasor": "modeller/obje/mengene",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/mengene",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2864,
+          "olcu": [
+            1.811,
+            2,
+            2
+          ],
+          "glbBoyut": 797676
+        }
+      ]
+    },
+    {
       "id": "mermer-masa",
       "ad": "Mermer Kahve Masası",
       "kategori": "obje",
@@ -2107,6 +3379,78 @@
             0.72
           ],
           "glbBoyut": 928456
+        }
+      ]
+    },
+    {
+      "id": "metal-ibrik",
+      "ad": "Metal Testi",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/metal_jug",
+      "klasor": "modeller/obje/metal-ibrik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/metal-ibrik",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1899,
+          "olcu": [
+            0.197,
+            0.288,
+            0.195
+          ],
+          "glbBoyut": 135660
+        }
+      ]
+    },
+    {
+      "id": "metal-sulama-kovasi",
+      "ad": "Metal Süzgeçli Kova",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/watering_can_metal_01",
+      "klasor": "modeller/obje/metal-sulama-kovasi",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/metal-sulama-kovasi",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 3200,
+          "olcu": [
+            0.191,
+            0.197,
+            0.452
+          ],
+          "glbBoyut": 274424
+        }
+      ]
+    },
+    {
+      "id": "nar",
+      "ad": "Nar",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/food_pomegranate_01",
+      "klasor": "modeller/obje/nar",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/nar",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 520,
+          "olcu": [
+            0.113,
+            0.114,
+            0.115
+          ],
+          "glbBoyut": 46160
         }
       ]
     },
@@ -2272,7 +3616,7 @@
           "olcu": [
             0.95,
             0.706,
-            1.0
+            1
           ],
           "glbBoyut": 1123792
         }
@@ -2332,7 +3676,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "537dcbe2eb180736",
           "ucgen": 176,
@@ -2342,6 +3686,54 @@
             0.525
           ],
           "glbBoyut": 13072
+        }
+      ]
+    },
+    {
+      "id": "pasli-bel",
+      "ad": "Paslı Bel Küreği",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/rusted_spade_01",
+      "klasor": "modeller/obje/pasli-bel",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/pasli-bel",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2198,
+          "olcu": [
+            0.168,
+            1.101,
+            0.045
+          ],
+          "glbBoyut": 198488
+        }
+      ]
+    },
+    {
+      "id": "pasli-teneke",
+      "ad": "Paslı Teneke Kutu",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/can_rusted",
+      "klasor": "modeller/obje/pasli-teneke",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/pasli-teneke",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1100,
+          "olcu": [
+            0.125,
+            0.151,
+            0.124
+          ],
+          "glbBoyut": 192344
         }
       ]
     },
@@ -2375,7 +3767,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "e7e66247e13bf740",
           "ucgen": 5736,
@@ -2418,7 +3810,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "0a765b559cd92f80",
           "ucgen": 2840,
@@ -2428,6 +3820,126 @@
             3.05
           ],
           "glbBoyut": 107424
+        }
+      ]
+    },
+    {
+      "id": "pirinc-kandil",
+      "ad": "Pirinç Kandil",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/brass_diya_lantern",
+      "klasor": "modeller/obje/pirinc-kandil",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/pirinc-kandil",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 3481,
+          "olcu": [
+            0.123,
+            0.381,
+            0.123
+          ],
+          "glbBoyut": 314376
+        }
+      ]
+    },
+    {
+      "id": "pirinc-kap-1",
+      "ad": "Pirinç Kap 1",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/brass_pot_01",
+      "klasor": "modeller/obje/pirinc-kap-1",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/pirinc-kap-1",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1900,
+          "olcu": [
+            0.302,
+            0.291,
+            0.301
+          ],
+          "glbBoyut": 147576
+        }
+      ]
+    },
+    {
+      "id": "pirinc-kap-2",
+      "ad": "Pirinç Kap 2",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/brass_pot_02",
+      "klasor": "modeller/obje/pirinc-kap-2",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/pirinc-kap-2",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1700,
+          "olcu": [
+            0.367,
+            0.108,
+            0.302
+          ],
+          "glbBoyut": 135536
+        }
+      ]
+    },
+    {
+      "id": "pirinc-samdanlar",
+      "ad": "Pirinç Şamdanlar",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/brass_candleholders",
+      "klasor": "modeller/obje/pirinc-samdanlar",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/pirinc-samdanlar",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 10560,
+          "olcu": [
+            1.052,
+            0.835,
+            0.364
+          ],
+          "glbBoyut": 1091896
+        }
+      ]
+    },
+    {
+      "id": "pirinc-tava",
+      "ad": "Pirinç Sahan",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/brass_pan_01",
+      "klasor": "modeller/obje/pirinc-tava",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/pirinc-tava",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1900,
+          "olcu": [
+            0.191,
+            0.052,
+            0.45
+          ],
+          "glbBoyut": 164592
         }
       ]
     },
@@ -2504,6 +4016,30 @@
       ]
     },
     {
+      "id": "sarkacli-saat",
+      "ad": "Sarkaçlı Boy Saati",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/vintage_grandfather_clock_01",
+      "klasor": "modeller/obje/sarkacli-saat",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/sarkacli-saat",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 6998,
+          "olcu": [
+            0.626,
+            2.191,
+            0.427
+          ],
+          "glbBoyut": 817400
+        }
+      ]
+    },
+    {
       "id": "sedir",
       "ad": "Sedir",
       "kategori": "obje",
@@ -2519,7 +4055,7 @@
           "surum": [],
           "ucgen": 1228,
           "olcu": [
-            2.0,
+            2,
             0.957,
             0.761
           ],
@@ -2600,6 +4136,30 @@
       ]
     },
     {
+      "id": "seramik-comlek",
+      "ad": "Seramik Çömlek",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/ceramic_pot",
+      "klasor": "modeller/obje/seramik-comlek",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/seramik-comlek",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1700,
+          "olcu": [
+            0.656,
+            0.372,
+            0.499
+          ],
+          "glbBoyut": 163700
+        }
+      ]
+    },
+    {
       "id": "sise",
       "ad": "Cam Şişe",
       "kategori": "obje",
@@ -2648,6 +4208,30 @@
       ]
     },
     {
+      "id": "sogan",
+      "ad": "Soğan",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/yellow_onion",
+      "klasor": "modeller/obje/sogan",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/sogan",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 420,
+          "olcu": [
+            0.072,
+            0.085,
+            0.068
+          ],
+          "glbBoyut": 47184
+        }
+      ]
+    },
+    {
       "id": "sokak-lambasi",
       "ad": "Sokak Lambası",
       "kategori": "obje",
@@ -2677,7 +4261,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "cd3f48549c4cc9d6",
           "ucgen": 2412,
@@ -2687,6 +4271,30 @@
             0.76
           ],
           "glbBoyut": 74828
+        }
+      ]
+    },
+    {
+      "id": "supurge",
+      "ad": "Süpürge",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_broom",
+      "klasor": "modeller/obje/supurge",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/supurge",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 4365,
+          "olcu": [
+            0.49,
+            1.453,
+            0.113
+          ],
+          "glbBoyut": 457120
         }
       ]
     },
@@ -2711,6 +4319,102 @@
             0.03
           ],
           "glbBoyut": 90348
+        }
+      ]
+    },
+    {
+      "id": "tabure-1",
+      "ad": "Ahşap Tabure 1",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_stool_01",
+      "klasor": "modeller/obje/tabure-1",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/tabure-1",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2200,
+          "olcu": [
+            0.425,
+            0.437,
+            0.442
+          ],
+          "glbBoyut": 232592
+        }
+      ]
+    },
+    {
+      "id": "tabure-2",
+      "ad": "Ahşap Tabure 2",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_stool_02",
+      "klasor": "modeller/obje/tabure-2",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/tabure-2",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2198,
+          "olcu": [
+            0.265,
+            0.181,
+            0.183
+          ],
+          "glbBoyut": 242372
+        }
+      ]
+    },
+    {
+      "id": "tahta-kasik",
+      "ad": "Tahta Kaşık",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_spoon",
+      "klasor": "modeller/obje/tahta-kasik",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/tahta-kasik",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 600,
+          "olcu": [
+            0.086,
+            0.025,
+            0.278
+          ],
+          "glbBoyut": 47332
+        }
+      ]
+    },
+    {
+      "id": "tatli-patates",
+      "ad": "Tatlı Patates",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/sweet_potato",
+      "klasor": "modeller/obje/tatli-patates",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/tatli-patates",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 260,
+          "olcu": [
+            0.057,
+            0.1,
+            0.061
+          ],
+          "glbBoyut": 35468
         }
       ]
     },
@@ -2768,7 +4472,7 @@
             "JawkGames/InteractiveGame"
           ],
           "surum": [
-            "6.3"
+            "6.5"
           ],
           "geoOzet": "4e1e714bd48d9358",
           "ucgen": 2680,
@@ -2878,6 +4582,30 @@
       ]
     },
     {
+      "id": "yag-tenekesi-tarama",
+      "ad": "Yağ Tenekesi (taranmış)",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/oil_tin",
+      "klasor": "modeller/obje/yag-tenekesi-tarama",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/yag-tenekesi-tarama",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1198,
+          "olcu": [
+            0.114,
+            0.205,
+            0.154
+          ],
+          "glbBoyut": 177680
+        }
+      ]
+    },
+    {
       "id": "yer-sofrasi",
       "ad": "Yer Sofrası",
       "kategori": "obje",
@@ -2898,6 +4626,102 @@
             1.64
           ],
           "glbBoyut": 1332848
+        }
+      ]
+    },
+    {
+      "id": "yesil-koltuk",
+      "ad": "Yeşil Sandalye",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/GreenChair_01",
+      "klasor": "modeller/obje/yesil-koltuk",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/yesil-koltuk",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 4213,
+          "olcu": [
+            0.673,
+            1.059,
+            0.664
+          ],
+          "glbBoyut": 576932
+        }
+      ]
+    },
+    {
+      "id": "yuvarlak-gozluk",
+      "ad": "Yuvarlak Gözlük",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/round_spectacles",
+      "klasor": "modeller/obje/yuvarlak-gozluk",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/yuvarlak-gozluk",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2998,
+          "olcu": [
+            0.158,
+            0.046,
+            0.149
+          ],
+          "glbBoyut": 187284
+        }
+      ]
+    },
+    {
+      "id": "yuvarlak-masa",
+      "ad": "Yuvarlak Ahşap Masa",
+      "kategori": "obje",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/round_wooden_table_01",
+      "klasor": "modeller/obje/yuvarlak-masa",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/obje/yuvarlak-masa",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 2997,
+          "olcu": [
+            1.399,
+            1.004,
+            1.398
+          ],
+          "glbBoyut": 337584
+        }
+      ]
+    },
+    {
+      "id": "balta",
+      "ad": "Balta",
+      "kategori": "silah",
+      "aciklama": "Taranmış model: https://polyhaven.com/a/wooden_axe",
+      "klasor": "modeller/silah/balta",
+      "sabit": true,
+      "surumler": [
+        {
+          "klasor": "modeller/silah/balta",
+          "kaynaklar": [
+            "The Next Door"
+          ],
+          "surum": [],
+          "ucgen": 1200,
+          "olcu": [
+            0.047,
+            0.63,
+            0.214
+          ],
+          "glbBoyut": 172444
         }
       ]
     }

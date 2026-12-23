@@ -17,7 +17,7 @@ Kategori: Çevre
 
 - Dosyalar: `interactivegame/model.glb` (her motor), `model.js` (three.js, oyundaki hâli), `kaynak.json`
 - Ölçü (m): 340.00 x 88.32 x 340.00 · 893.756 üçgen · GLB 37.11 MB
-- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.3, commit `897b278` — `saklambac.js`
-  - `parkKur` → [satır 298-423](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L298-L423)
-  - `detayKatmani` → [satır 743-751](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L743-L751)
-  - `ortamDetay` → [satır 625-741](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L625-L741)
+- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.5, commit `d0244d6` — `saklambac.js`
+  - `parkKur` → [satır 298-423](https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/saklambac.js#L298-L423)
+  - `detayKatmani` → [satır 743-751](https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/saklambac.js#L743-L751)
+  - `ortamDetay` → [satır 625-741](https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/saklambac.js#L625-L741)

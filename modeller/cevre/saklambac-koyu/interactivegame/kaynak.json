@@ -3,9 +3,9 @@
     {
       "oyun": "Interactive Game",
       "repo": "JawkGames/InteractiveGame",
-      "surum": "6.3",
-      "commit": "897b27865cf97c491eca9d819ee5ca46b6424c93",
-      "tarih": "2026-12-22T13:12:16+00:00",
+      "surum": "6.5",
+      "commit": "d0244d63a1715f75d18e3891bc77702a0d9aadd8",
+      "tarih": "2026-12-22T19:42:59+03:00",
       "dosya": "saklambac.js",
       "fonksiyonlar": [
         {
@@ -15,7 +15,7 @@
             423
           ],
           "ozet": "c6e4b805e89ef081",
-          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L298-L423"
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/saklambac.js#L298-L423"
         },
         {
           "ad": "detayKatmani",
@@ -24,7 +24,7 @@
             751
           ],
           "ozet": "7d9cb28812c10426",
-          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L743-L751"
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/saklambac.js#L743-L751"
         },
         {
           "ad": "ortamDetay",
@@ -33,7 +33,7 @@
             741
           ],
           "ozet": "1b4ebef641b113d3",
-          "link": "https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L625-L741"
+          "link": "https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/saklambac.js#L625-L741"
         }
       ],
       "tarif": "oyun.kur(); const g = D.grup; g.position.set(0, 0, 0); g.visible = true; return g;",

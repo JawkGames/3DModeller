@@ -17,7 +17,7 @@ JawkGames oyunlarındaki kodla çizilmiş 3D modellerin arşivi. Kullanıcı Tü
 - `motor/`, `modeller/`, `katalog.json`, README listesi elle düzenlenmez; betik yeniden yazar.
 
 ## Sabit modeller
-`katalog.json`da `sabit: true` olanlar (KARASU) tek dosyalık oyundan bir kez çıkarıldı; yalnız `model.glb` + `README.md`, "güncelle" bunlara dokunmaz.
+`katalog.json`da `sabit: true` olanlar (KARASU, The Next Door) oyundan bir kez çıkarıldı; yalnız `model.glb` + `README.md`, "güncelle" bunlara dokunmaz.
 
 ## Kurallar
 - Kategori klasörleri: cevre, obje, arac, karakter, silah. Model id: küçük harf, Türkçe karaktersiz, tireli (`koy-evi`).

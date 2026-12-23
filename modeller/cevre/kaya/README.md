@@ -15,5 +15,5 @@ Kategori: Çevre
 
 - Dosyalar: `interactivegame/model.glb` (her motor), `model.js` (three.js, oyundaki hâli), `kaynak.json`
 - Ölçü (m): 1.70 x 0.83 x 1.41 · 980 üçgen · GLB 0.03 MB
-- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.3, commit `897b278` — `nesne.js`
-  - `kayaGeo` → [satır 61-61](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/nesne.js#L61-L61)
+- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.5, commit `d0244d6` — `nesne.js`
+  - `kayaGeo` → [satır 61-61](https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/nesne.js#L61-L61)

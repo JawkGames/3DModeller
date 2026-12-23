@@ -15,5 +15,5 @@ Kategori: Obje
 
 - Dosyalar: `interactivegame/model.glb` (her motor), `model.js` (three.js, oyundaki hâli), `kaynak.json`
 - Ölçü (m): 1.80 x 1.00 x 0.53 · 176 üçgen · GLB 0.01 MB
-- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.3, commit `897b278` — `saklambac.js`
-  - `bankKur` → [satır 603-612](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L603-L612)
+- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.5, commit `d0244d6` — `saklambac.js`
+  - `bankKur` → [satır 603-612](https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/saklambac.js#L603-L612)

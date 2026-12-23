@@ -16,6 +16,6 @@ Kategori: Çevre
 
 - Dosyalar: `interactivegame/model.glb` (her motor), `model.js` (three.js, oyundaki hâli), `kaynak.json`
 - Ölçü (m): 6.15 x 2.96 x 6.14 · 24.408 üçgen · GLB 0.74 MB
-- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.3, commit `897b278` — `saklambac.js`
-  - `cesmeKur` → [satır 270-279](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L270-L279)
-  - `cesmeDetay` → [satır 595-601](https://github.com/JawkGames/InteractiveGame/blob/897b27865cf97c491eca9d819ee5ca46b6424c93/saklambac.js#L595-L601)
+- Kaynak: **Interactive Game** (JawkGames/InteractiveGame) 6.5, commit `d0244d6` — `saklambac.js`
+  - `cesmeKur` → [satır 270-279](https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/saklambac.js#L270-L279)
+  - `cesmeDetay` → [satır 595-601](https://github.com/JawkGames/InteractiveGame/blob/d0244d63a1715f75d18e3891bc77702a0d9aadd8/saklambac.js#L595-L601)

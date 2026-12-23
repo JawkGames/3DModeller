@@ -1,12 +1,12 @@
 // Interactive Game (JawkGames/InteractiveGame) arşiv motoru — kendiliğinden üretildi (scripts/guncelle.mjs), elle düzenleme güncellemede silinir.
-// Kaynak: 6.3 @ 897b27865cf97c491eca9d819ee5ca46b6424c93 (2026-12-22T13:12:16+00:00)
+// Kaynak: 6.5 @ d0244d63a1715f75d18e3891bc77702a0d9aadd8 (2026-12-22T19:42:59+03:00)
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js";
 import { MOTOR, O_PARCA, O_ADLARI } from "./__motor.js";
 import { cekirdek } from "../cekirdek.js";
 import ortak0 from "./cevre.js";
 import oyun0 from "./saklambac.js";
 
-export const KAYNAK = {"ad":"interactivegame","repo":"JawkGames/InteractiveGame","surum":"6.3","commit":"897b27865cf97c491eca9d819ee5ca46b6424c93","tarih":"2026-12-22T13:12:16+00:00","three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"};
+export const KAYNAK = {"ad":"interactivegame","repo":"JawkGames/InteractiveGame","surum":"6.5","commit":"d0244d63a1715f75d18e3891bc77702a0d9aadd8","tarih":"2026-12-22T19:42:59+03:00","three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"};
 const KOVALAR = {"saklambac":{"doga":"cevre.dogal","plastik":"mPlastik","boya":"mBoya","cam":"mCam","celik":"mCelik","parlak":"mParlak","kaba":"mPlastik"},"doga":{"doga":"cevre.dogal","plastik":"mPlastik"}};
 const DOSYALAR = { "saklambac.js": oyun0 };
 const TARIF = {
